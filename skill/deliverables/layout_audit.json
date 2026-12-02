@@ -3,32 +3,32 @@
     {
       "beatId": "hook_avoid",
       "frame": 8,
-      "textCount": 8,
-      "totalChars": 85,
-      "textAreaPct": 14.27,
-      "visibleSvgShapes": 167,
+      "textCount": 7,
+      "totalChars": 81,
+      "textAreaPct": 2.88,
+      "visibleSvgShapes": 171,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "hook_avoid",
+      "frame": 112,
+      "textCount": 13,
+      "totalChars": 168,
+      "textAreaPct": 14.92,
+      "visibleSvgShapes": 174,
       "visibleCanvases": 0,
       "issueCount": 1
     },
     {
       "beatId": "hook_avoid",
-      "frame": 112,
-      "textCount": 14,
-      "totalChars": 172,
-      "textAreaPct": 28.05,
-      "visibleSvgShapes": 170,
-      "visibleCanvases": 0,
-      "issueCount": 5
-    },
-    {
-      "beatId": "hook_avoid",
       "frame": 220,
-      "textCount": 14,
-      "totalChars": 172,
-      "textAreaPct": 29.47,
-      "visibleSvgShapes": 171,
+      "textCount": 13,
+      "totalChars": 168,
+      "textAreaPct": 15.74,
+      "visibleSvgShapes": 175,
       "visibleCanvases": 0,
-      "issueCount": 5
+      "issueCount": 1
     },
     {
       "beatId": "rule_under_two",
@@ -153,16 +153,7 @@
   ],
   "runtimeErrors": [],
   "warnings": [
-    "[hook_avoid] Text clipped near viewport edge: \"2:00\" [38,811..721,1157]",
-    "[hook_avoid] Text clipped near viewport edge: \"2:00\" [-10,813..696,1170]",
-    "[hook_avoid] Text overlap (342x17px): \"2:00\" vs \"Reply to that email\"",
-    "[hook_avoid] Text overlap (260x58px): \"2:00\" vs \"Wash one dish\"",
-    "[hook_avoid] Text overlap (424x32px): \"CAN'T\" vs \"START?\"",
-    "[hook_avoid] Slide-heavy on-screen text density (172 chars, 28.1% screen area) — keep visual beats crisp instead of text walls",
-    "[hook_avoid] Text clipped near viewport edge: \"2:00\" [-43,814..679,1179]",
-    "[hook_avoid] Text overlap (351x17px): \"2:00\" vs \"Reply to that email\"",
-    "[hook_avoid] Text overlap (268x60px): \"2:00\" vs \"Wash one dish\"",
-    "[hook_avoid] Text overlap (435x33px): \"CAN'T\" vs \"START?\"",
-    "[hook_avoid] Slide-heavy on-screen text density (172 chars, 29.5% screen area) — keep visual beats crisp instead of text walls"
+    "[hook_avoid] Text overlap (396x6px): \"CAN'T\" vs \"START?\"",
+    "[hook_avoid] Text overlap (407x6px): \"CAN'T\" vs \"START?\""
   ]
 }

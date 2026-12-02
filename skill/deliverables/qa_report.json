@@ -1,0 +1,86 @@
+{
+  "stream": {
+    "width": 1920,
+    "height": 1080,
+    "pixFmt": "yuv420p",
+    "codec": "h264",
+    "fps": "30/1",
+    "audioCodec": "aac",
+    "audioChannels": 2,
+    "durationSec": 60.0,
+    "avDeltaSec": 0.0,
+    "bitrateKbps": 1764
+  },
+  "audio": {
+    "integratedLufs": -14.2,
+    "loudnessRangeLu": 17.3,
+    "truePeakDbfs": -1.0,
+    "lrBalanceDeltaDb": 0.0,
+    "longSilencesSec": [],
+    "voActiveDbfs": -15.77,
+    "bedSfxActiveDbfs": -42.45,
+    "speechToBedSnrDb": 26.68,
+    "clippedSamples": 0
+  },
+  "beats": [
+    {
+      "id": "hook_avoid",
+      "meanLuma": 109.0,
+      "contrastSpan": 219.0,
+      "edgeDensityPct": 20.2,
+      "centerEdgeDensityPct": 22.3,
+      "fullMad": 68.35,
+      "earlyMad": 63.18,
+      "lateMad": 13.88
+    },
+    {
+      "id": "rule_under_two",
+      "meanLuma": 56.8,
+      "contrastSpan": 217.0,
+      "edgeDensityPct": 14.2,
+      "centerEdgeDensityPct": 21.1,
+      "fullMad": 37.74,
+      "earlyMad": 26.25,
+      "lateMad": 13.21
+    },
+    {
+      "id": "rule_big_task",
+      "meanLuma": 104.1,
+      "contrastSpan": 218.0,
+      "edgeDensityPct": 15.6,
+      "centerEdgeDensityPct": 17.8,
+      "fullMad": 61.31,
+      "earlyMad": 55.65,
+      "lateMad": 10.98
+    },
+    {
+      "id": "why_it_works",
+      "meanLuma": 26.9,
+      "contrastSpan": 41.0,
+      "edgeDensityPct": 11.3,
+      "centerEdgeDensityPct": 14.1,
+      "fullMad": 9.13,
+      "earlyMad": 8.88,
+      "lateMad": 1.07
+    },
+    {
+      "id": "cta_start",
+      "meanLuma": 219.8,
+      "contrastSpan": 87.0,
+      "edgeDensityPct": 11.3,
+      "centerEdgeDensityPct": 16.4,
+      "fullMad": 198.28,
+      "earlyMad": 5.33,
+      "lateMad": 195.77
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "Beat cta_start overexposed (luma=219.8)",
+    "Layout DOM: [hook_avoid] Text overlap (396x6px): \"CAN'T\" vs \"START?\"",
+    "Layout DOM: [hook_avoid] Text overlap (407x6px): \"CAN'T\" vs \"START?\""
+  ],
+  "notes": [
+    "Beat cta_start has bright graphics near screen edge (100.0%); confirm no text or focal subject is clipped."
+  ]
+}

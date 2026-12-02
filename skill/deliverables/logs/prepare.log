@@ -1,0 +1,56 @@
+PLAN hook_avoid      | 7.50s | VO 3.83s @ +0.15s | tail 3.52s | 172 WPM | ls=1.00 | Can't start the thing you keep avoiding? Try the two-minute rule.
+PLAN rule_under_two  | 12.50s | VO 7.44s @ +0.15s | tail 4.91s | 186 WPM | ls=1.00 | If a task takes less than two minutes, do it now. Reply to the email. Wash the one dish. Fill out the form.
+PLAN rule_big_task   | 13.50s | VO 7.87s @ +0.15s | tail 5.48s | 168 WPM | ls=1.00 | If it's bigger, commit to two minutes only. Open the document. Write one bad sentence. You can stop when the timer rings.
+PLAN why_it_works    | 13.50s | VO 8.49s @ +0.15s | tail 4.86s | 191 WPM | ls=1.00 | Because starting is the expensive part. Your brain dreads the whole task, not the first two minutes of it. Once you begin, the hard part is done.
+PLAN cta_start       | 13.00s | VO 5.71s @ +0.20s | tail 7.09s | 168 WPM | ls=1.00 | So pick one thing you've been putting off. Set two minutes. Start. That's the whole trick.
+
+Script & Pacing Summary: 5 beats | 60.00s (1800f) | 99 words (99 overall WPM)
+  NOTE: [hook_avoid] Beat duration is 7.50s; consider whether the hold serves the material.
+  NOTE: [rule_under_two] Beat duration is 12.50s; consider whether the hold serves the material.
+  NOTE: [rule_under_two] Adjacent beat shares visualMode='editorial' (ensure framing/camera differs).
+  NOTE: [rule_under_two] Script line has 23 words; check breath, clarity, and intended delivery.
+  NOTE: [rule_big_task] Beat duration is 13.50s; consider whether the hold serves the material.
+  NOTE: [rule_big_task] Adjacent beat shares visualMode='editorial' (ensure framing/camera differs).
+  NOTE: [why_it_works] Beat duration is 13.50s; consider whether the hold serves the material.
+  NOTE: [why_it_works] Script line has 27 words; check breath, clarity, and intended delivery.
+  NOTE: [cta_start] Beat duration is 13.00s; consider whether the hold serves the material.
+  NOTE: Average visual beat duration is 12.00s; judge the pacing against the brief.
+  NOTE: Average spoken beat is 19.8 words; review aloud for clarity and cadence.
+  NOTE: [Beat01_Hook.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.
+  NOTE: [Beat02_Rule.tsx] Text nodes outnumber detected visual primitives; assess readability and fit to the intended style.
+  NOTE: [Beat02_Rule.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.
+  NOTE: [Beat03_Sprint.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.
+  NOTE: [Beat04_Cost.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.
+  NOTE: [Beat05_Start.tsx] Text nodes outnumber detected visual primitives; assess readability and fit to the intended style.
+  NOTE: [Beat05_Start.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.
+  NOTE: No scene applies VignetteOverlay; use it only when the chosen art direction benefits from it.
+hook_avoid       |  0.00s-> 7.50s | VO 3.83s @+0.15s | Can't start the thing you keep avoiding? Try the two-minute rule.
+rule_under_two   |  7.50s->20.00s | VO 7.44s @+0.15s | If a task takes less than two minutes, do it now. Reply to the email. Wash the one dish. Fill out the form.
+rule_big_task    | 20.00s->33.50s | VO 7.87s @+0.15s | If it's bigger, commit to two minutes only. Open the document. Write one bad sentence. You can stop when the timer rings.
+why_it_works     | 33.50s->47.00s | VO 8.49s @+0.15s | Because starting is the expensive part. Your brain dreads the whole task, not the first two minutes of it. Once you begin, the hard part is done.
+cta_start        | 47.00s->60.00s | VO 5.71s @+0.20s | So pick one thing you've been putting off. Set two minutes. Start. That's the whole trick.
+Auto-mastering gain: +1.50 dB (measured -15.7 LUFS -> target -14.2 LUFS)
+Built public/audio_mix.wav (60.00s) | Speech SNR: +26.7 dB | Exported deliverables/subtitles.building.srt
+Bundling 6%
+Bundling 21%
+Bundling 32%
+Bundling 43%
+Bundling 54%
+Bundling 65%
+Bundling 70%
+Bundling 75%
+Bundling 80%
+Bundling 85%
+Bundling 91%
+Bundling 98%
+⚡️ Cached bundle. Subsequent renders will be faster.
+[34m+ /home/runner/work/Skill/Skill/skill/.ci_work/bundle[39m
+DOM Layout Audit | checked 15 frames | runtimeErrors=0 | advisoryWarnings=2
+  LAYOUT NOTE (advisory): [hook_avoid] Text overlap (396x6px): "CAN'T" vs "START?"
+  LAYOUT NOTE (advisory): [hook_avoid] Text overlap (407x6px): "CAN'T" vs "START?"
+Preserved prior deliverables in .project-backups/before-build-20261202-152603-171680/deliverables
++ /home/runner/work/Skill/Skill/skill/.venv/bin/python scripts/audit_plan.py src/audio_plan.json --auto-pace --strict
++ /home/runner/work/Skill/Skill/skill/.venv/bin/python scripts/generate_audio_and_sfx.py src/audio_plan.json deliverables/subtitles.building.srt
++ /opt/hostedtoolcache/node/20.20.2/x64/bin/npx remotion bundle src/index.ts --out-dir .ci_work/bundle
++ node scripts/audit_layout.cjs MainVideo src/audio_plan.json .ci_work/bundle --strict
+CI prepare complete: 9 segment(s) across 4 parallel job(s). Matrix=[0, 1, 2, 3]
