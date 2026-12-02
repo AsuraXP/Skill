@@ -1,0 +1,81 @@
+name: Publish Render Artifacts
+
+# Downloads the artifacts of an existing "Render Video" run and commits them to
+# the current branch. Useful when only the publish stage failed, without paying
+# for a full re-render.
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "The Render Video run id to publish"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: read
+
+defaults:
+  run:
+    working-directory: skill
+
+jobs:
+  publish:
+    name: Commit artifacts from run
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Download final video, captions & QA reports
+        uses: actions/download-artifact@v4
+        with:
+          name: video-deliverables
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: skill/deliverables
+
+      - name: Download prepared bundle & re-paced plan
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-bundle
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: skill
+
+      - name: Download render logs
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: render-segs-*
+          merge-multiple: true
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: skill/.ci_work/segs
+
+      - name: Collect files
+        run: |
+          mkdir -p deliverables/logs
+          cp -a skill/deliverables/. deliverables/ 2>/dev/null || true
+          find "${GITHUB_WORKSPACE}/skill" -name '*.log' -not -path '*/node_modules/*' -exec cp -n {} deliverables/logs/ \; 2>/dev/null || true
+          find "${GITHUB_WORKSPACE}/skill" -maxdepth 4 -name final_video.mp4 -exec cp {} deliverables/final_video.mp4 \; 2>/dev/null || true
+          cp -f skill/src/audio_plan.json src/audio_plan.json 2>/dev/null || true
+          cp -f skill/src/timings.json src/timings.json 2>/dev/null || true
+          ls -la deliverables
+          ls -la deliverables/logs || true
+          exit 0
+
+      - name: Commit artifacts
+        run: |
+          set -e
+          git config user.name "video-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -d deliverables ]; then git add -f -A deliverables; fi
+          git add -f src/audio_plan.json src/timings.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Nothing new to publish"; exit 0; fi
+          git commit -m "Publish render artifacts from run ${{ inputs.run_id }}"
+          git push origin HEAD:${{ github.ref_name }}

@@ -315,30 +315,25 @@ jobs:
 
       - name: Collect deliverables and logs
         run: |
-          set -u
-          W="$GITHUB_WORKSPACE/skill"
+          W="${GITHUB_WORKSPACE}/skill"
           mkdir -p deliverables/logs
-          # Artifact downloads may nest under skill/ depending on layout
-          if [ -d skill/deliverables ]; then cp -a skill/deliverables/. deliverables/ 2>/dev/null || true; fi
+          cp -a skill/deliverables/. deliverables/ 2>/dev/null || true
           rm -f deliverables/subtitles.building.srt
-          for f in $(find "$W" -name '*.log' -not -path '*/node_modules/*' | head -40); do
-            cp "$f" "deliverables/logs/$(basename "$f")" 2>/dev/null || true
-          done
-          V=$(find "$W" -maxdepth 4 -name final_video.mp4 -not -path '*/node_modules/*' | head -1)
-          if [ -n "$V" ]; then cp "$V" deliverables/final_video.mp4; fi
-          S=$(find "$W" -maxdepth 4 -name subtitles.srt -not -path '*/node_modules/*' | head -1)
-          if [ -n "$S" ]; then cp "$S" deliverables/subtitles.srt; fi
-          if [ -f skill/src/audio_plan.json ]; then cp skill/src/audio_plan.json src/audio_plan.json; fi
-          if [ -f skill/src/timings.json ]; then cp skill/src/timings.json src/timings.json; fi
+          find "$W" -name '*.log' -not -path '*/node_modules/*' -exec cp -n {} deliverables/logs/ \; 2>/dev/null || true
+          find "$W" -maxdepth 4 -name final_video.mp4 -not -path '*/node_modules/*' -exec cp {} deliverables/final_video.mp4 \; 2>/dev/null || true
+          find "$W" -maxdepth 4 -name subtitles.srt -not -path '*/node_modules/*' -exec cp {} deliverables/subtitles.srt \; 2>/dev/null || true
+          cp -f skill/src/audio_plan.json src/audio_plan.json 2>/dev/null || true
+          cp -f skill/src/timings.json src/timings.json 2>/dev/null || true
           ls -la deliverables || true
-          ls -la deliverables/logs || true
+          exit 0
 
       - name: Commit deliverables and logs to the branch
         run: |
           set -e
           git config user.name "video-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -f deliverables src/audio_plan.json src/timings.json
+          if [ -d deliverables ]; then git add -f -A deliverables; fi
+          git add -f src/audio_plan.json src/timings.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Nothing new to publish"; exit 0; fi
           git commit -m "Publish render: video, captions, QA reports and build logs"
           git push origin HEAD:${{ github.ref_name }}
