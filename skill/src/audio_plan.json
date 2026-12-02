@@ -1,0 +1,75 @@
+{
+  "title": "Video Production Skill — Optional Engine Example",
+  "language": "en",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "sources": [
+    "internal-starter-verification"
+  ],
+  "ambientBed": "electronic_hum",
+  "underscore": "wonder_pad",
+  "beats": [
+    {
+      "id": "beat1_starter_2d",
+      "fromFrame": 0,
+      "durationFrames": 114,
+      "words": "Layered two D sets turn raw data into living scenes.",
+      "voice": "brian",
+      "speechOffsetSec": 0.08,
+      "visualMode": "character",
+      "framing": "studio_medium",
+      "ambientBed": "room_tone",
+      "underscore": "driving_tech",
+      "is3D": false,
+      "sfxCues": [
+        {
+          "offsetSec": 0.05,
+          "kind": "ui_pop",
+          "gain": 0.75,
+          "pan": -0.35
+        },
+        {
+          "offsetSec": 1.6,
+          "kind": "telemetry_ping",
+          "gain": 0.7,
+          "pan": 0.4
+        }
+      ],
+      "visualBrief": "A field analyst points to a live signal trace inside a layered studio as data moves across the monitor.",
+      "characters": [
+        "field_analyst"
+      ],
+      "lengthScale": 1.23
+    },
+    {
+      "id": "beat2_starter_3d",
+      "fromFrame": 114,
+      "durationFrames": 114,
+      "words": "Targeted three D assemblies add real spatial depth.",
+      "voice": "brian",
+      "speechOffsetSec": 0.08,
+      "visualMode": "hybrid3d",
+      "framing": "orbiting_diorama",
+      "ambientBed": "wind_open",
+      "underscore": "wonder_pad",
+      "is3D": true,
+      "sfxCues": [
+        {
+          "offsetSec": 0.02,
+          "kind": "whoosh",
+          "gain": 0.85,
+          "pan": 0.0
+        },
+        {
+          "offsetSec": 1.2,
+          "kind": "lock_chord",
+          "gain": 0.8,
+          "pan": 0.0
+        }
+      ],
+      "visualBrief": "An assembled relay satellite turns slowly in orbital depth, with the dish and struts catching light.",
+      "characters": []
+    }
+  ]
+}
