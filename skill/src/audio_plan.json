@@ -1,75 +1,127 @@
 {
-  "title": "Video Production Skill — Optional Engine Example",
-  "language": "en",
+  "title": "The 2-Minute Rule",
+  "language": "en-US",
   "fps": 30,
   "width": 1920,
   "height": 1080,
   "sources": [
-    "internal-starter-verification"
+    "user brief: 60-second motivational short explaining the two-minute rule"
   ],
-  "ambientBed": "electronic_hum",
+  "ambientBed": "none",
   "underscore": "wonder_pad",
   "beats": [
     {
-      "id": "beat1_starter_2d",
+      "id": "hook_avoid",
       "fromFrame": 0,
-      "durationFrames": 114,
-      "words": "Layered two D sets turn raw data into living scenes.",
+      "durationFrames": 225,
+      "words": "Can't start the thing you keep avoiding? Try the two-minute rule.",
       "voice": "brian",
-      "speechOffsetSec": 0.08,
-      "visualMode": "character",
-      "framing": "studio_medium",
-      "ambientBed": "room_tone",
-      "underscore": "driving_tech",
+      "speechOffsetSec": 0.15,
+      "lengthScale": 1.0,
+      "visualMode": "editorial",
+      "framing": "desk_push_in",
+      "ambientBed": "none",
+      "underscore": "tension_pulse",
       "is3D": false,
+      "allowPause": true,
+      "allowSettle": true,
+      "allowFadeIn": true,
+      "characters": [],
       "sfxCues": [
-        {
-          "offsetSec": 0.05,
-          "kind": "ui_pop",
-          "gain": 0.75,
-          "pan": -0.35
-        },
-        {
-          "offsetSec": 1.6,
-          "kind": "telemetry_ping",
-          "gain": 0.7,
-          "pan": 0.4
-        }
+        { "offsetSec": 0.15, "kind": "paper_flip", "gain": 0.7, "pan": -0.25 },
+        { "offsetSec": 3.3, "kind": "ui_pop", "gain": 0.55, "pan": 0.25 }
       ],
-      "visualBrief": "A field analyst points to a live signal trace inside a layered studio as data moves across the monitor.",
-      "characters": [
-        "field_analyst"
-      ],
-      "lengthScale": 1.23
+      "visualBrief": "A cream task list on a dark desk carries the words CAN'T START?, with a single looming item and a 2:00 timer card beside it."
     },
     {
-      "id": "beat2_starter_3d",
-      "fromFrame": 114,
-      "durationFrames": 114,
-      "words": "Targeted three D assemblies add real spatial depth.",
+      "id": "rule_under_two",
+      "fromFrame": 225,
+      "durationFrames": 375,
+      "words": "If a task takes less than two minutes, do it now. Reply to the email. Wash the one dish. Fill out the form.",
       "voice": "brian",
-      "speechOffsetSec": 0.08,
-      "visualMode": "hybrid3d",
-      "framing": "orbiting_diorama",
-      "ambientBed": "wind_open",
-      "underscore": "wonder_pad",
-      "is3D": true,
+      "speechOffsetSec": 0.15,
+      "lengthScale": 1.0,
+      "visualMode": "editorial",
+      "framing": "wide_list",
+      "ambientBed": "none",
+      "underscore": "driving_tech",
+      "is3D": false,
+      "allowPause": true,
+      "characters": [],
       "sfxCues": [
-        {
-          "offsetSec": 0.02,
-          "kind": "whoosh",
-          "gain": 0.85,
-          "pan": 0.0
-        },
-        {
-          "offsetSec": 1.2,
-          "kind": "lock_chord",
-          "gain": 0.8,
-          "pan": 0.0
-        }
+        { "offsetSec": 3.9, "kind": "ui_pop", "gain": 0.6, "pan": 0.2 },
+        { "offsetSec": 5.7, "kind": "ui_pop", "gain": 0.6, "pan": 0.2 },
+        { "offsetSec": 7.6, "kind": "ui_pop", "gain": 0.6, "pan": 0.2 },
+        { "offsetSec": 9.4, "kind": "chime", "gain": 0.45, "pan": 0.1 }
       ],
-      "visualBrief": "An assembled relay satellite turns slowly in orbital depth, with the dish and struts catching light.",
-      "characters": []
+      "visualBrief": "Three small task cards snap in one by one with hand-drawn check marks while the headline reads UNDER 2:00 / DO IT NOW."
+    },
+    {
+      "id": "rule_big_task",
+      "fromFrame": 600,
+      "durationFrames": 405,
+      "words": "If it's bigger, commit to two minutes only. Open the document. Write one bad sentence. You can stop when the timer rings.",
+      "voice": "brian",
+      "speechOffsetSec": 0.15,
+      "lengthScale": 1.0,
+      "visualMode": "editorial",
+      "framing": "split_desk",
+      "ambientBed": "none",
+      "underscore": "driving_tech",
+      "is3D": false,
+      "allowPause": true,
+      "characters": [],
+      "sfxCues": [
+        { "offsetSec": 2.9, "kind": "paper_flip", "gain": 0.5, "pan": -0.3 },
+        { "offsetSec": 3.4, "kind": "typewriter", "gain": 0.5, "pan": -0.2 },
+        { "offsetSec": 8.4, "kind": "thud", "gain": 0.5, "pan": 0.15 }
+      ],
+      "visualBrief": "A draft page types out one deliberately bad sentence while a large analog countdown drains from 2:00 to nearly zero; a STOP = ALLOWED stamp lands."
+    },
+    {
+      "id": "why_it_works",
+      "fromFrame": 1005,
+      "durationFrames": 405,
+      "words": "Because starting is the expensive part. Your brain dreads the whole task, not the first two minutes of it. Once you begin, the hard part is done.",
+      "voice": "brian",
+      "speechOffsetSec": 0.15,
+      "lengthScale": 1.0,
+      "visualMode": "schematic",
+      "framing": "night_diagram",
+      "ambientBed": "none",
+      "underscore": "wonder_pad",
+      "is3D": false,
+      "allowPause": true,
+      "characters": [],
+      "sfxCues": [
+        { "offsetSec": 0.2, "kind": "riser", "gain": 0.4, "pan": 0.0 },
+        { "offsetSec": 6.1, "kind": "sub_drop", "gain": 0.5, "pan": 0.0 }
+      ],
+      "visualBrief": "A huge dark mountain labeled THE WHOLE TASK dwarfs a small lit FIRST 2 MINUTES step at its base, above the line STARTING IS THE EXPENSIVE PART."
+    },
+    {
+      "id": "cta_start",
+      "fromFrame": 1410,
+      "durationFrames": 390,
+      "words": "So pick one thing you've been putting off. Set two minutes. Start. That's the whole trick.",
+      "voice": "brian",
+      "speechOffsetSec": 0.2,
+      "lengthScale": 1.0,
+      "visualMode": "editorial",
+      "framing": "paper_to_endcard",
+      "ambientBed": "none",
+      "underscore": "wonder_pad",
+      "is3D": false,
+      "allowPause": true,
+      "allowSettle": true,
+      "allowFadeOut": true,
+      "characters": [],
+      "sfxCues": [
+        { "offsetSec": 2.9, "kind": "ui_pop", "gain": 0.55, "pan": 0.2 },
+        { "offsetSec": 4.8, "kind": "click", "gain": 0.7, "pan": 0.0 },
+        { "offsetSec": 6.6, "kind": "lock_chord", "gain": 0.55, "pan": 0.0 }
+      ],
+      "visualBrief": "A three-step checklist on warm paper and a big persimmon START button, then the film resolves to the end card THE 2-MINUTE RULE / START SMALL. START NOW."
     }
   ]
 }

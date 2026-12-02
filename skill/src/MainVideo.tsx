@@ -1,16 +1,12 @@
 import React from 'react';
-import { Audio, Sequence, staticFile, useCurrentFrame } from 'remotion';
+import { Audio, Sequence, staticFile } from 'remotion';
 import { EMBEDDED_FONT_CSS } from './fonts';
-import { Beat01_Starter2D } from './scenes/Beat01_Starter2D';
-import { Beat02_Starter3D } from './scenes/Beat02_Starter3D';
+import { Beat01_Hook } from './scenes/Beat01_Hook';
+import { Beat02_Rule } from './scenes/Beat02_Rule';
+import { Beat03_Sprint } from './scenes/Beat03_Sprint';
+import { Beat04_Cost } from './scenes/Beat04_Cost';
+import { Beat05_Start } from './scenes/Beat05_Start';
 import audioPlan from './audio_plan.json';
-
-const Seq: React.FC<{ children: (localFrame: number, globalFrame: number) => React.ReactNode }> = ({ children }) => {
-  const lf = useCurrentFrame();
-  const beatStart = 0; // Sequence resets useCurrentFrame() to localFrame; pass globalFrame cleanly below
-  void beatStart;
-  return <>{children(lf, lf)}</>;
-};
 
 const byId = (id: string, fallbackFrom: number, fallbackDur: number) => {
   const found = audioPlan.beats.find((b) => b.id === id);
@@ -21,21 +17,35 @@ const byId = (id: string, fallbackFrom: number, fallbackDur: number) => {
 };
 
 export const MainVideo: React.FC = () => {
-  const globalFrame = useCurrentFrame();
-  const b1 = byId('beat1_starter_2d', 0, 114);
-  const b2 = byId('beat2_starter_3d', 114, 114);
+  const b1 = byId('hook_avoid', 0, 225);
+  const b2 = byId('rule_under_two', 225, 375);
+  const b3 = byId('rule_big_task', 600, 405);
+  const b4 = byId('why_it_works', 1005, 405);
+  const b5 = byId('cta_start', 1410, 390);
 
   return (
-    <div style={{ width: 1920, height: 1080, backgroundColor: '#162130', position: 'relative' }}>
+    <div style={{ width: 1920, height: 1080, backgroundColor: '#141518', position: 'relative', overflow: 'hidden' }}>
       <style>{EMBEDDED_FONT_CSS}</style>
       <Audio src={staticFile('audio_mix.wav')} />
 
       <Sequence from={b1.from} durationInFrames={b1.durationInFrames}>
-        <Seq>{(lf) => <Beat01_Starter2D localFrame={lf} globalFrame={globalFrame} />}</Seq>
+        <Beat01_Hook />
       </Sequence>
 
       <Sequence from={b2.from} durationInFrames={b2.durationInFrames}>
-        <Seq>{(lf) => <Beat02_Starter3D localFrame={lf} />}</Seq>
+        <Beat02_Rule />
+      </Sequence>
+
+      <Sequence from={b3.from} durationInFrames={b3.durationInFrames}>
+        <Beat03_Sprint />
+      </Sequence>
+
+      <Sequence from={b4.from} durationInFrames={b4.durationInFrames}>
+        <Beat04_Cost />
+      </Sequence>
+
+      <Sequence from={b5.from} durationInFrames={b5.durationInFrames}>
+        <Beat05_Start />
       </Sequence>
     </div>
   );
