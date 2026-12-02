@@ -87,10 +87,13 @@ jobs:
           MAX_JOBS: ${{ github.event.inputs.max_jobs || '4' }}
           AUTO_PACE: ${{ github.event.inputs.auto_pace || 'true' }}
         run: |
+          set -o pipefail
+          mkdir -p .ci_work
           PACE_FLAG=""
           if [ "$AUTO_PACE" = "true" ]; then PACE_FLAG="--auto-pace"; fi
           python3 scripts/build_video.py "$COMPOSITION_ID" "$PLAN_PATH" \
-            --no-auto-setup --prepare-ci --max-jobs "$MAX_JOBS" $PACE_FLAG --work-dir .ci_work
+            --no-auto-setup --prepare-ci --max-jobs "$MAX_JOBS" $PACE_FLAG --work-dir .ci_work \
+            2>&1 | tee .ci_work/prepare.log
 
       - name: Emit parallel render matrix
         id: emit
@@ -153,10 +156,14 @@ jobs:
 
       - name: Render assigned video chunk(s)
         run: |
+          set -o pipefail
+          mkdir -p .ci_work/segs
           python3 scripts/build_video.py \
-            --no-auto-setup --render-ci-job "${{ matrix.job_id }}" --work-dir .ci_work
+            --no-auto-setup --render-ci-job "${{ matrix.job_id }}" --work-dir .ci_work \
+            2>&1 | tee .ci_work/segs/render-job-${{ matrix.job_id }}.log
 
-      - name: Upload rendered segments
+      - name: Upload rendered segments & render log
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: render-segs-${{ matrix.job_id }}
@@ -197,7 +204,10 @@ jobs:
 
       - name: Stitch chunks, mux audio & run strict QA
         run: |
-          python3 scripts/build_video.py --no-auto-setup --stitch-ci --work-dir .ci_work
+          set -o pipefail
+          mkdir -p .ci_work
+          python3 scripts/build_video.py --no-auto-setup --stitch-ci --work-dir .ci_work \
+            2>&1 | tee .ci_work/stitch.log
 
       - name: Write GitHub Step Summary
         if: always()
@@ -230,3 +240,55 @@ jobs:
             skill/deliverables/plan_audit.json
             skill/deliverables/storyboard_contact_sheet*.png
             skill/deliverables/motion_strip_5fps.png
+
+  publish:
+    name: Publish Deliverables & Logs
+    needs: [prepare, render, finalize]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Download prepared bundle, re-paced plan & pre-flight reports
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-bundle
+          path: skill
+
+      - name: Download rendered segments & logs
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: render-segs-*
+          merge-multiple: true
+          path: skill/.ci_work/segs
+
+      - name: Download final video, captions & QA reports
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: video-deliverables
+          path: skill/deliverables
+
+      - name: Collect logs
+        if: always()
+        run: |
+          mkdir -p skill/deliverables/logs
+          find skill/.ci_work -name '*.log' -exec cp {} skill/deliverables/logs/ \; 2>/dev/null || true
+          ls -la skill/deliverables || true
+          ls -la skill/deliverables/logs || true
+
+      - name: Commit deliverables and logs to the branch
+        run: |
+          git config user.name "video-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f skill/deliverables skill/src/audio_plan.json skill/src/timings.json
+          if git diff --cached --quiet; then echo "Nothing new to publish"; exit 0; fi
+          git commit -m "Publish render: video, captions, QA reports and build logs"
+          git push origin HEAD:${{ github.ref_name }}
