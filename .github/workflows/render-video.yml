@@ -1,7 +1,7 @@
 name: Render Video
 
-# Runs inside the `skill/` project in this repository. Edge TTS (brian) is
-# synthesized on the runner, so no local TTS install or network access is needed.
+# Renders the `skill/` Remotion project on GitHub Actions. Edge TTS (brian)
+# narration is synthesized on the runner; no local TTS install is required.
 
 on:
   workflow_dispatch:
@@ -149,6 +149,23 @@ jobs:
           name: prep-bundle
           path: skill
 
+      - name: Normalize downloaded layout
+        run: |
+          set -euo pipefail
+          W="$GITHUB_WORKSPACE"
+          if [ ! -f .ci_work/ci_plan.json ]; then
+            F=$(find "$W" -name ci_plan.json -not -path '*/node_modules/*' | head -1)
+            if [ -n "$F" ]; then mkdir -p .ci_work && cp -a "$(dirname "$F")/." .ci_work/; fi
+          fi
+          if [ ! -f public/audio_mix.wav ]; then
+            F=$(find "$W" -name audio_mix.wav -not -path '*/node_modules/*' | head -1)
+            if [ -n "$F" ]; then mkdir -p public && cp -a "$F" public/audio_mix.wav; fi
+          fi
+          if [ -f skill/src/audio_plan.json ]; then cp skill/src/audio_plan.json src/audio_plan.json; fi
+          if [ -f skill/src/timings.json ]; then cp skill/src/timings.json src/timings.json; fi
+          ls -la .ci_work | head -20
+          test -f .ci_work/ci_plan.json || { echo "::error::ci_plan.json missing after download"; find "$W" -maxdepth 4 -type d -name .ci_work; exit 1; }
+
       - name: Install Chromium shared libs & ensure browser
         run: |
           sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-liberation libnss3 libnspr4 libgbm1
@@ -161,6 +178,7 @@ jobs:
           python3 scripts/build_video.py \
             --no-auto-setup --render-ci-job "${{ matrix.job_id }}" --work-dir .ci_work \
             2>&1 | tee .ci_work/segs/render-job-${{ matrix.job_id }}.log
+          tail -n 200 .ci_work/segs/render-job-${{ matrix.job_id }}.log
 
       - name: Upload rendered segments & render log
         if: always()
@@ -196,6 +214,23 @@ jobs:
           pattern: render-segs-*
           merge-multiple: true
           path: skill/.ci_work/segs
+
+      - name: Normalize downloaded layout
+        run: |
+          set -euo pipefail
+          W="$GITHUB_WORKSPACE"
+          if [ ! -f .ci_work/ci_plan.json ]; then
+            F=$(find "$W" -name ci_plan.json -not -path '*/node_modules/*' | head -1)
+            if [ -n "$F" ]; then mkdir -p .ci_work && cp -a "$(dirname "$F")/." .ci_work/; fi
+          fi
+          if [ -f skill/src/audio_plan.json ]; then cp skill/src/audio_plan.json src/audio_plan.json; fi
+          if [ -f skill/src/timings.json ]; then cp skill/src/timings.json src/timings.json; fi
+          if ! ls .ci_work/segs/seg_*.mp4 >/dev/null 2>&1; then
+            F=$(find "$W" -name 'seg_*.mp4' -not -path '*/node_modules/*' | head -1)
+            if [ -n "$F" ]; then mkdir -p .ci_work/segs && cp -a "$(dirname "$F")/." .ci_work/segs/; fi
+          fi
+          ls .ci_work/segs | head -30
+          test -f .ci_work/ci_plan.json || { echo "::error::ci_plan.json missing in finalize"; exit 1; }
 
       - name: Install numpy & ensure ffmpeg
         run: |
@@ -254,7 +289,7 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
 
-      - name: Download prepared bundle, re-paced plan & pre-flight reports
+      - name: Download prepared bundle & re-paced plan
         continue-on-error: true
         uses: actions/download-artifact@v4
         with:
@@ -276,19 +311,30 @@ jobs:
           name: video-deliverables
           path: skill/deliverables
 
-      - name: Collect logs
-        if: always()
+      - name: Collect deliverables and logs
         run: |
-          mkdir -p skill/deliverables/logs
-          find skill/.ci_work -name '*.log' -exec cp {} skill/deliverables/logs/ \; 2>/dev/null || true
-          ls -la skill/deliverables || true
-          ls -la skill/deliverables/logs || true
+          set -u
+          W="$GITHUB_WORKSPACE"
+          mkdir -p deliverables/logs
+          if [ -d skill/deliverables ]; then cp -a skill/deliverables/. deliverables/ 2>/dev/null || true; fi
+          for f in $(find "$W" -name '*.log' -not -path '*/node_modules/*' | head -40); do
+            cp "$f" "deliverables/logs/$(basename "$f")" 2>/dev/null || true
+          done
+          V=$(find "$W" -name final_video.mp4 -not -path '*/node_modules/*' | head -1)
+          if [ -n "$V" ]; then cp "$V" deliverables/final_video.mp4; fi
+          S=$(find "$W" -name subtitles.srt -not -path '*/node_modules/*' | head -1)
+          if [ -n "$S" ]; then cp "$S" deliverables/subtitles.srt; fi
+          if [ -f skill/src/audio_plan.json ]; then cp skill/src/audio_plan.json src/audio_plan.json; fi
+          if [ -f skill/src/timings.json ]; then cp skill/src/timings.json src/timings.json; fi
+          ls -la deliverables || true
+          ls -la deliverables/logs || true
 
       - name: Commit deliverables and logs to the branch
         run: |
+          set -e
           git config user.name "video-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -f skill/deliverables skill/src/audio_plan.json skill/src/timings.json
+          git add -f deliverables src/audio_plan.json src/timings.json
           if git diff --cached --quiet; then echo "Nothing new to publish"; exit 0; fi
           git commit -m "Publish render: video, captions, QA reports and build logs"
           git push origin HEAD:${{ github.ref_name }}
