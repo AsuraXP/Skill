@@ -1,0 +1,168 @@
+{
+  "inspected": [
+    {
+      "beatId": "hook_avoid",
+      "frame": 8,
+      "textCount": 8,
+      "totalChars": 85,
+      "textAreaPct": 14.27,
+      "visibleSvgShapes": 167,
+      "visibleCanvases": 0,
+      "issueCount": 1
+    },
+    {
+      "beatId": "hook_avoid",
+      "frame": 112,
+      "textCount": 14,
+      "totalChars": 172,
+      "textAreaPct": 28.05,
+      "visibleSvgShapes": 170,
+      "visibleCanvases": 0,
+      "issueCount": 5
+    },
+    {
+      "beatId": "hook_avoid",
+      "frame": 220,
+      "textCount": 14,
+      "totalChars": 172,
+      "textAreaPct": 29.47,
+      "visibleSvgShapes": 171,
+      "visibleCanvases": 0,
+      "issueCount": 5
+    },
+    {
+      "beatId": "rule_under_two",
+      "frame": 233,
+      "textCount": 2,
+      "totalChars": 13,
+      "textAreaPct": 6.53,
+      "visibleSvgShapes": 71,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "rule_under_two",
+      "frame": 412,
+      "textCount": 10,
+      "totalChars": 87,
+      "textAreaPct": 15.44,
+      "visibleSvgShapes": 83,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "rule_under_two",
+      "frame": 595,
+      "textCount": 14,
+      "totalChars": 135,
+      "textAreaPct": 17.2,
+      "visibleSvgShapes": 92,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "rule_big_task",
+      "frame": 608,
+      "textCount": 4,
+      "totalChars": 46,
+      "textAreaPct": 1.2,
+      "visibleSvgShapes": 108,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "rule_big_task",
+      "frame": 802,
+      "textCount": 8,
+      "totalChars": 103,
+      "textAreaPct": 5.99,
+      "visibleSvgShapes": 171,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "rule_big_task",
+      "frame": 1000,
+      "textCount": 10,
+      "totalChars": 143,
+      "textAreaPct": 8.75,
+      "visibleSvgShapes": 173,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "why_it_works",
+      "frame": 1013,
+      "textCount": 1,
+      "totalChars": 12,
+      "textAreaPct": 0.43,
+      "visibleSvgShapes": 110,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "why_it_works",
+      "frame": 1207,
+      "textCount": 5,
+      "totalChars": 71,
+      "textAreaPct": 8.73,
+      "visibleSvgShapes": 114,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "why_it_works",
+      "frame": 1405,
+      "textCount": 7,
+      "totalChars": 129,
+      "textAreaPct": 11.09,
+      "visibleSvgShapes": 114,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "cta_start",
+      "frame": 1418,
+      "textCount": 3,
+      "totalChars": 29,
+      "textAreaPct": 5.38,
+      "visibleSvgShapes": 67,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "cta_start",
+      "frame": 1605,
+      "textCount": 9,
+      "totalChars": 102,
+      "textAreaPct": 10.3,
+      "visibleSvgShapes": 73,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    },
+    {
+      "beatId": "cta_start",
+      "frame": 1795,
+      "textCount": 3,
+      "totalChars": 73,
+      "textAreaPct": 11.41,
+      "visibleSvgShapes": 68,
+      "visibleCanvases": 0,
+      "issueCount": 0
+    }
+  ],
+  "runtimeErrors": [],
+  "warnings": [
+    "[hook_avoid] Text clipped near viewport edge: \"2:00\" [38,811..721,1157]",
+    "[hook_avoid] Text clipped near viewport edge: \"2:00\" [-10,813..696,1170]",
+    "[hook_avoid] Text overlap (342x17px): \"2:00\" vs \"Reply to that email\"",
+    "[hook_avoid] Text overlap (260x58px): \"2:00\" vs \"Wash one dish\"",
+    "[hook_avoid] Text overlap (424x32px): \"CAN'T\" vs \"START?\"",
+    "[hook_avoid] Slide-heavy on-screen text density (172 chars, 28.1% screen area) — keep visual beats crisp instead of text walls",
+    "[hook_avoid] Text clipped near viewport edge: \"2:00\" [-43,814..679,1179]",
+    "[hook_avoid] Text overlap (351x17px): \"2:00\" vs \"Reply to that email\"",
+    "[hook_avoid] Text overlap (268x60px): \"2:00\" vs \"Wash one dish\"",
+    "[hook_avoid] Text overlap (435x33px): \"CAN'T\" vs \"START?\"",
+    "[hook_avoid] Slide-heavy on-screen text density (172 chars, 29.5% screen area) — keep visual beats crisp instead of text walls"
+  ]
+}
