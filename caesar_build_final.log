@@ -1,0 +1,66 @@
+
+> universal-documentary-skill@2.2.0 build:caesar
+> python3 scripts/build_caesar_demo.py
+
++ /usr/local/bin/python3 scripts/audit_plan.py examples/caesar_demo/audio_plan.json --strict
+PLAN beat1_river     | 3.20s | VO 2.71s @ +0.06s | tail 0.43s | 177 WPM | ls=1.12 | One small river stood between Caesar and Rome.
+PLAN beat2_card      | 3.23s | VO 2.71s @ +0.06s | tail 0.47s | 177 WPM | ls=1.82 | Cross it armed, and you were a traitor.
+PLAN beat3_map       | 3.53s | VO 2.90s @ +0.06s | tail 0.57s | 165 WPM | ls=1.24 | Crossing with the Thirteenth Legion meant civil war.
+PLAN beat4_split     | 3.93s | VO 3.46s @ +0.06s | tail 0.41s | 173 WPM | ls=1.45 | The Senate ordered him home. His soldiers held the line.
+PLAN beat5a_wade     | 1.87s | VO 1.39s @ +0.06s | tail 0.42s | 173 WPM | ls=1.68 | Are we turning back?
+PLAN beat5b_die      | 1.87s | VO 1.42s @ +0.06s | tail 0.39s | 169 WPM | ls=1.30 | The die is cast.
+PLAN beat6_dawn      | 2.50s | VO 1.97s @ +0.06s | tail 0.47s | 152 WPM | ls=0.95 | Rome's republic fell before sunrise.
+
+Script & Pacing Summary: 7 beats | 20.13s (604f) | 47 words (140 overall WPM)
+  NOTE: [beat5a_wade] Repeats framing='story_scene' from previous beat; continuity may be intentional. Review against the story, but do not force a change.
+  NOTE: [beat5a_wade] Adjacent beat shares visualMode='character' (ensure framing/camera differs).
+  NOTE: [beat5b_die] Repeats framing='story_scene' from previous beat; continuity may be intentional. Review against the story, but do not force a change.
+  NOTE: [beat5b_die] Adjacent beat shares visualMode='character' (ensure framing/camera differs).
+  NOTE: [beat6_dawn] Repeats framing='story_scene' from previous beat; continuity may be intentional. Review against the story, but do not force a change.
+  NOTE: [beat6_dawn] Adjacent beat shares visualMode='character' (ensure framing/camera differs).
+  NOTE: Only 2 distinct framing labels across 6 visual beats; this is not a pass/fail score—review against the script and intentional scene continuity.
++ /usr/local/bin/python3 scripts/generate_audio_and_sfx.py examples/caesar_demo/audio_plan.json
+beat1_river      |  0.00s-> 3.20s | VO 2.71s @+0.06s | One small river stood between Caesar and Rome.
+beat2_card       |  3.20s-> 6.43s | VO 2.71s @+0.06s | Cross it armed, and you were a traitor.
+beat3_map        |  6.43s-> 9.97s | VO 2.90s @+0.06s | Crossing with the Thirteenth Legion meant civil war.
+beat4_split      |  9.97s->13.90s | VO 3.46s @+0.06s | The Senate ordered him home. His soldiers held the line.
+beat5a_wade      | 13.90s->15.77s | VO 1.39s @+0.06s | Are we turning back?
+beat5b_die       | 15.77s->17.63s | VO 1.42s @+0.06s | The die is cast.
+beat6_dawn       | 17.63s->20.13s | VO 1.97s @+0.06s | Rome's republic fell before sunrise.
+Auto-mastering gain: -0.30 dB (measured -13.9 LUFS -> target -14.2 LUFS)
+Built public/audio_mix.wav (20.13s) | Speech SNR: +26.6 dB | Exported deliverables/subtitles.srt
++ npx remotion bundle examples/caesar_demo/index.ts --out-dir .cache/caesar_remotion_bundle
+Bundling 6%
+Bundling 32%
+Bundling 64%
+Bundling 69%
+Bundling 74%
+Bundling 80%
+Bundling 85%
+Bundling 90%
+Bundling 95%
++ /home/user/universal-documentary-skill/.cache/caesar_remotion_bundle
++ node scripts/audit_layout.cjs CaesarShowcase examples/caesar_demo/audio_plan.json .cache/caesar_remotion_bundle --strict
+DOM Layout Audit | checked 19 frames | warnings=1
+  LAYOUT WARNING: [beat6_dawn] Text overlap (292x5px): "THE NIGHT" vs "ROME"
+STRICT LAYOUT AUDIT FAILED: 1 layout/DOM warning(s)!
+Traceback (most recent call last):
+  File "/home/user/universal-documentary-skill/scripts/build_caesar_demo.py", line 93, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/user/universal-documentary-skill/scripts/build_caesar_demo.py", line 64, in main
+    run([
+    ~~~^^
+        "node", "scripts/audit_layout.cjs", "CaesarShowcase", str(PLAN),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        str(bundle), "--strict",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ])
+    ^^
+  File "/home/user/universal-documentary-skill/scripts/build_caesar_demo.py", line 31, in run
+    subprocess.run(cmd, cwd=ROOT, check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['node', 'scripts/audit_layout.cjs', 'CaesarShowcase', 'examples/caesar_demo/audio_plan.json', '.cache/caesar_remotion_bundle', '--strict']' returned non-zero exit status 1.

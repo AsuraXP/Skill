@@ -1,0 +1,147 @@
+{
+  "title": "The Night Rome Broke",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "ambientBed": "river_night",
+  "beats": [
+    {
+      "id": "beat1_river",
+      "fromFrame": 0,
+      "durationFrames": 66,
+      "words": "One small river stood between Caesar and Rome.",
+      "voice": "ryan",
+      "sfxCues": [
+        {
+          "offsetSec": 0.05,
+          "kind": "whoosh"
+        }
+      ],
+      "visualBrief": "Caesar stands at the Rubicon at night, the river and distant Rome framing his decision.",
+      "characters": [
+        "caesar"
+      ],
+      "visualMode": "character",
+      "framing": "story_scene"
+    },
+    {
+      "id": "beat2_card",
+      "fromFrame": 66,
+      "durationFrames": 48,
+      "words": "Cross it armed, and you were a traitor.",
+      "voice": "ryan",
+      "isCard": true,
+      "typeDurationFrames": 34,
+      "visualBrief": "A brief black text card lands the legal danger of crossing armed.",
+      "characters": []
+    },
+    {
+      "id": "beat3_map",
+      "fromFrame": 114,
+      "durationFrames": 72,
+      "words": "Crossing with the Thirteenth Legion meant civil war.",
+      "voice": "ryan",
+      "sfxCues": [
+        {
+          "offsetSec": 0.05,
+          "kind": "paper_flip"
+        },
+        {
+          "offsetSec": 1.15,
+          "kind": "thud"
+        }
+      ],
+      "visualBrief": "A cartographic view traces the Thirteenth Legion across the Rubicon toward Rome.",
+      "characters": [],
+      "visualMode": "editorial",
+      "framing": "visual_evidence"
+    },
+    {
+      "id": "beat4_split",
+      "fromFrame": 186,
+      "durationFrames": 66,
+      "words": "The Senate ordered him home. His soldiers held the line.",
+      "voice": "ryan",
+      "sfxCues": [
+        {
+          "offsetSec": 0.05,
+          "kind": "thud"
+        },
+        {
+          "offsetSec": 0.95,
+          "kind": "sword_ring"
+        }
+      ],
+      "visualBrief": "A diagonal split contrasts the Senate decree with armed legionaries holding their position.",
+      "characters": [
+        "senator",
+        "legionary"
+      ],
+      "visualMode": "character",
+      "framing": "story_scene"
+    },
+    {
+      "id": "beat5a_wade",
+      "fromFrame": 252,
+      "durationFrames": 38,
+      "words": "Are we turning back?",
+      "voice": "lessac",
+      "sfxCues": [
+        {
+          "offsetSec": 0.04,
+          "kind": "splash"
+        }
+      ],
+      "visualBrief": "A nervous centurion and Caesar wade through dark water as the crossing begins.",
+      "characters": [
+        "caesar",
+        "centurion"
+      ],
+      "visualMode": "character",
+      "framing": "story_scene"
+    },
+    {
+      "id": "beat5b_die",
+      "fromFrame": 290,
+      "durationFrames": 40,
+      "words": "The die is cast.",
+      "voice": "ryan",
+      "sfxCues": [
+        {
+          "offsetSec": 0.02,
+          "kind": "click"
+        }
+      ],
+      "visualBrief": "A close shot holds on Caesar as he makes the decision and says the die is cast.",
+      "characters": [
+        "caesar"
+      ],
+      "visualMode": "character",
+      "framing": "story_scene"
+    },
+    {
+      "id": "beat6_dawn",
+      "fromFrame": 330,
+      "durationFrames": 60,
+      "words": "Rome's republic fell before sunrise.",
+      "voice": "ryan",
+      "sfxCues": [
+        {
+          "offsetSec": 0.05,
+          "kind": "horn_call"
+        },
+        {
+          "offsetSec": 0.65,
+          "kind": "chime"
+        }
+      ],
+      "visualBrief": "The legion advances toward Rome at first light while Caesar leads the column.",
+      "characters": [
+        "caesar",
+        "legionary"
+      ],
+      "visualMode": "character",
+      "framing": "story_scene"
+    }
+  ]
+}
