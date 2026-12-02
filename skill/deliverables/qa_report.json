@@ -9,7 +9,7 @@
     "audioChannels": 2,
     "durationSec": 60.0,
     "avDeltaSec": 0.0,
-    "bitrateKbps": 2009
+    "bitrateKbps": 2143
   },
   "audio": {
     "integratedLufs": -14.2,
@@ -17,71 +17,71 @@
     "truePeakDbfs": -1.4,
     "lrBalanceDeltaDb": 0.0,
     "longSilencesSec": [],
-    "voActiveDbfs": -15.52,
+    "voActiveDbfs": -15.58,
     "bedSfxActiveDbfs": -47.21,
-    "speechToBedSnrDb": 31.69,
+    "speechToBedSnrDb": 31.63,
     "clippedSamples": 0
   },
   "beats": [
     {
       "id": "deal_night",
-      "meanLuma": 50.6,
-      "contrastSpan": 120.0,
-      "edgeDensityPct": 20.3,
-      "centerEdgeDensityPct": 31.4,
-      "fullMad": 8.65,
-      "earlyMad": 6.99,
-      "lateMad": 4.74
+      "meanLuma": 46.9,
+      "contrastSpan": 121.0,
+      "edgeDensityPct": 20.9,
+      "centerEdgeDensityPct": 32.3,
+      "fullMad": 9.19,
+      "earlyMad": 7.32,
+      "lateMad": 4.87
     },
     {
       "id": "two_minutes",
-      "meanLuma": 48.7,
-      "contrastSpan": 87.0,
-      "edgeDensityPct": 17.9,
-      "centerEdgeDensityPct": 26.9,
-      "fullMad": 7.51,
-      "earlyMad": 7.18,
-      "lateMad": 2.54
+      "meanLuma": 44.5,
+      "contrastSpan": 89.0,
+      "edgeDensityPct": 18.4,
+      "centerEdgeDensityPct": 28.2,
+      "fullMad": 7.9,
+      "earlyMad": 7.53,
+      "lateMad": 2.57
     },
     {
       "id": "first_minute",
-      "meanLuma": 55.5,
-      "contrastSpan": 169.0,
-      "edgeDensityPct": 21.1,
-      "centerEdgeDensityPct": 33.1,
-      "fullMad": 10.4,
-      "earlyMad": 6.14,
-      "lateMad": 8.3
+      "meanLuma": 52.5,
+      "contrastSpan": 173.0,
+      "edgeDensityPct": 21.4,
+      "centerEdgeDensityPct": 34.0,
+      "fullMad": 11.39,
+      "earlyMad": 6.54,
+      "lateMad": 8.79
     },
     {
       "id": "hard_part",
-      "meanLuma": 51.9,
+      "meanLuma": 47.6,
       "contrastSpan": 135.1,
-      "edgeDensityPct": 19.6,
-      "centerEdgeDensityPct": 30.0,
-      "fullMad": 9.11,
-      "earlyMad": 8.93,
-      "lateMad": 1.79
+      "edgeDensityPct": 19.8,
+      "centerEdgeDensityPct": 30.7,
+      "fullMad": 9.99,
+      "earlyMad": 9.76,
+      "lateMad": 1.83
     },
     {
       "id": "give_two",
-      "meanLuma": 51.4,
+      "meanLuma": 47.1,
       "contrastSpan": 108.0,
-      "edgeDensityPct": 19.3,
-      "centerEdgeDensityPct": 30.0,
-      "fullMad": 7.11,
-      "earlyMad": 4.6,
-      "lateMad": 5.11
+      "edgeDensityPct": 20.2,
+      "centerEdgeDensityPct": 31.6,
+      "fullMad": 7.6,
+      "earlyMad": 4.8,
+      "lateMad": 5.35
     }
   ],
   "errors": [],
   "warnings": [],
   "notes": [
-    "Nearby beats deal_night and two_minutes have similar sampled frames (diff=8.8); continuity/reaction may be intentional\u2014review against the edit.",
-    "Nearby beats deal_night and first_minute have similar sampled frames (diff=9.7); continuity/reaction may be intentional\u2014review against the edit.",
-    "Nearby beats deal_night and hard_part have similar sampled frames (diff=8.1); continuity/reaction may be intentional\u2014review against the edit.",
-    "Nearby beats two_minutes and hard_part have similar sampled frames (diff=9.1); continuity/reaction may be intentional\u2014review against the edit.",
+    "Nearby beats deal_night and two_minutes have similar sampled frames (diff=9.2); continuity/reaction may be intentional\u2014review against the edit.",
+    "Nearby beats deal_night and first_minute have similar sampled frames (diff=10.1); continuity/reaction may be intentional\u2014review against the edit.",
+    "Nearby beats deal_night and hard_part have similar sampled frames (diff=8.5); continuity/reaction may be intentional\u2014review against the edit.",
+    "Nearby beats two_minutes and hard_part have similar sampled frames (diff=9.2); continuity/reaction may be intentional\u2014review against the edit.",
     "Nearby beats two_minutes and give_two have similar sampled frames (diff=9.1); continuity/reaction may be intentional\u2014review against the edit.",
-    "Nearby beats first_minute and hard_part have similar sampled frames (diff=9.4); continuity/reaction may be intentional\u2014review against the edit."
+    "Nearby beats first_minute and hard_part have similar sampled frames (diff=10.5); continuity/reaction may be intentional\u2014review against the edit."
   ]
 }

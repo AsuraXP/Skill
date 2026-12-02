@@ -15,6 +15,6 @@ The first minute is ugly. The second one is worse. Then the timer rings... and s
 Because starting was the hard part. The task was never the monster. The waiting was.
 
 5
-00:00:47,700 --> 00:00:53,489
+00:00:47,700 --> 00:00:53,485
 Give it two minutes. That's the whole deal. Then you can quit — and honestly, you probably won't.
 
