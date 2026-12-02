@@ -44,18 +44,18 @@ export const Beat03_Start: React.FC<{ globalFrame: number }> = ({ globalFrame })
 
   return (
     <div style={{ position: 'absolute', inset: 0, width: 1920, height: 1080, overflow: 'hidden' }}>
-      <NightRoom frame={globalFrame} deskY={740} />
+      <NightRoom frame={globalFrame} deskY={820} />
 
       <ParallaxLayer cam={cam} depthFactor={1.0}>
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
           {/* lamp warmth on her side */}
-          <ellipse cx={860} cy={640} rx={260} ry={250} fill="#FFD9A0" opacity={0.06} />
+          <ellipse cx={900} cy={720} rx={300} ry={290} fill="#FFD9A0" opacity={0.06} />
 
           <UniversalCharacter
             profile={MAYA}
-            x={800}
-            y={1000}
-            height={720}
+            x={880}
+            y={1240}
+            height={1120}
             view="threeQuarter"
             facing="right"
             expression={expression}
@@ -75,17 +75,17 @@ export const Beat03_Start: React.FC<{ globalFrame: number }> = ({ globalFrame })
       </ParallaxLayer>
 
       <ParallaxLayer cam={cam} depthFactor={1.24}>
-        <DeskSlab frame={globalFrame} y={740}>
-          <g transform="translate(1268 682)">
-            <PropTimer progress={timerProgress} size={0.92} />
+        <DeskSlab frame={globalFrame} y={820}>
+          <g transform="translate(1300 762)">
+            <PropTimer progress={timerProgress} size={0.9} withHand={false} />
           </g>
           {ring > 0 && ring < 1 && (
-            <g transform="translate(1268 724)" opacity={(1 - ring) * 0.7}>
+            <g transform="translate(1300 800)" opacity={(1 - ring) * 0.7}>
               <circle cx={0} cy={0} r={30 + ring * 130} fill="none" stroke="#F2C14E" strokeWidth={5} />
               <circle cx={0} cy={0} r={16 + ring * 90} fill="none" stroke="#F2C14E" strokeWidth={3} opacity={0.6} />
             </g>
           )}
-          <g transform="translate(1500 736)">
+          <g transform="translate(1640 820)">
             <PropPaperStack frame={globalFrame} />
           </g>
         </DeskSlab>

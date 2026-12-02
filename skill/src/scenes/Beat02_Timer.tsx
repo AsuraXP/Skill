@@ -32,22 +32,22 @@ export const Beat02_Timer: React.FC<{ globalFrame: number }> = ({ globalFrame })
 
   return (
     <div style={{ position: 'absolute', inset: 0, width: 1920, height: 1080, overflow: 'hidden' }}>
-      <NightRoom frame={globalFrame} deskY={740} />
+      <NightRoom frame={globalFrame} deskY={820} />
 
       <ParallaxLayer cam={cam} depthFactor={1.0}>
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
           <UniversalCharacter
             profile={MAYA}
-            x={820}
-            y={1000}
-            height={720}
+            x={900}
+            y={1180}
+            height={1000}
             view="threeQuarter"
             facing="right"
             expression={expression}
             pose={pose}
             customTorso={<MayaCardigan />}
             customHeadgear={<MayaHeadphones />}
-            customHandProp={pose === 'holding' ? <PropTimer progress={progress} size={1.16} /> : undefined}
+            customHandProp={pose === 'holding' ? <PropTimer progress={progress} size={0.62} /> : undefined}
             frame={globalFrame}
             isSpeaking={isSpeaking}
             loudnessPerFrame={timings.loudnessPerFrame}
@@ -60,8 +60,8 @@ export const Beat02_Timer: React.FC<{ globalFrame: number }> = ({ globalFrame })
       </ParallaxLayer>
 
       <ParallaxLayer cam={cam} depthFactor={1.24}>
-        <DeskSlab frame={globalFrame} y={740}>
-          <g transform="translate(1280 712)">
+        <DeskSlab frame={globalFrame} y={820}>
+          <g transform="translate(1420 792)">
             <PropMug frame={globalFrame} />
           </g>
         </DeskSlab>

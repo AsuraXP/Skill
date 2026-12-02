@@ -39,18 +39,18 @@ export const Beat01_Deal: React.FC<{ globalFrame: number }> = ({ globalFrame }) 
 
   return (
     <div style={{ position: 'absolute', inset: 0, width: 1920, height: 1080, overflow: 'hidden' }}>
-      <NightRoom frame={globalFrame} deskY={740} />
+      <NightRoom frame={globalFrame} deskY={820} />
 
       <ParallaxLayer cam={cam} depthFactor={1.0}>
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
           {/* cool phone light spilling onto her */}
-          <ellipse cx={900} cy={640} rx={190} ry={210} fill="#9FD8F5" opacity={0.07 + 0.02 * Math.sin(frame * 0.06)} />
+          <ellipse cx={980} cy={700} rx={240} ry={260} fill="#9FD8F5" opacity={0.07 + 0.02 * Math.sin(frame * 0.06)} />
 
           <UniversalCharacter
             profile={MAYA}
-            x={820}
-            y={980}
-            height={700}
+            x={880}
+            y={1180}
+            height={1000}
             view="threeQuarter"
             facing="right"
             expression={expression}
@@ -70,11 +70,11 @@ export const Beat01_Deal: React.FC<{ globalFrame: number }> = ({ globalFrame }) 
       </ParallaxLayer>
 
       <ParallaxLayer cam={cam} depthFactor={1.24}>
-        <DeskSlab frame={globalFrame} y={740}>
-          <g transform="translate(1180 740)">
+        <DeskSlab frame={globalFrame} y={820}>
+          <g transform="translate(1320 820)">
             <PropPaperStack frame={globalFrame} />
           </g>
-          <g transform="translate(1360 712)">
+          <g transform="translate(1490 792)">
             <PropMug frame={globalFrame} />
           </g>
         </DeskSlab>

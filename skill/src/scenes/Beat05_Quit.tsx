@@ -34,11 +34,11 @@ export const Beat05_Quit: React.FC<{ globalFrame: number }> = ({ globalFrame }) 
   });
 
   const shrugAt = 258;
-  const pose: Pose = frame >= shrugAt ? 'shrugging' : 'holding';
+  const pose: Pose = frame >= shrugAt ? 'shrugging' : 'pointing';
 
   return (
     <div style={{ position: 'absolute', inset: 0, width: 1920, height: 1080, overflow: 'hidden' }}>
-      <NightRoom frame={globalFrame} deskY={740} />
+      <NightRoom frame={globalFrame} deskY={820} />
 
       <ParallaxLayer cam={cam} depthFactor={1.0}>
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
@@ -48,15 +48,15 @@ export const Beat05_Quit: React.FC<{ globalFrame: number }> = ({ globalFrame }) 
           <UniversalCharacter
             profile={MAYA}
             x={960}
-            y={1040}
-            height={760}
+            y={1220}
+            height={1040}
             view="threeQuarter"
             facing="right"
             expression={pose === 'shrugging' ? 'happy' : frame < 60 ? 'thinking' : 'happy'}
             pose={pose}
             customTorso={<MayaCardigan />}
             customHeadgear={<MayaHeadphones />}
-            customHandProp={pose === 'holding' ? <PropTwoFingers /> : undefined}
+            customHandProp={pose === 'pointing' ? <PropTwoFingers /> : undefined}
             frame={globalFrame}
             isSpeaking={isSpeaking}
             loudnessPerFrame={timings.loudnessPerFrame}
@@ -69,11 +69,11 @@ export const Beat05_Quit: React.FC<{ globalFrame: number }> = ({ globalFrame }) 
       </ParallaxLayer>
 
       <ParallaxLayer cam={cam} depthFactor={1.24}>
-        <DeskSlab frame={globalFrame} y={740}>
-          <g transform="translate(700 682)">
-            <PropTimer progress={1} size={0.92} />
+        <DeskSlab frame={globalFrame} y={820}>
+          <g transform="translate(700 762)">
+            <PropTimer progress={1} size={0.9} withHand={false} />
           </g>
-          <g transform="translate(520 712)">
+          <g transform="translate(520 792)">
             <PropMug frame={globalFrame} />
           </g>
         </DeskSlab>

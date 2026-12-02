@@ -111,16 +111,35 @@ export const MayaHeadphones: React.FC = () => (
 /* Props (physical objects only — no charts, maps or diagrams)         */
 /* ------------------------------------------------------------------ */
 
-export const PropPhone: React.FC<{ glow?: number }> = ({ glow = 0.8 }) => (
-  <g transform="rotate(-14)">
-    <rect x={-26} y={-44} width={52} height={88} rx={9} fill="#14161A" stroke={INK} strokeWidth={4} />
-    <rect x={-20} y={-36} width={40} height={70} rx={5} fill="#9FD8F5" />
-    <rect x={-20} y={-36} width={40} height={70} rx={5} fill="url(#maya-screen)" opacity={0.9} />
-    <rect x={-15} y={-28} width={18} height={12} rx={3} fill="#EAF7FF" opacity={0.9} />
-    <rect x={-15} y={-11} width={30} height={4} rx={2} fill="#5E8FA8" opacity={0.8} />
-    <rect x={-15} y={-3} width={22} height={4} rx={2} fill="#5E8FA8" opacity={0.6} />
-    <rect x={-11} y={16} width={22} height={5} rx={2.5} fill="#4C7A92" opacity={0.75} />
-    <circle cx={0} cy={38} r={3} fill="#39424C" />
+const Forearm: React.FC = () => (
+  <g>
+    <line x1={-46} y1={-16} x2={-4} y2={-3} stroke={INK} strokeWidth={21} strokeLinecap="round" />
+    <line x1={-46} y1={-16} x2={-4} y2={-3} stroke={M.skin} strokeWidth={15} strokeLinecap="round" />
+  </g>
+);
+
+const Fist: React.FC<{ ry?: number }> = ({ ry = 19 }) => (
+  <g>
+    <ellipse cx={0} cy={0} rx={17} ry={ry} fill={M.skin} stroke={INK} strokeWidth={3.6} />
+    <path d="M -9 -9 Q 3 -1 -6 11" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+    <path d="M 6 -11 Q 13 -1 6 9" fill="none" stroke={INK} strokeWidth={2.4} strokeLinecap="round" opacity={0.7} />
+  </g>
+);
+
+export const PropPhone: React.FC<{ glow?: number; withHand?: boolean }> = ({ glow = 0.8, withHand = true }) => (
+  <g>
+    {withHand && <Forearm />}
+    <g transform="translate(34 10) rotate(-9)">
+      <rect x={-24} y={-40} width={48} height={80} rx={8} fill="#14161A" stroke={INK} strokeWidth={4} />
+      <rect x={-19} y={-33} width={38} height={64} rx={4} fill="#9FD8F5" />
+      <rect x={-19} y={-33} width={38} height={64} rx={4} fill="url(#maya-screen)" opacity={0.9} />
+      <rect x={-14} y={-26} width={17} height={11} rx={3} fill="#EAF7FF" opacity={0.9} />
+      <rect x={-14} y={-10} width={28} height={4} rx={2} fill="#5E8FA8" opacity={0.8} />
+      <rect x={-14} y={-3} width={20} height={4} rx={2} fill="#5E8FA8" opacity={0.6} />
+      <rect x={-10} y={14} width={20} height={5} rx={2.5} fill="#4C7A92" opacity={0.75} />
+      <circle cx={0} cy={34} r={3} fill="#39424C" />
+    </g>
+    {withHand && <Fist />}
     <defs>
       <linearGradient id="maya-screen" x1="0" y1="0" x2="1" y2="1">
         <stop offset="0%" stopColor="#DFF4FF" stopOpacity={glow} />
@@ -130,70 +149,79 @@ export const PropPhone: React.FC<{ glow?: number }> = ({ glow = 0.8 }) => (
   </g>
 );
 
-export const PropTimer: React.FC<{ progress?: number; label?: string; size?: number }> = ({ progress = 0.1, label, size = 1 }) => {
+export const PropTimer: React.FC<{ progress?: number; label?: string; size?: number; withHand?: boolean }> = ({ progress = 0.1, label, size = 1, withHand = true }) => {
   const p = Math.min(1, Math.max(0, progress));
   const angle = -90 + p * 360;
   return (
     <g transform={`scale(${size})`}>
-      <rect x={-46} y={-34} width={92} height={92} rx={14} fill="#E9503D" stroke={INK} strokeWidth={4.4} />
-      <rect x={-46} y={-34} width={92} height={16} rx={8} fill="#C53E2E" stroke={INK} strokeWidth={3} />
-      <rect x={-14} y={-48} width={28} height={16} rx={5} fill="#F4ECDE" stroke={INK} strokeWidth={3.2} />
-      <circle cx={0} cy={16} r={34} fill={M.cream} stroke={INK} strokeWidth={4} />
-      {Array.from({ length: 12 }).map((_, i) => (
-        <line
-          key={`tt-${i}`}
-          x1={0}
-          y1={16 - 34}
-          x2={0}
-          y2={16 - (i % 3 === 0 ? 27 : 30)}
-          stroke="#8B8375"
-          strokeWidth={i % 3 === 0 ? 2.6 : 1.6}
-          transform={`rotate(${i * 30} 0 16)`}
-        />
-      ))}
-      <line x1={0} y1={16} x2={0} y2={-10} stroke={INK} strokeWidth={4} strokeLinecap="round" transform={`rotate(${angle} 0 16)`} />
-      <circle cx={0} cy={16} r={4} fill={M.coral} stroke={INK} strokeWidth={2} />
-      {label && (
-        <text x={0} y={90} textAnchor="middle" fontFamily="'TechMono', monospace" fontWeight={700} fontSize={22} fill={M.cream}>
-          {label}
-        </text>
-      )}
+      {withHand && <Forearm />}
+      <g transform="translate(34 8)">
+        <rect x={-40} y={-30} width={80} height={80} rx={13} fill="#E9503D" stroke={INK} strokeWidth={4.4} />
+        <rect x={-40} y={-30} width={80} height={14} rx={7} fill="#C53E2E" stroke={INK} strokeWidth={3} />
+        <rect x={-12} y={-42} width={24} height={14} rx={4} fill="#F4ECDE" stroke={INK} strokeWidth={3.2} />
+        <circle cx={0} cy={14} r={29} fill={M.cream} stroke={INK} strokeWidth={4} />
+        {Array.from({ length: 12 }).map((_, i) => (
+          <line
+            key={`tt-${i}`}
+            x1={0}
+            y1={14 - 29}
+            x2={0}
+            y2={14 - (i % 3 === 0 ? 23 : 26)}
+            stroke="#8B8375"
+            strokeWidth={i % 3 === 0 ? 2.4 : 1.5}
+            transform={`rotate(${i * 30} 0 14)`}
+          />
+        ))}
+        <line x1={0} y1={14} x2={0} y2={-10} stroke={INK} strokeWidth={3.6} strokeLinecap="round" transform={`rotate(${angle} 0 14)`} />
+        <circle cx={0} cy={14} r={3.6} fill={M.coral} stroke={INK} strokeWidth={1.8} />
+        {label && (
+          <text x={0} y={82} textAnchor="middle" fontFamily="'TechMono', monospace" fontWeight={700} fontSize={20} fill={M.cream}>
+            {label}
+          </text>
+        )}
+      </g>
+      {withHand && <Fist ry={21} />}
     </g>
   );
 };
 
 export const PropNotebookPen: React.FC<{ frame: number; write?: number }> = ({ frame, write = 0.4 }) => {
   const w = Math.min(1, Math.max(0, write));
-  const jitter = Math.sin(frame * 1.6) * 2.4;
+  const jitter = Math.sin(frame * 1.6) * 1.8;
   return (
-    <g transform="rotate(-8)">
-      {/* notebook */}
-      <g transform="translate(-6 40)">
-        <rect x={-78} y={-44} width={156} height={92} rx={4} fill="#E7DBC5" stroke={INK} strokeWidth={4} />
-        <rect x={-72} y={-38} width={72} height={80} rx={3} fill={M.cream} stroke="#C9B99F" strokeWidth={2} />
-        <rect x={2} y={-38} width={70} height={80} rx={3} fill={M.cream} stroke="#C9B99F" strokeWidth={2} />
-        {Array.from({ length: 5 }).map((_, i) => (
-          <line key={`ln-${i}`} x1={-64} y1={-24 + i * 14} x2={-10} y2={-24 + i * 14} stroke="#D3C4AC" strokeWidth={2} />
+    <g>
+      <Forearm />
+      {/* notebook held at the hand, slightly to the right */}
+      <g transform="translate(46 -2) rotate(-6)">
+        <rect x={-62} y={-34} width={124} height={74} rx={4} fill="#E7DBC5" stroke={INK} strokeWidth={4} />
+        <rect x={-57} y={-29} width={57} height={64} rx={3} fill={M.cream} stroke="#C9B99F" strokeWidth={2} />
+        <rect x={2} y={-29} width={55} height={64} rx={3} fill={M.cream} stroke="#C9B99F" strokeWidth={2} />
+        {Array.from({ length: 4 }).map((_, i) => (
+          <line key={`ln-${i}`} x1={-50} y1={-18 + i * 13} x2={-10} y2={-18 + i * 13} stroke="#D3C4AC" strokeWidth={2} />
         ))}
-        <line x1={-64} y1={-24} x2={-64 + 40 * w} y2={-24} stroke="#3D3A36" strokeWidth={3.4} strokeLinecap="round" />
+        <line x1={-50} y1={-18} x2={-50 + 34 * w} y2={-18} stroke="#3D3A36" strokeWidth={3} strokeLinecap="round" />
         {[0, 1, 2, 3, 4].map((i) => (
-          <circle key={`sp-${i}`} cx={-66} cy={-30 + i * 15} r={4} fill="#B4A48A" stroke={INK} strokeWidth={1.6} />
+          <circle key={`sp-${i}`} cx={-52} cy={-24 + i * 13} r={3.4} fill="#B4A48A" stroke={INK} strokeWidth={1.4} />
         ))}
       </g>
-      {/* pen in the same hand, tip on the line */}
-      <g transform={`rotate(38) translate(${jitter} 0)`}>
-        <rect x={-6} y={-6} width={12} height={78} rx={4} fill={M.coral} stroke={INK} strokeWidth={3.4} />
-        <polygon points="-6,-6 6,-6 0,-18" fill="#F4ECDE" stroke={INK} strokeWidth={3} />
-        <rect x={-6} y={54} width={12} height={10} rx={2} fill={M.gold} stroke={INK} strokeWidth={2.4} />
+      {/* pen angled into the page from the fist */}
+      <g transform={`rotate(35) translate(${jitter} 0)`}>
+        <rect x={-5} y={-34} width={10} height={48} rx={3} fill={M.coral} stroke={INK} strokeWidth={3} />
+        <rect x={-5} y={-34} width={10} height={9} rx={2} fill={M.gold} stroke={INK} strokeWidth={2.2} />
+        <polygon points="-5,14 5,14 0,22" fill="#F4ECDE" stroke={INK} strokeWidth={2.6} />
       </g>
+      <Fist />
     </g>
   );
 };
 
 export const PropTwoFingers: React.FC = () => (
   <g>
-    <rect x={-6} y={-58} width={17} height={58} rx={8.5} fill={M.skin} stroke={INK} strokeWidth={3.6} />
-    <rect x={16} y={-50} width={17} height={50} rx={8.5} fill={M.skin} stroke={INK} strokeWidth={3.6} />
+    <Forearm />
+    <rect x={-4} y={-56} width={16} height={58} rx={8} fill={M.skin} stroke={INK} strokeWidth={3.4} />
+    <rect x={16} y={-48} width={16} height={50} rx={8} fill={M.skin} stroke={INK} strokeWidth={3.4} />
+    <ellipse cx={9} cy={2} rx={20} ry={19} fill={M.skin} stroke={INK} strokeWidth={3.6} />
+    <path d="M 26 -6 Q 36 4 24 14" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
   </g>
 );
 
@@ -279,13 +307,13 @@ export const NightRoom: React.FC<{ frame: number; deskY?: number }> = ({ frame, 
         </g>
 
         {/* pendant lamp, warm cone down onto the desk */}
-        <g transform="translate(470 0)">
+        <g transform="translate(760 0)">
           <line x1={0} y1={0} x2={0} y2={96} stroke="#2A323C" strokeWidth={5} />
           <path d="M -46 96 L 46 96 L 74 140 L -74 140 Z" fill={M.coral} stroke={INK} strokeWidth={5} />
           <ellipse cx={0} cy={140} rx={26} ry={8} fill="#FFE7B8" stroke={INK} strokeWidth={3} />
-          <polygon points="-26,144 26,144 250,760 -250,760" fill="#FFD9A0" opacity={lampGlow} />
+          <polygon points="-26,144 26,144 300,760 -300,760" fill="#FFD9A0" opacity={lampGlow} />
         </g>
-        <ellipse cx={470} cy={deskY - 60} rx={430} ry={140} fill="url(#lamp-pool)" />
+        <ellipse cx={760} cy={deskY - 60} rx={470} ry={150} fill="url(#lamp-pool)" />
 
         {/* wall shelf with a couple of books, no data anywhere */}
         <g transform="translate(100 300)">
