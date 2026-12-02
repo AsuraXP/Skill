@@ -3,6 +3,7 @@ import { interpolate, useCurrentFrame } from 'remotion';
 import { evalCamera, ParallaxLayer } from '../camera/CameraRig';
 import { UniversalCharacter } from '../rig/UniversalCharacter';
 import {
+  DeskShadow,
   DeskSlab,
   MAYA,
   MayaCardigan,
@@ -71,6 +72,7 @@ export const Beat04_Flow: React.FC<{ globalFrame: number }> = ({ globalFrame }) 
       <ParallaxLayer cam={cam} depthFactor={1.24}>
         <DeskSlab frame={globalFrame} y={820}>
           {/* the phone she shoved away, still sliding */}
+          <DeskShadow x={phoneX} y={phoneY + 52} rx={70} ry={11} />
           <g transform={`translate(${phoneX} ${phoneY}) rotate(${18 + slideT * 34})`}>
             <PropPhone glow={0.25} withHand={false} />
           </g>
@@ -80,9 +82,11 @@ export const Beat04_Flow: React.FC<{ globalFrame: number }> = ({ globalFrame }) 
               <line x1={phoneX - 84} y1={phoneY + 6} x2={phoneX - 168} y2={phoneY + 4} />
             </g>
           )}
+          <DeskShadow x={1300} y={818} rx={46} ry={9} />
           <g transform="translate(1300 762)">
             <PropTimer progress={0.94} size={0.9} withHand={false} />
           </g>
+          <DeskShadow x={1180} rx={40} ry={9} />
           <g transform="translate(1180 792)">
             <PropMug frame={globalFrame} />
           </g>

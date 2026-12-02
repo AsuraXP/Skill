@@ -4,6 +4,7 @@ import { evalCamera, ParallaxLayer } from '../camera/CameraRig';
 import { UniversalCharacter } from '../rig/UniversalCharacter';
 import { Expression } from '../types';
 import {
+  DeskShadow,
   DeskSlab,
   MAYA,
   MayaCardigan,
@@ -76,7 +77,8 @@ export const Beat03_Start: React.FC<{ globalFrame: number }> = ({ globalFrame })
 
       <ParallaxLayer cam={cam} depthFactor={1.24}>
         <DeskSlab frame={globalFrame} y={820}>
-          <g transform="translate(1300 762)">
+          <DeskShadow x={1430} y={818} rx={46} ry={9} />
+          <g transform="translate(1430 762)">
             <PropTimer progress={timerProgress} size={0.9} withHand={false} />
           </g>
           {ring > 0 && ring < 1 && (
@@ -85,7 +87,8 @@ export const Beat03_Start: React.FC<{ globalFrame: number }> = ({ globalFrame })
               <circle cx={0} cy={0} r={16 + ring * 90} fill="none" stroke="#F2C14E" strokeWidth={3} opacity={0.6} />
             </g>
           )}
-          <g transform="translate(1640 820)">
+          <DeskShadow x={1600} y={826} rx={72} ry={11} />
+          <g transform="translate(1600 820)">
             <PropPaperStack frame={globalFrame} />
           </g>
         </DeskSlab>

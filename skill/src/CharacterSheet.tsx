@@ -154,10 +154,10 @@ export const CharacterSheet: React.FC = () => (
       <g transform="translate(1770 828)">
         <PropMug frame={70} />
       </g>
-      <g transform="translate(1300 1000) scale(1.1)">
+      <g transform="translate(1268 962) scale(1.05)">
         <PropTwoFingers />
       </g>
-      <text x={1330} y={1010} fontFamily="'TechMono', monospace" fontSize={17} fill="#5B564D">
+      <text x={1240} y={1030} fontFamily="'TechMono', monospace" fontSize={17} fill="#5B564D">
         &ldquo;two minutes&rdquo;
       </text>
       {POSES.map((pose, i) => (

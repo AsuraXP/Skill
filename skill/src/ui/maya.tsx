@@ -351,12 +351,24 @@ export const NightRoom: React.FC<{ frame: number; deskY?: number }> = ({ frame, 
   );
 };
 
+export const DeskShadow: React.FC<{ x: number; y?: number; rx?: number; ry?: number }> = ({ x, y = 822, rx = 54, ry = 10 }) => (
+  <ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#120C08" opacity={0.4} />
+);
+
 export const DeskSlab: React.FC<{ frame: number; y?: number; children?: React.ReactNode }> = ({ frame, y = 880, children }) => (
   <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: 'absolute', inset: 0 }}>
+    <defs>
+      <linearGradient id="desk-front" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stopColor="#3A281E" />
+        <stop offset="45%" stopColor="#2E2018" />
+        <stop offset="100%" stopColor="#1B1310" />
+      </linearGradient>
+    </defs>
     {/* desk surface */}
     <rect x={-40} y={y} width={2000} height={40} fill={M.woodLight} stroke={INK} strokeWidth={4} />
-    <rect x={-40} y={y + 34} width={2000} height={1080 - y - 34} fill={M.wood} />
+    <rect x={-40} y={y + 34} width={2000} height={1080 - y - 34} fill="url(#desk-front)" />
     <rect x={-40} y={y + 34} width={2000} height={10} fill={M.woodDark} opacity={0.6} />
+    <line x1={-40} y1={y + 44} x2={1960} y2={y + 44} stroke="#5A4232" strokeWidth={2} opacity={0.5} />
     {Array.from({ length: 16 }).map((_, i) => (
       <line
         key={`grain-desk-${i}`}
@@ -370,7 +382,7 @@ export const DeskSlab: React.FC<{ frame: number; y?: number; children?: React.Re
       />
     ))}
     {/* soft lamp pool on the desk */}
-    <ellipse cx={470} cy={y + 26} rx={360} ry={26} fill="#FFD9A0" opacity={0.13} />
+    <ellipse cx={760} cy={y + 26} rx={420} ry={30} fill="#FFD9A0" opacity={0.14} />
     {children}
     {/* a pencil and a stray eraser give the desk some life */}
     <g transform={`translate(1640 ${y - 4}) rotate(-9)`}>

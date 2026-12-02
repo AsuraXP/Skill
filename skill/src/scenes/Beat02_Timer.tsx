@@ -3,7 +3,7 @@ import { useCurrentFrame } from 'remotion';
 import { evalCamera, ParallaxLayer } from '../camera/CameraRig';
 import { UniversalCharacter } from '../rig/UniversalCharacter';
 import { Expression, Pose } from '../types';
-import { DeskSlab, MAYA, MayaCardigan, MayaHeadphones, NightRoom, PropMug, PropTimer } from '../ui/maya';
+import { DeskShadow, DeskSlab, MAYA, MayaCardigan, MayaHeadphones, NightRoom, PropMug, PropTimer } from '../ui/maya';
 import { getBeatTiming } from '../utils/timings';
 import timingsJson from '../timings.json';
 
@@ -61,6 +61,7 @@ export const Beat02_Timer: React.FC<{ globalFrame: number }> = ({ globalFrame })
 
       <ParallaxLayer cam={cam} depthFactor={1.24}>
         <DeskSlab frame={globalFrame} y={820}>
+          <DeskShadow x={1420} rx={40} ry={9} />
           <g transform="translate(1420 792)">
             <PropMug frame={globalFrame} />
           </g>
