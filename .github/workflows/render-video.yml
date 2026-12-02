@@ -80,6 +80,9 @@ jobs:
       - name: Typecheck composition
         run: npm run typecheck
 
+      - name: Render character sheet
+        run: npx remotion still src/index.ts CharacterSheet deliverables/character_sheet.png
+
       - name: Run pre-render audit, audio mix, single bundle & DOM layout check
         env:
           COMPOSITION_ID: ${{ github.event.inputs.composition || 'MainVideo' }}
@@ -272,6 +275,7 @@ jobs:
           path: |
             skill/deliverables/final_video.mp4
             skill/deliverables/subtitles.srt
+            skill/deliverables/character_sheet.png
             skill/deliverables/qa_report.json
             skill/deliverables/layout_audit.json
             skill/deliverables/plan_audit.json

@@ -1,11 +1,11 @@
 import React from 'react';
-import { Audio, Sequence, staticFile } from 'remotion';
+import { Audio, Sequence, staticFile, useCurrentFrame } from 'remotion';
 import { EMBEDDED_FONT_CSS } from './fonts';
-import { Beat01_Hook } from './scenes/Beat01_Hook';
-import { Beat02_Rule } from './scenes/Beat02_Rule';
-import { Beat03_Sprint } from './scenes/Beat03_Sprint';
-import { Beat04_Cost } from './scenes/Beat04_Cost';
-import { Beat05_Start } from './scenes/Beat05_Start';
+import { Beat01_Deal } from './scenes/Beat01_Deal';
+import { Beat02_Timer } from './scenes/Beat02_Timer';
+import { Beat03_Start } from './scenes/Beat03_Start';
+import { Beat04_Flow } from './scenes/Beat04_Flow';
+import { Beat05_Quit } from './scenes/Beat05_Quit';
 import audioPlan from './audio_plan.json';
 
 const byId = (id: string, fallbackFrom: number, fallbackDur: number) => {
@@ -17,35 +17,36 @@ const byId = (id: string, fallbackFrom: number, fallbackDur: number) => {
 };
 
 export const MainVideo: React.FC = () => {
-  const b1 = byId('hook_avoid', 0, 225);
-  const b2 = byId('rule_under_two', 225, 375);
-  const b3 = byId('rule_big_task', 600, 405);
-  const b4 = byId('why_it_works', 1005, 405);
-  const b5 = byId('cta_start', 1410, 390);
+  const globalFrame = useCurrentFrame();
+  const b1 = byId('deal_night', 0, 300);
+  const b2 = byId('two_minutes', 300, 375);
+  const b3 = byId('first_minute', 675, 420);
+  const b4 = byId('hard_part', 1095, 330);
+  const b5 = byId('give_two', 1425, 375);
 
   return (
-    <div style={{ width: 1920, height: 1080, backgroundColor: '#141518', position: 'relative', overflow: 'hidden' }}>
+    <div style={{ width: 1920, height: 1080, backgroundColor: '#101821', position: 'relative', overflow: 'hidden' }}>
       <style>{EMBEDDED_FONT_CSS}</style>
       <Audio src={staticFile('audio_mix.wav')} />
 
       <Sequence from={b1.from} durationInFrames={b1.durationInFrames}>
-        <Beat01_Hook />
+        <Beat01_Deal globalFrame={globalFrame} />
       </Sequence>
 
       <Sequence from={b2.from} durationInFrames={b2.durationInFrames}>
-        <Beat02_Rule />
+        <Beat02_Timer globalFrame={globalFrame} />
       </Sequence>
 
       <Sequence from={b3.from} durationInFrames={b3.durationInFrames}>
-        <Beat03_Sprint />
+        <Beat03_Start globalFrame={globalFrame} />
       </Sequence>
 
       <Sequence from={b4.from} durationInFrames={b4.durationInFrames}>
-        <Beat04_Cost />
+        <Beat04_Flow globalFrame={globalFrame} />
       </Sequence>
 
       <Sequence from={b5.from} durationInFrames={b5.durationInFrames}>
-        <Beat05_Start />
+        <Beat05_Quit globalFrame={globalFrame} />
       </Sequence>
     </div>
   );

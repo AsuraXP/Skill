@@ -1,127 +1,124 @@
 {
-  "title": "The 2-Minute Rule",
+  "title": "Two Minutes, Then You Can Quit",
   "language": "en-US",
   "fps": 30,
   "width": 1920,
   "height": 1080,
   "sources": [
-    "user brief: 60-second motivational short explaining the two-minute rule"
+    "user brief: character-led short, no charts, graphs, maps or diagrams"
   ],
   "ambientBed": "none",
   "underscore": "wonder_pad",
   "beats": [
     {
-      "id": "hook_avoid",
+      "id": "deal_night",
       "fromFrame": 0,
-      "durationFrames": 225,
-      "words": "Can't start the thing you keep avoiding? Try the two-minute rule.",
+      "durationFrames": 300,
+      "words": "Maya has a thing to do. She has had it for eleven days now. So she makes a deal with herself.",
       "voice": "brian",
       "speechOffsetSec": 0.15,
       "lengthScale": 1.0,
-      "visualMode": "editorial",
-      "framing": "desk_push_in",
-      "ambientBed": "none",
+      "visualMode": "character",
+      "framing": "desk_medium_push",
+      "ambientBed": "room_tone",
       "underscore": "tension_pulse",
       "is3D": false,
       "allowPause": true,
       "allowSettle": true,
       "allowFadeIn": true,
-      "characters": [],
+      "characters": ["maya"],
       "sfxCues": [
-        { "offsetSec": 0.15, "kind": "paper_flip", "gain": 0.7, "pan": -0.25 },
-        { "offsetSec": 3.3, "kind": "ui_pop", "gain": 0.55, "pan": 0.25 }
+        { "offsetSec": 0.2, "kind": "ui_pop", "gain": 0.4, "pan": -0.2 },
+        { "offsetSec": 3.6, "kind": "paper_flip", "gain": 0.45, "pan": 0.25 }
       ],
-      "visualBrief": "A cream task list on a dark desk carries the words CAN'T START?, with a single looming item and a 2:00 timer card beside it."
+      "visualBrief": "Maya sits at her night desk lit by a warm pendant lamp, phone glow on her face, a fat pile of untouched paper beside a cold mug. Deadpan, then a flicker of panic, then resolve."
     },
     {
-      "id": "rule_under_two",
-      "fromFrame": 225,
+      "id": "two_minutes",
+      "fromFrame": 300,
       "durationFrames": 375,
-      "words": "If a task takes less than two minutes, do it now. Reply to the email. Wash the one dish. Fill out the form.",
+      "words": "Two minutes. Not to finish it. Not to do it well. Just to start. And she's allowed to quit when the timer rings.",
       "voice": "brian",
       "speechOffsetSec": 0.15,
       "lengthScale": 1.0,
-      "visualMode": "editorial",
-      "framing": "wide_list",
-      "ambientBed": "none",
-      "underscore": "driving_tech",
-      "is3D": false,
-      "allowPause": true,
-      "characters": [],
-      "sfxCues": [
-        { "offsetSec": 3.9, "kind": "ui_pop", "gain": 0.6, "pan": 0.2 },
-        { "offsetSec": 5.7, "kind": "ui_pop", "gain": 0.6, "pan": 0.2 },
-        { "offsetSec": 7.6, "kind": "ui_pop", "gain": 0.6, "pan": 0.2 },
-        { "offsetSec": 9.4, "kind": "chime", "gain": 0.45, "pan": 0.1 }
-      ],
-      "visualBrief": "Three small task cards snap in one by one with hand-drawn check marks while the headline reads UNDER 2:00 / DO IT NOW."
-    },
-    {
-      "id": "rule_big_task",
-      "fromFrame": 600,
-      "durationFrames": 405,
-      "words": "If it's bigger, commit to two minutes only. Open the document. Write one bad sentence. You can stop when the timer rings.",
-      "voice": "brian",
-      "speechOffsetSec": 0.15,
-      "lengthScale": 1.0,
-      "visualMode": "editorial",
-      "framing": "split_desk",
-      "ambientBed": "none",
-      "underscore": "driving_tech",
-      "is3D": false,
-      "allowPause": true,
-      "characters": [],
-      "sfxCues": [
-        { "offsetSec": 2.9, "kind": "paper_flip", "gain": 0.5, "pan": -0.3 },
-        { "offsetSec": 3.4, "kind": "typewriter", "gain": 0.5, "pan": -0.2 },
-        { "offsetSec": 8.4, "kind": "thud", "gain": 0.5, "pan": 0.15 }
-      ],
-      "visualBrief": "A draft page types out one deliberately bad sentence while a large analog countdown drains from 2:00 to nearly zero; a STOP = ALLOWED stamp lands."
-    },
-    {
-      "id": "why_it_works",
-      "fromFrame": 1005,
-      "durationFrames": 405,
-      "words": "Because starting is the expensive part. Your brain dreads the whole task, not the first two minutes of it. Once you begin, the hard part is done.",
-      "voice": "brian",
-      "speechOffsetSec": 0.15,
-      "lengthScale": 1.0,
-      "visualMode": "schematic",
-      "framing": "night_diagram",
-      "ambientBed": "none",
+      "visualMode": "character",
+      "framing": "chest_timer_insert",
+      "ambientBed": "room_tone",
       "underscore": "wonder_pad",
       "is3D": false,
       "allowPause": true,
-      "characters": [],
+      "characters": ["maya"],
       "sfxCues": [
-        { "offsetSec": 0.2, "kind": "riser", "gain": 0.4, "pan": 0.0 },
-        { "offsetSec": 6.1, "kind": "sub_drop", "gain": 0.5, "pan": 0.0 }
+        { "offsetSec": 2.1, "kind": "click", "gain": 0.7, "pan": 0.1 },
+        { "offsetSec": 2.35, "kind": "click", "gain": 0.5, "pan": -0.1 }
       ],
-      "visualBrief": "A huge dark mountain labeled THE WHOLE TASK dwarfs a small lit FIRST 2 MINUTES step at its base, above the line STARTING IS THE EXPENSIVE PART."
+      "visualBrief": "She lifts a small coral cube timer, twists the dial, and holds it between herself and the camera; a small shrug closes the deal."
     },
     {
-      "id": "cta_start",
-      "fromFrame": 1410,
-      "durationFrames": 390,
-      "words": "So pick one thing you've been putting off. Set two minutes. Start. That's the whole trick.",
+      "id": "first_minute",
+      "fromFrame": 675,
+      "durationFrames": 420,
+      "words": "The first minute is ugly. The second one is worse. Then the timer rings... and she doesn't stop.",
+      "voice": "brian",
+      "speechOffsetSec": 0.15,
+      "lengthScale": 1.0,
+      "visualMode": "character",
+      "framing": "close_hands_face",
+      "ambientBed": "room_tone",
+      "underscore": "driving_tech",
+      "is3D": false,
+      "allowPause": true,
+      "characters": ["maya"],
+      "sfxCues": [
+        { "offsetSec": 2.4, "kind": "typewriter", "gain": 0.45, "pan": -0.2 },
+        { "offsetSec": 6.2, "kind": "typewriter", "gain": 0.4, "pan": -0.15 },
+        { "offsetSec": 10.6, "kind": "chime", "gain": 0.5, "pan": 0.2 }
+      ],
+      "visualBrief": "Close on her hands: notebook open, pen scratching one stubborn line. She panics, then settles, then the desk timer rings and she keeps writing."
+    },
+    {
+      "id": "hard_part",
+      "fromFrame": 1095,
+      "durationFrames": 330,
+      "words": "Because starting was the hard part. The task was never the monster. The waiting was.",
+      "voice": "brian",
+      "speechOffsetSec": 0.15,
+      "lengthScale": 1.0,
+      "visualMode": "character",
+      "framing": "wide_desk_pullout",
+      "ambientBed": "room_tone",
+      "underscore": "wonder_pad",
+      "is3D": false,
+      "allowPause": true,
+      "characters": ["maya"],
+      "sfxCues": [
+        { "offsetSec": 0.5, "kind": "whoosh", "gain": 0.4, "pan": 0.3 },
+        { "offsetSec": 4.1, "kind": "sub_drop", "gain": 0.35, "pan": 0.0 }
+      ],
+      "visualBrief": "She shoves the phone across the desk and keeps writing, smiling. The camera pulls back to reveal the whole warm night room."
+    },
+    {
+      "id": "give_two",
+      "fromFrame": 1425,
+      "durationFrames": 375,
+      "words": "Give it two minutes. That's the whole deal. Then you can quit — and honestly, you probably won't.",
       "voice": "brian",
       "speechOffsetSec": 0.2,
       "lengthScale": 1.0,
-      "visualMode": "editorial",
-      "framing": "paper_to_endcard",
-      "ambientBed": "none",
+      "visualMode": "character",
+      "framing": "front_two_fingers",
+      "ambientBed": "room_tone",
       "underscore": "wonder_pad",
       "is3D": false,
       "allowPause": true,
       "allowSettle": true,
       "allowFadeOut": true,
-      "characters": [],
+      "characters": ["maya"],
       "sfxCues": [
-        { "offsetSec": 2.9, "kind": "ui_pop", "gain": 0.55, "pan": 0.2 },
-        { "offsetSec": 4.8, "kind": "click", "gain": 0.7, "pan": 0.0 },
-        { "offsetSec": 6.6, "kind": "lock_chord", "gain": 0.55, "pan": 0.0 }
+        { "offsetSec": 0.3, "kind": "ui_pop", "gain": 0.45, "pan": 0.0 },
+        { "offsetSec": 6.4, "kind": "lock_chord", "gain": 0.5, "pan": 0.0 }
       ],
-      "visualBrief": "A three-step checklist on warm paper and a big persimmon START button, then the film resolves to the end card THE 2-MINUTE RULE / START SMALL. START NOW."
+      "visualBrief": "Maya turns to camera, holds up two fingers with a small smile, and finishes with a shrug that says: you probably won't quit."
     }
   ]
 }
