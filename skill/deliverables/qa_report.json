@@ -9,7 +9,7 @@
     "audioChannels": 2,
     "durationSec": 60.0,
     "avDeltaSec": 0.0,
-    "bitrateKbps": 2143
+    "bitrateKbps": 2130
   },
   "audio": {
     "integratedLufs": -14.2,
@@ -17,71 +17,71 @@
     "truePeakDbfs": -1.4,
     "lrBalanceDeltaDb": 0.0,
     "longSilencesSec": [],
-    "voActiveDbfs": -15.58,
+    "voActiveDbfs": -15.64,
     "bedSfxActiveDbfs": -47.21,
-    "speechToBedSnrDb": 31.63,
+    "speechToBedSnrDb": 31.58,
     "clippedSamples": 0
   },
   "beats": [
     {
       "id": "deal_night",
-      "meanLuma": 46.9,
+      "meanLuma": 48.5,
       "contrastSpan": 121.0,
-      "edgeDensityPct": 20.9,
-      "centerEdgeDensityPct": 32.3,
-      "fullMad": 9.19,
-      "earlyMad": 7.32,
-      "lateMad": 4.87
+      "edgeDensityPct": 20.7,
+      "centerEdgeDensityPct": 31.9,
+      "fullMad": 9.14,
+      "earlyMad": 7.34,
+      "lateMad": 4.85
     },
     {
       "id": "two_minutes",
-      "meanLuma": 44.5,
-      "contrastSpan": 89.0,
-      "edgeDensityPct": 18.4,
-      "centerEdgeDensityPct": 28.2,
+      "meanLuma": 46.1,
+      "contrastSpan": 88.0,
+      "edgeDensityPct": 18.2,
+      "centerEdgeDensityPct": 27.8,
       "fullMad": 7.9,
-      "earlyMad": 7.53,
+      "earlyMad": 7.55,
       "lateMad": 2.57
     },
     {
       "id": "first_minute",
-      "meanLuma": 52.5,
+      "meanLuma": 54.0,
       "contrastSpan": 173.0,
       "edgeDensityPct": 21.4,
-      "centerEdgeDensityPct": 34.0,
-      "fullMad": 11.39,
-      "earlyMad": 6.54,
-      "lateMad": 8.79
+      "centerEdgeDensityPct": 33.8,
+      "fullMad": 11.26,
+      "earlyMad": 6.52,
+      "lateMad": 8.7
     },
     {
       "id": "hard_part",
-      "meanLuma": 47.6,
-      "contrastSpan": 135.1,
+      "meanLuma": 49.3,
+      "contrastSpan": 135.0,
       "edgeDensityPct": 19.8,
-      "centerEdgeDensityPct": 30.7,
-      "fullMad": 9.99,
-      "earlyMad": 9.76,
-      "lateMad": 1.83
+      "centerEdgeDensityPct": 30.6,
+      "fullMad": 9.89,
+      "earlyMad": 9.66,
+      "lateMad": 1.84
     },
     {
       "id": "give_two",
-      "meanLuma": 47.1,
+      "meanLuma": 48.8,
       "contrastSpan": 108.0,
-      "edgeDensityPct": 20.2,
-      "centerEdgeDensityPct": 31.6,
-      "fullMad": 7.6,
-      "earlyMad": 4.8,
-      "lateMad": 5.35
+      "edgeDensityPct": 19.4,
+      "centerEdgeDensityPct": 30.6,
+      "fullMad": 7.58,
+      "earlyMad": 4.81,
+      "lateMad": 5.32
     }
   ],
   "errors": [],
   "warnings": [],
   "notes": [
     "Nearby beats deal_night and two_minutes have similar sampled frames (diff=9.2); continuity/reaction may be intentional\u2014review against the edit.",
-    "Nearby beats deal_night and first_minute have similar sampled frames (diff=10.1); continuity/reaction may be intentional\u2014review against the edit.",
+    "Nearby beats deal_night and first_minute have similar sampled frames (diff=10.0); continuity/reaction may be intentional\u2014review against the edit.",
     "Nearby beats deal_night and hard_part have similar sampled frames (diff=8.5); continuity/reaction may be intentional\u2014review against the edit.",
     "Nearby beats two_minutes and hard_part have similar sampled frames (diff=9.2); continuity/reaction may be intentional\u2014review against the edit.",
     "Nearby beats two_minutes and give_two have similar sampled frames (diff=9.1); continuity/reaction may be intentional\u2014review against the edit.",
-    "Nearby beats first_minute and hard_part have similar sampled frames (diff=10.5); continuity/reaction may be intentional\u2014review against the edit."
+    "Nearby beats first_minute and hard_part have similar sampled frames (diff=10.4); continuity/reaction may be intentional\u2014review against the edit."
   ]
 }
