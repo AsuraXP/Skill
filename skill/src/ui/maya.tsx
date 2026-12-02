@@ -359,9 +359,9 @@ export const DeskSlab: React.FC<{ frame: number; y?: number; children?: React.Re
   <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: 'absolute', inset: 0 }}>
     <defs>
       <linearGradient id="desk-front" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stopColor="#3A281E" />
-        <stop offset="45%" stopColor="#2E2018" />
-        <stop offset="100%" stopColor="#1B1310" />
+        <stop offset="0%" stopColor="#4A3527" />
+        <stop offset="42%" stopColor="#39281D" />
+        <stop offset="100%" stopColor="#251A13" />
       </linearGradient>
     </defs>
     {/* desk surface */}
