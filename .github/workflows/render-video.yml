@@ -108,6 +108,7 @@ jobs:
         with:
           name: prep-bundle
           retention-days: 1
+          include-hidden-files: true
           path: |
             skill/.ci_work/
             skill/public/audio_mix.wav
@@ -186,6 +187,7 @@ jobs:
         with:
           name: render-segs-${{ matrix.job_id }}
           retention-days: 1
+          include-hidden-files: true
           path: skill/.ci_work/segs/
 
   finalize:
@@ -314,15 +316,17 @@ jobs:
       - name: Collect deliverables and logs
         run: |
           set -u
-          W="$GITHUB_WORKSPACE"
+          W="$GITHUB_WORKSPACE/skill"
           mkdir -p deliverables/logs
+          # Artifact downloads may nest under skill/ depending on layout
           if [ -d skill/deliverables ]; then cp -a skill/deliverables/. deliverables/ 2>/dev/null || true; fi
+          rm -f deliverables/subtitles.building.srt
           for f in $(find "$W" -name '*.log' -not -path '*/node_modules/*' | head -40); do
             cp "$f" "deliverables/logs/$(basename "$f")" 2>/dev/null || true
           done
-          V=$(find "$W" -name final_video.mp4 -not -path '*/node_modules/*' | head -1)
+          V=$(find "$W" -maxdepth 4 -name final_video.mp4 -not -path '*/node_modules/*' | head -1)
           if [ -n "$V" ]; then cp "$V" deliverables/final_video.mp4; fi
-          S=$(find "$W" -name subtitles.srt -not -path '*/node_modules/*' | head -1)
+          S=$(find "$W" -maxdepth 4 -name subtitles.srt -not -path '*/node_modules/*' | head -1)
           if [ -n "$S" ]; then cp "$S" deliverables/subtitles.srt; fi
           if [ -f skill/src/audio_plan.json ]; then cp skill/src/audio_plan.json src/audio_plan.json; fi
           if [ -f skill/src/timings.json ]; then cp skill/src/timings.json src/timings.json; fi

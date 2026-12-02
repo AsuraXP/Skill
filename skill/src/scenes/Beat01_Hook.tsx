@@ -35,18 +35,10 @@ export const Beat01_Hook: React.FC = () => {
       {/* Ghost timer numeral in the back wall */}
       <ParallaxLayer cam={cam} depthFactor={0.82}>
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
-          <text
-            x={40}
-            y={1050}
-            fontFamily="'TechMono', monospace"
-            fontWeight={700}
-            fontSize={300}
-            fill="#202227"
-            opacity={0.9}
-            letterSpacing="-0.04em"
-          >
-            2:00
-          </text>
+          <circle cx={430} cy={880} r={330} fill="none" stroke="#212328" strokeWidth={34} />
+          <circle cx={430} cy={880} r={252} fill="none" stroke="#1D1F24" strokeWidth={3} strokeDasharray="10 18" />
+          <line x1={430} y1={612} x2={430} y2={742} stroke="#25272D" strokeWidth={16} strokeLinecap="round" />
+          <line x1={430} y1={880} x2={586} y2={812} stroke="#25272D" strokeWidth={12} strokeLinecap="round" />
         </svg>
       </ParallaxLayer>
 
@@ -71,13 +63,13 @@ export const Beat01_Hook: React.FC = () => {
             </text>
 
             {/* Marker underline sits behind the headline */}
-            <rect x={58} y={368} width={470 * underline} height={22} rx={6} fill={T.accent} opacity={0.42} />
+            <rect x={58} y={378} width={470 * underline} height={22} rx={6} fill={T.accent} opacity={0.42} />
 
             <g opacity={headIn} transform={`translate(0 ${(1 - headIn) * 26})`}>
-              <text x={58} y={264} fontFamily="'EditorialSerif', serif" fontWeight={700} fontSize={132} fill={T.ink} letterSpacing="-0.02em">
+              <text x={58} y={264} fontFamily="'EditorialSerif', serif" fontWeight={700} fontSize={124} fill={T.ink} letterSpacing="-0.02em">
                 CAN'T
               </text>
-              <text x={58} y={398} fontFamily="'EditorialSerif', serif" fontWeight={700} fontSize={132} fill={T.ink} letterSpacing="-0.02em">
+              <text x={58} y={412} fontFamily="'EditorialSerif', serif" fontWeight={700} fontSize={124} fill={T.ink} letterSpacing="-0.02em">
                 START?
               </text>
             </g>
