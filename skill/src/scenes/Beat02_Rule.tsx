@@ -41,9 +41,10 @@ export const Beat02_Rule: React.FC = () => {
           {Array.from({ length: 7 }).map((_, i) => (
             <line key={`rl-${i}`} x1={100} y1={250 + i * 96} x2={820} y2={250 + i * 96} stroke="#26282D" strokeWidth={2} />
           ))}
-          <text x={140} y={1000} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={180} fill="#1B1D21" letterSpacing="-0.05em">
-            ≤ 2:00
-          </text>
+          <circle cx={196} cy={944} r={214} fill="none" stroke="#22242A" strokeWidth={26} />
+          <circle cx={196} cy={944} r={150} fill="none" stroke="#1E2025" strokeWidth={3} strokeDasharray="12 16" />
+          <line x1={196} y1={944} x2={196} y2={800} stroke="#26282F" strokeWidth={12} strokeLinecap="round" />
+          <line x1={196} y1={944} x2={318} y2={900} stroke="#26282F" strokeWidth={9} strokeLinecap="round" />
         </svg>
       </ParallaxLayer>
 

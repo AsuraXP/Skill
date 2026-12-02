@@ -65,16 +65,18 @@ export const Beat04_Cost: React.FC = () => {
           <g opacity={rise} transform={`translate(0 ${(1 - rise) * 150})`}>
             <polygon
               points="40,986 300,752 470,808 690,596 900,470 1180,360 1370,548 1540,510 1690,660 1890,986"
-              fill="#232529"
-              stroke="#3A3D44"
+              fill="#2C313A"
+              stroke="#4B515D"
               strokeWidth={5}
             />
-            <polygon points="40,986 300,752 470,808 690,596 900,470 1180,360 1370,548 1540,510 1690,660 1890,986 1890,1070 40,1070" fill="#1A1B1F" opacity={0.85} />
+            <polygon points="40,986 300,752 470,808 690,596 900,470 1180,360 1370,548 1540,510 1690,660 1890,986 1890,1070 40,1070" fill="#20242B" opacity={0.9} />
+            <polygon points="40,986 300,752 470,808 690,596 900,470 1180,360 1180,986" fill="#363C47" opacity={0.55} />
+            <line x1={300} y1={752} x2={1180} y2={360} stroke="#6A7280" strokeWidth={4} opacity={0.5} />
             <polygon points="1180,360 1116,444 1148,432 1172,462 1200,424 1244,448" fill={T.cream} opacity={0.9} />
 
             {/* Ridge shading */}
-            <line x1={1180} y1={360} x2={1000} y2={986} stroke="#2E3138" strokeWidth={3} opacity={0.8} />
-            <line x1={1180} y1={360} x2={1460} y2={986} stroke="#2E3138" strokeWidth={3} opacity={0.8} />
+            <line x1={1180} y1={360} x2={1000} y2={986} stroke="#454B56" strokeWidth={3} opacity={0.85} />
+            <line x1={1180} y1={360} x2={1460} y2={986} stroke="#454B56" strokeWidth={3} opacity={0.85} />
           </g>
 
           {/* SUMMIT FLAG */}

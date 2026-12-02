@@ -53,12 +53,12 @@ export const Stage: React.FC<{
       <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: 'absolute', inset: 0 }}>
         <defs>
           <linearGradient id="tm-desk" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor={isPaper ? '#F7F0E4' : isNight ? '#101114' : '#212227'} />
-            <stop offset="62%" stopColor={isPaper ? '#F2E8D8' : isNight ? '#141518' : '#1A1B1F'} />
-            <stop offset="100%" stopColor={isPaper ? '#E8DCC8' : isNight ? '#0C0D0F' : '#131417'} />
+            <stop offset="0%" stopColor={isPaper ? '#EFE6D6' : isNight ? '#101114' : '#212227'} />
+            <stop offset="62%" stopColor={isPaper ? '#EADFCC' : isNight ? '#141518' : '#1A1B1F'} />
+            <stop offset="100%" stopColor={isPaper ? '#DFD2BB' : isNight ? '#0C0D0F' : '#131417'} />
           </linearGradient>
           <radialGradient id="tm-glow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor={isPaper ? '#FFF6E4' : '#FFD9A8'} stopOpacity={isPaper ? 0.85 : 0.2} />
+            <stop offset="0%" stopColor={isPaper ? '#FFF6E4' : '#FFD9A8'} stopOpacity={isPaper ? 0.55 : 0.2} />
             <stop offset="60%" stopColor={isPaper ? '#FBEBCF' : '#FFC98E'} stopOpacity={isPaper ? 0.35 : 0.07} />
             <stop offset="100%" stopColor="#FFC98E" stopOpacity={0} />
           </radialGradient>

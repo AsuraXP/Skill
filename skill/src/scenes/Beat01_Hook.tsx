@@ -63,13 +63,13 @@ export const Beat01_Hook: React.FC = () => {
             </text>
 
             {/* Marker underline sits behind the headline */}
-            <rect x={58} y={378} width={470 * underline} height={22} rx={6} fill={T.accent} opacity={0.42} />
+            <rect x={58} y={442} width={470 * underline} height={22} rx={6} fill={T.accent} opacity={0.42} />
 
             <g opacity={headIn} transform={`translate(0 ${(1 - headIn) * 26})`}>
               <text x={58} y={264} fontFamily="'EditorialSerif', serif" fontWeight={700} fontSize={124} fill={T.ink} letterSpacing="-0.02em">
                 CAN'T
               </text>
-              <text x={58} y={412} fontFamily="'EditorialSerif', serif" fontWeight={700} fontSize={124} fill={T.ink} letterSpacing="-0.02em">
+              <text x={58} y={420} fontFamily="'EditorialSerif', serif" fontWeight={700} fontSize={124} fill={T.ink} letterSpacing="-0.02em">
                 START?
               </text>
             </g>
