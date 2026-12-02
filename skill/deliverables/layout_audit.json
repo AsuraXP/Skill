@@ -18,7 +18,7 @@
       "textAreaPct": 14.92,
       "visibleSvgShapes": 174,
       "visibleCanvases": 0,
-      "issueCount": 1
+      "issueCount": 0
     },
     {
       "beatId": "hook_avoid",
@@ -28,35 +28,35 @@
       "textAreaPct": 15.74,
       "visibleSvgShapes": 175,
       "visibleCanvases": 0,
-      "issueCount": 1
+      "issueCount": 0
     },
     {
       "beatId": "rule_under_two",
       "frame": 233,
-      "textCount": 2,
-      "totalChars": 13,
-      "textAreaPct": 6.53,
-      "visibleSvgShapes": 71,
+      "textCount": 1,
+      "totalChars": 7,
+      "textAreaPct": 0.24,
+      "visibleSvgShapes": 75,
       "visibleCanvases": 0,
       "issueCount": 0
     },
     {
       "beatId": "rule_under_two",
       "frame": 412,
-      "textCount": 10,
-      "totalChars": 87,
-      "textAreaPct": 15.44,
-      "visibleSvgShapes": 83,
+      "textCount": 9,
+      "totalChars": 81,
+      "textAreaPct": 9.57,
+      "visibleSvgShapes": 87,
       "visibleCanvases": 0,
       "issueCount": 0
     },
     {
       "beatId": "rule_under_two",
       "frame": 595,
-      "textCount": 14,
-      "totalChars": 135,
-      "textAreaPct": 17.2,
-      "visibleSvgShapes": 92,
+      "textCount": 13,
+      "totalChars": 129,
+      "textAreaPct": 11.36,
+      "visibleSvgShapes": 96,
       "visibleCanvases": 0,
       "issueCount": 0
     },
@@ -96,7 +96,7 @@
       "textCount": 1,
       "totalChars": 12,
       "textAreaPct": 0.43,
-      "visibleSvgShapes": 110,
+      "visibleSvgShapes": 112,
       "visibleCanvases": 0,
       "issueCount": 0
     },
@@ -106,7 +106,7 @@
       "textCount": 5,
       "totalChars": 71,
       "textAreaPct": 8.73,
-      "visibleSvgShapes": 114,
+      "visibleSvgShapes": 116,
       "visibleCanvases": 0,
       "issueCount": 0
     },
@@ -116,7 +116,7 @@
       "textCount": 7,
       "totalChars": 129,
       "textAreaPct": 11.09,
-      "visibleSvgShapes": 114,
+      "visibleSvgShapes": 116,
       "visibleCanvases": 0,
       "issueCount": 0
     },
@@ -152,8 +152,5 @@
     }
   ],
   "runtimeErrors": [],
-  "warnings": [
-    "[hook_avoid] Text overlap (396x6px): \"CAN'T\" vs \"START?\"",
-    "[hook_avoid] Text overlap (407x6px): \"CAN'T\" vs \"START?\""
-  ]
+  "warnings": []
 }

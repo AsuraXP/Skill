@@ -18,7 +18,6 @@
     "Average visual beat duration is 12.00s; judge the pacing against the brief.",
     "Average spoken beat is 19.8 words; review aloud for clarity and cadence.",
     "[Beat01_Hook.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.",
-    "[Beat02_Rule.tsx] Text nodes outnumber detected visual primitives; assess readability and fit to the intended style.",
     "[Beat02_Rule.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.",
     "[Beat03_Sprint.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.",
     "[Beat04_Cost.tsx] No vignette detected; add one only if it supports the shot's lighting/composition.",

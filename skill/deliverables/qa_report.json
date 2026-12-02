@@ -9,7 +9,7 @@
     "audioChannels": 2,
     "durationSec": 60.0,
     "avDeltaSec": 0.0,
-    "bitrateKbps": 1764
+    "bitrateKbps": 1769
   },
   "audio": {
     "integratedLufs": -14.2,
@@ -27,20 +27,20 @@
       "id": "hook_avoid",
       "meanLuma": 109.0,
       "contrastSpan": 219.0,
-      "edgeDensityPct": 20.2,
-      "centerEdgeDensityPct": 22.3,
-      "fullMad": 68.35,
-      "earlyMad": 63.18,
-      "lateMad": 13.88
+      "edgeDensityPct": 20.9,
+      "centerEdgeDensityPct": 23.3,
+      "fullMad": 68.29,
+      "earlyMad": 63.09,
+      "lateMad": 14.05
     },
     {
       "id": "rule_under_two",
       "meanLuma": 56.8,
       "contrastSpan": 217.0,
-      "edgeDensityPct": 14.2,
-      "centerEdgeDensityPct": 21.1,
-      "fullMad": 37.74,
-      "earlyMad": 26.25,
+      "edgeDensityPct": 14.6,
+      "centerEdgeDensityPct": 21.3,
+      "fullMad": 37.81,
+      "earlyMad": 26.32,
       "lateMad": 13.21
     },
     {
@@ -48,37 +48,35 @@
       "meanLuma": 104.1,
       "contrastSpan": 218.0,
       "edgeDensityPct": 15.6,
-      "centerEdgeDensityPct": 17.8,
+      "centerEdgeDensityPct": 17.7,
       "fullMad": 61.31,
-      "earlyMad": 55.65,
-      "lateMad": 10.98
+      "earlyMad": 55.66,
+      "lateMad": 10.99
     },
     {
       "id": "why_it_works",
-      "meanLuma": 26.9,
-      "contrastSpan": 41.0,
-      "edgeDensityPct": 11.3,
-      "centerEdgeDensityPct": 14.1,
-      "fullMad": 9.13,
-      "earlyMad": 8.88,
-      "lateMad": 1.07
+      "meanLuma": 33.0,
+      "contrastSpan": 46.0,
+      "edgeDensityPct": 13.1,
+      "centerEdgeDensityPct": 16.6,
+      "fullMad": 10.91,
+      "earlyMad": 10.71,
+      "lateMad": 1.08
     },
     {
       "id": "cta_start",
-      "meanLuma": 219.8,
-      "contrastSpan": 87.0,
-      "edgeDensityPct": 11.3,
-      "centerEdgeDensityPct": 16.4,
-      "fullMad": 198.28,
-      "earlyMad": 5.33,
-      "lateMad": 195.77
+      "meanLuma": 212.1,
+      "contrastSpan": 79.0,
+      "edgeDensityPct": 11.0,
+      "centerEdgeDensityPct": 16.2,
+      "fullMad": 190.4,
+      "earlyMad": 5.06,
+      "lateMad": 188.06
     }
   ],
   "errors": [],
   "warnings": [
-    "Beat cta_start overexposed (luma=219.8)",
-    "Layout DOM: [hook_avoid] Text overlap (396x6px): \"CAN'T\" vs \"START?\"",
-    "Layout DOM: [hook_avoid] Text overlap (407x6px): \"CAN'T\" vs \"START?\""
+    "Beat cta_start overexposed (luma=212.1)"
   ],
   "notes": [
     "Beat cta_start has bright graphics near screen edge (100.0%); confirm no text or focal subject is clipped."
