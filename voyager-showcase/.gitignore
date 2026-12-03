@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+.cache/
+.remotion/
+out/
+dist/
+build/
+__pycache__/
+*.pyc
+*.log

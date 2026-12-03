@@ -1,0 +1,996 @@
+{
+  "archive": "skill_workshop",
+  "projects": [
+    "skill",
+    "voyager-showcase",
+    "nvidia-character-3d-benchmark"
+  ],
+  "excludedGeneratedDirectories": [
+    ".cache",
+    ".git",
+    ".mypy_cache",
+    ".next",
+    ".nox",
+    ".nuxt",
+    ".output",
+    ".parcel-cache",
+    ".playwright-cli",
+    ".project-backups",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".svelte-kit",
+    ".tox",
+    ".turbo",
+    ".venv",
+    ".vite",
+    "__pycache__",
+    "build",
+    "coverage",
+    "dist",
+    "node_modules",
+    "out",
+    "target"
+  ],
+  "files": [
+    {
+      "path": "skill/.gitignore",
+      "bytes": 134,
+      "sha256": "8381d8c6332dfba005703e477f328b306fbd8867168dbfe31a41da36d3444ce7"
+    },
+    {
+      "path": "skill/AGENT.md",
+      "bytes": 1611,
+      "sha256": "19e5021e6c416f16e9553174e3942c0b53864d87a4d4e5a07dc94ac65d1f5fc6"
+    },
+    {
+      "path": "skill/AGENTS.md",
+      "bytes": 5014,
+      "sha256": "34076786c99560c0355d836ca57de8a5fa6a994f9337dede7297d80ddee94ed2"
+    },
+    {
+      "path": "skill/README.md",
+      "bytes": 4493,
+      "sha256": "25e9757e96b5375349d4539406bb5ef2adc89b33ffce58388149511f5d285ed5"
+    },
+    {
+      "path": "skill/SKILL.md",
+      "bytes": 8835,
+      "sha256": "27062c1b2f2833596d6935e48bbe75a183de32aa680f76e9d96e1fd162bc593f"
+    },
+    {
+      "path": "skill/package-lock.json",
+      "bytes": 150095,
+      "sha256": "1db5ec4469608e61ebb2a1044a200cad02a8a6f90ce1c9dda4a799b21cef6d3b"
+    },
+    {
+      "path": "skill/package.json",
+      "bytes": 1328,
+      "sha256": "bbb85f1afcfd6c85f623f4d00542d7a4ef27f07dcbaa99673d8e2a0e32681268"
+    },
+    {
+      "path": "skill/setup.sh",
+      "bytes": 5308,
+      "sha256": "459672f447b46204a9777dc981aa8e3bd5d027a0dac16bdd67118b11def2355b"
+    },
+    {
+      "path": "skill/tsconfig.json",
+      "bytes": 401,
+      "sha256": "3d3831a78c0b7c4137142da564502923eff46b45258af72abba56981ad3c094d"
+    },
+    {
+      "path": "skill/.github/workflows/render-video.yml",
+      "bytes": 6862,
+      "sha256": "ab3362debeff5c363fa65eb8953360ac428307939ee902f9b0d037c2bbe13d5e"
+    },
+    {
+      "path": "skill/deliverables/caesar_layout_audit.json",
+      "bytes": 4152,
+      "sha256": "e7992536e5a2b4761252df4e484d3ab40815693756ad5ad371bff80565d53439"
+    },
+    {
+      "path": "skill/deliverables/caesar_motion_strip_5fps.png",
+      "bytes": 1108387,
+      "sha256": "f63153a77a24c18d59e1e6cbe972c73551c92ee21136edab37b20db78ff0f7e3"
+    },
+    {
+      "path": "skill/deliverables/caesar_plan_audit.json",
+      "bytes": 1051,
+      "sha256": "5d25367725a7eb275f6842d058f5967c57c03b5dbc073a67171e67367b03bb12"
+    },
+    {
+      "path": "skill/deliverables/caesar_qa_report.json",
+      "bytes": 2370,
+      "sha256": "d9b69b333414082b933ed7b099ae32609a9cc8dca66d721644a581f42e116f24"
+    },
+    {
+      "path": "skill/deliverables/caesar_showcase.mp4",
+      "bytes": 4307267,
+      "sha256": "9f1dc1857f8bf69d708302889e48a244bb1b6d3bf4c31e9327c2684283aed49a"
+    },
+    {
+      "path": "skill/deliverables/caesar_showcase.srt",
+      "bytes": 503,
+      "sha256": "780719ac08c585f374f02e63c5157bb40683aa9e521cf1d0e1e05a20d3c5e527"
+    },
+    {
+      "path": "skill/deliverables/caesar_storyboard_contact_sheet.png",
+      "bytes": 2583851,
+      "sha256": "422312e810a59cc9a9f8f99cd94cf25df00dc84c99cbfab1b708b4942808d056"
+    },
+    {
+      "path": "skill/deliverables/character_reference_sheet.png",
+      "bytes": 399578,
+      "sha256": "b37ba3b69de3e8ce5c4d8577694c9eb8ee1161a82586fdda3196af44f0f87d5c"
+    },
+    {
+      "path": "skill/deliverables/final_video.mp4",
+      "bytes": 8040196,
+      "sha256": "7a255bef716d61f9d0a5899c884936f24b29e84d67a7cbde7576d3e31ae45dd2"
+    },
+    {
+      "path": "skill/deliverables/layout_audit.json",
+      "bytes": 1396,
+      "sha256": "41ef4e9a90174d967dd88d973f97ce05023ca2648d5ae0609c5d5167a30f7005"
+    },
+    {
+      "path": "skill/deliverables/motion_strip_5fps.png",
+      "bytes": 2028140,
+      "sha256": "6a960ce9af859cb31bd8572d77d00ef905fc7176e90443d0edb7b4f176098502"
+    },
+    {
+      "path": "skill/deliverables/plan_audit.json",
+      "bytes": 135,
+      "sha256": "25d528f9a6a9292a2ed994a783d82ef9eef61c2b4510c19318e9e30d1a65c8a2"
+    },
+    {
+      "path": "skill/deliverables/qa_report.json",
+      "bytes": 1036,
+      "sha256": "26f43261274027b650d41bb488c12791100f268e41b4da5f6dcde50c990004ae"
+    },
+    {
+      "path": "skill/deliverables/storyboard_contact_sheet.png",
+      "bytes": 1622739,
+      "sha256": "3602dabc56c75f7ef7e9e849d0c2d00e9c1e28584641d6bffefa50fb7c968eac"
+    },
+    {
+      "path": "skill/deliverables/subtitles.srt",
+      "bytes": 171,
+      "sha256": "19cac851cb9af547cd1c307e2c520e2599128a6d6b9460419c4f43fd524ef61a"
+    },
+    {
+      "path": "skill/docs/claim-and-rights-ledger-template.csv",
+      "bytes": 406,
+      "sha256": "dc3889c95540b744457568bce61eae8cf3d2e84b8700488a6a2a462cb07972a6"
+    },
+    {
+      "path": "skill/examples/README.md",
+      "bytes": 769,
+      "sha256": "428de3b5d0d5da5e754327f1970b96b5ddadbe90c0b7762282795a92f41dba58"
+    },
+    {
+      "path": "skill/examples/caesar_demo/Beat01_Riverbank.tsx",
+      "bytes": 8256,
+      "sha256": "65b5cc4ff528e3df1f1642916dbe508dc4b669f38c1726aed6154986ab4b00f2"
+    },
+    {
+      "path": "skill/examples/caesar_demo/Beat03_ItalyMap.tsx",
+      "bytes": 6904,
+      "sha256": "97fc720ad7b03104a6028830e93506af3dbbb1a6404608803742f7f51adb6555"
+    },
+    {
+      "path": "skill/examples/caesar_demo/Beat04_SenateSplit.tsx",
+      "bytes": 7369,
+      "sha256": "831d30632b238b6c7d63e69e5f401b9c1c9ce7f77d833ad6962a2c3e83d5dfb0"
+    },
+    {
+      "path": "skill/examples/caesar_demo/Beat05_ShallowCrossing.tsx",
+      "bytes": 7576,
+      "sha256": "d93f29ce79b8b4762edbd01a7909915e7d00c669de76d891e852a988c5bb68ad"
+    },
+    {
+      "path": "skill/examples/caesar_demo/Beat06_DawnMarch.tsx",
+      "bytes": 5224,
+      "sha256": "0993da3606d4b8f594267c51459b82395b775200e15f95cd0f57765cfb8814a4"
+    },
+    {
+      "path": "skill/examples/caesar_demo/Root.tsx",
+      "bytes": 325,
+      "sha256": "73f10aaa3c15ebda75f46d0b12cec2144c5b8ece1e9915b4fcb853d038fe87c4"
+    },
+    {
+      "path": "skill/examples/caesar_demo/UniversalCharacterSheet.tsx",
+      "bytes": 8151,
+      "sha256": "c62cceb55718613252126e844f79b9d6baca344cd104cbc1a7092c68b59d3ec4"
+    },
+    {
+      "path": "skill/examples/caesar_demo/UniversalVideo.tsx",
+      "bytes": 2471,
+      "sha256": "e2a1c6353750641356e2d6278b7b11e2ae8ca1ef536ddf8a77d2cbfc918edeb0"
+    },
+    {
+      "path": "skill/examples/caesar_demo/audio_plan.json",
+      "bytes": 4647,
+      "sha256": "18c7af85055eb0568401a7ac7645fd3788ad1375dbcbb7e0991d734f7738ba8b"
+    },
+    {
+      "path": "skill/examples/caesar_demo/cast.tsx",
+      "bytes": 3964,
+      "sha256": "272e5dfaaaf56d27a05f599f06eddfa22e57caeb99436715d02473e0ec41672a"
+    },
+    {
+      "path": "skill/examples/caesar_demo/index.ts",
+      "bytes": 123,
+      "sha256": "8d71d922947e7e059de1ad1b72bfa727d4e36d038b58f35b7845d112440d6ced"
+    },
+    {
+      "path": "skill/examples/character_design_reference/CharacterSheet.tsx",
+      "bytes": 4845,
+      "sha256": "d05085873bb9db173e2957f4222518ccaea3e7a3c1747991a2ad3a3feebb7ea0"
+    },
+    {
+      "path": "skill/examples/character_design_reference/README.md",
+      "bytes": 2162,
+      "sha256": "6702ab2bb8603248b118bfcd8244dea8e28ee36ac92a5ecb381ec5934df5818b"
+    },
+    {
+      "path": "skill/examples/character_design_reference/Root.tsx",
+      "bytes": 335,
+      "sha256": "9fdbd297cc36c55820ca51906422bfcf6a76207dac326d464032c75dfc949f11"
+    },
+    {
+      "path": "skill/examples/character_design_reference/StickCharacter.tsx",
+      "bytes": 21430,
+      "sha256": "e7a513e54d09d4683438b42ba33c56f64e8585883e275865af71e804d130be1a"
+    },
+    {
+      "path": "skill/examples/character_design_reference/index.ts",
+      "bytes": 129,
+      "sha256": "6de03dc9249d01731744819433199be6a68cf4156249fee676cdc8927243afdb"
+    },
+    {
+      "path": "skill/examples/character_design_reference/reference_sheet.png",
+      "bytes": 594584,
+      "sha256": "9883ac5d1df78cec80c1a32a2c9a0130c4c3502ed2fdca5a0d77d8003d732726"
+    },
+    {
+      "path": "skill/examples/voyager_demo/MainVideo.tsx",
+      "bytes": 2459,
+      "sha256": "d8507d8671f50dbbcd48b86ad735f6481be83c0c38dcb239e1ecaf92594c713d"
+    },
+    {
+      "path": "skill/examples/voyager_demo/audio_plan.json",
+      "bytes": 4817,
+      "sha256": "ba2ababf68703d2d5f5d117be586ef77656fb465f0d742123026161186b1d19b"
+    },
+    {
+      "path": "skill/examples/voyager_demo/qa_report.json",
+      "bytes": 1290,
+      "sha256": "ca885b372cc47c96248e0b56055fa5f84fb587b4bce30608e967c2d834d76b8b"
+    },
+    {
+      "path": "skill/examples/voyager_demo/scenes/Beat01_Voyager3D.tsx",
+      "bytes": 11591,
+      "sha256": "05af773a602024e0b757d58aab06d4ea56e7c112bf04813fb5962a6cceef9529"
+    },
+    {
+      "path": "skill/examples/voyager_demo/scenes/Beat02_SignalPhysics.tsx",
+      "bytes": 8952,
+      "sha256": "6b23a2c750a5e0091731f868b363b7cb143719f75cdd967404e4f385001d2773"
+    },
+    {
+      "path": "skill/examples/voyager_demo/scenes/Beat03_DSNWorldMap.tsx",
+      "bytes": 10904,
+      "sha256": "475159ac7da3358858d6610b9056625c9e302db2a83cd9cf6ee4bb5d995f608e"
+    },
+    {
+      "path": "skill/examples/voyager_demo/scenes/Beat04_ControlRoom.tsx",
+      "bytes": 15340,
+      "sha256": "6eb26cddc90d8f772206df2b8d0f2826caf5fe3a4e61a25eaef4467ec71cbf4c"
+    },
+    {
+      "path": "skill/examples/voyager_demo/scenes/Beat05_CosmicFinale3D.tsx",
+      "bytes": 7654,
+      "sha256": "e9b77f703ccdf2d858b56baf7f5c51b7e5d291df9593d801ad37c83e633d7764"
+    },
+    {
+      "path": "skill/public/audio_mix.wav",
+      "bytes": 1340684,
+      "sha256": "819db9ac7fb6c3b59b9a1a10a56e8e0aa1900d91bbfeeaa3dcbe25e69f54f0ae"
+    },
+    {
+      "path": "skill/public/caesar_audio_mix.wav",
+      "bytes": 3551564,
+      "sha256": "7e1709c6ee2c9b8d2ac5b622b9e56a91581ad63e02d0417601e32cfe3fe14598"
+    },
+    {
+      "path": "skill/public/voyager_audio_mix.wav",
+      "bytes": 1340684,
+      "sha256": "819db9ac7fb6c3b59b9a1a10a56e8e0aa1900d91bbfeeaa3dcbe25e69f54f0ae"
+    },
+    {
+      "path": "skill/public/fonts/LiberationMono-Bold.ttf",
+      "bytes": 308068,
+      "sha256": "ddce09ee3483b2d5faf61f0baba8592e76e0ac6dd4ab36683e5334c288bf5eef"
+    },
+    {
+      "path": "skill/public/fonts/LiberationMono-Regular.ttf",
+      "bytes": 319624,
+      "sha256": "5883330d94debd992952cd8f0571b225f478c2d797d3f36c7521b0a5c9bde0f2"
+    },
+    {
+      "path": "skill/public/fonts/LiberationSerif-Bold.ttf",
+      "bytes": 370196,
+      "sha256": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd"
+    },
+    {
+      "path": "skill/public/fonts/LiberationSerif-Regular.ttf",
+      "bytes": 393692,
+      "sha256": "9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4"
+    },
+    {
+      "path": "skill/scripts/audit_layout.cjs",
+      "bytes": 16353,
+      "sha256": "e341738dc538209ddc8b0ac78407caf65f0db42c4c5903c8e3d8b3f022887053"
+    },
+    {
+      "path": "skill/scripts/audit_plan.py",
+      "bytes": 33441,
+      "sha256": "82a9ea9912f11def0921036e81319624699a56ccc4bb2fbcaf057fd9fe8b54cc"
+    },
+    {
+      "path": "skill/scripts/audit_render.py",
+      "bytes": 18968,
+      "sha256": "e0710b31b1cfabdecc63416a707c1bb0b8f3438573fd423b36344399c1ca9f38"
+    },
+    {
+      "path": "skill/scripts/build_caesar_demo.py",
+      "bytes": 3532,
+      "sha256": "e292ba9429007491cec33f91441ecc405fea79c34143600449f32f43e79716f8"
+    },
+    {
+      "path": "skill/scripts/build_video.py",
+      "bytes": 19575,
+      "sha256": "91b31b587866ee3a91bec8ea39b4190895d6458fe85a1e3a936b06ea91787af9"
+    },
+    {
+      "path": "skill/scripts/generate_audio_and_sfx.py",
+      "bytes": 22152,
+      "sha256": "9f84e67048f4977584aaefebce62af44a2d2b6e5989ab2b08ad3512e07bf2ec9"
+    },
+    {
+      "path": "skill/scripts/new_project.py",
+      "bytes": 5502,
+      "sha256": "228c5317c92c3c8c029f2a1c389b07b0594aba22afaee8ce19a8715edca0ca6b"
+    },
+    {
+      "path": "skill/scripts/qa_policy.py",
+      "bytes": 307,
+      "sha256": "0cab4f31f02297445d4035651cde056f681b3e5ca28c71d5dfb9b1eb1a412dd8"
+    },
+    {
+      "path": "skill/scripts/voice_router.py",
+      "bytes": 9342,
+      "sha256": "95793dbe6eab360f6d810f61fb8d8af7ca814cd3bdd2febee037ba278e9270ba"
+    },
+    {
+      "path": "skill/src/MainVideo.tsx",
+      "bytes": 1619,
+      "sha256": "10f018dc43295c61017272fda3ec5c5096962ffba42f64c0f95b4b6f50cabc73"
+    },
+    {
+      "path": "skill/src/Root.tsx",
+      "bytes": 520,
+      "sha256": "f208829b50d5db7d197bea3220d554f61c6c95217b8ac09add971b50a5dc05a3"
+    },
+    {
+      "path": "skill/src/audio_plan.json",
+      "bytes": 1944,
+      "sha256": "5f1cca2dff6311b75ef05a58459081ff65c64d04070d3a0cb2699abb038711e3"
+    },
+    {
+      "path": "skill/src/fonts.ts",
+      "bytes": 1072043,
+      "sha256": "28729f601438a1bf3a36a529b636c133487f175eb5c355c96a6060ac85897b05"
+    },
+    {
+      "path": "skill/src/index.ts",
+      "bytes": 109,
+      "sha256": "8ad7cfb50e32546485a1a2ef5e468e5b6bdee2bc5c9b92d08882f96e3750b4a3"
+    },
+    {
+      "path": "skill/src/timings.json",
+      "bytes": 3692,
+      "sha256": "76b44842bae84321ecb255a0c60318f692959124e956f862fbe3b8925726ad9f"
+    },
+    {
+      "path": "skill/src/types.ts",
+      "bytes": 3346,
+      "sha256": "ef878c6fa965cba2a7a3809af10c9e68803ee84c6ac8f65fae7194280788971f"
+    },
+    {
+      "path": "skill/src/camera/CameraRig.tsx",
+      "bytes": 2389,
+      "sha256": "bbe8a04c6ed84e5a778bd15368656b4d2c71edd87c9c2a20aef4f133dbc9bd6b"
+    },
+    {
+      "path": "skill/src/primitives/VideoPrimitives.tsx",
+      "bytes": 12884,
+      "sha256": "407171af0bc3bf60a19889f93ccbd1de89e589aa2a7f23a6fa04c542da6921eb"
+    },
+    {
+      "path": "skill/src/rig/UniversalCharacter.tsx",
+      "bytes": 20443,
+      "sha256": "004e0190b62bd23757c55f9cf5d7846426f2fa3c3be02a4050af70b32089ddfe"
+    },
+    {
+      "path": "skill/src/scenes/Beat01_Starter2D.tsx",
+      "bytes": 14682,
+      "sha256": "917f109fa16497e00efa5ea455f6bbd4a7549b9eb93745084b24273dc36aa922"
+    },
+    {
+      "path": "skill/src/scenes/Beat02_Starter3D.tsx",
+      "bytes": 9157,
+      "sha256": "ed7ea1a4d6722b581a69b6695cb5d04150b3d0a60bb03cc755ea151c72b2bfeb"
+    },
+    {
+      "path": "skill/src/three/ThreeHelpers.tsx",
+      "bytes": 11081,
+      "sha256": "ba2cd89d0ab700f1e98a29f3637c1e7d8d724daf7a339b3e530394ea3d5c225b"
+    },
+    {
+      "path": "skill/src/ui/Overlays.tsx",
+      "bytes": 5003,
+      "sha256": "87251c8e093ca729344875a58047471ae34b5c9ed5181e3b4a6db9cf54660ee6"
+    },
+    {
+      "path": "skill/src/utils/color.ts",
+      "bytes": 934,
+      "sha256": "c989c2c6abf1c82f0ccf656019b2d7c36c8fdb36d216721cf9e23bd51e540e10"
+    },
+    {
+      "path": "skill/src/utils/motion.ts",
+      "bytes": 1859,
+      "sha256": "0244f4f785d7ccaf1c24a58b7ce185a149c0dd23e2ca9eb14c9e076ef4b5eb0a"
+    },
+    {
+      "path": "skill/src/utils/timings.ts",
+      "bytes": 1477,
+      "sha256": "a42ce6ffd7f597bffdee7a073b77bdb303f9e1ae3a2f48babf32cf95ffc9a85d"
+    },
+    {
+      "path": "skill/tests/test_project_safety.py",
+      "bytes": 13776,
+      "sha256": "830ba2b637efe2b746dab3591806731305af70d98069721a21b936f5e8fe652b"
+    },
+    {
+      "path": "skill/tests/test_voice_router.py",
+      "bytes": 2884,
+      "sha256": "6c0830b7c0b3e0291e6337e68e798f8abd56908fc8d5dc4347cb40d3761344ee"
+    },
+    {
+      "path": "voyager-showcase/.gitignore",
+      "bytes": 83,
+      "sha256": "d3eedfcf9e5ac3208aaea5e0ce8563e6fbb0f4d800edf35299c3c87a6f00b379"
+    },
+    {
+      "path": "voyager-showcase/AGENT.md",
+      "bytes": 775,
+      "sha256": "8bfa1368382294f61709d2e8ebf2290d30bd5a008c684a6ff2e4d3f05581bd9a"
+    },
+    {
+      "path": "voyager-showcase/AGENTS.md",
+      "bytes": 927,
+      "sha256": "74086a8734bcada79f402d778f25460077dde75435b6352124f1edef63ae6d64"
+    },
+    {
+      "path": "voyager-showcase/README.md",
+      "bytes": 1335,
+      "sha256": "8488c1233b3f98971a916e4cd3d70e95fd97f6c5f4622bc5d7ccf0763a0fbcc7"
+    },
+    {
+      "path": "voyager-showcase/SKILL.md",
+      "bytes": 1074,
+      "sha256": "b80cdec2c02f56ad1850cb67431f076c79d63328c8a43078dbb6e32df75453ae"
+    },
+    {
+      "path": "voyager-showcase/package-lock.json",
+      "bytes": 150131,
+      "sha256": "b960b8703d02f68184504d12b051eb45bd02a40c56ad32925367a4df920436d6"
+    },
+    {
+      "path": "voyager-showcase/package.json",
+      "bytes": 1085,
+      "sha256": "49461a7079beeb6f6c229fec45fbf1e385cdcf4b0d8c3073a01a2f35c630d3eb"
+    },
+    {
+      "path": "voyager-showcase/setup.sh",
+      "bytes": 4018,
+      "sha256": "5a22154027fb316e60652a11e1b144ecf6ac999ca32fb78d03fae4f65025bbe4"
+    },
+    {
+      "path": "voyager-showcase/tsconfig.json",
+      "bytes": 442,
+      "sha256": "8ffa865ce09effb630779716cfda62785b1a4e1c23b1ecb167c6f8fdf15a15c1"
+    },
+    {
+      "path": "voyager-showcase/deliverables/character_sheet.png",
+      "bytes": 466261,
+      "sha256": "665115370e6e4ca8bdac6ab174b3101162733e4b9352d46d4aae6e9db3774cf8"
+    },
+    {
+      "path": "voyager-showcase/deliverables/final_video.mp4",
+      "bytes": 6337137,
+      "sha256": "3da5a49610645d029748308c1599b3812dcda9315bc3c84d0c99afcc427836ba"
+    },
+    {
+      "path": "voyager-showcase/deliverables/layout_audit.json",
+      "bytes": 3371,
+      "sha256": "1461902223090c393bdf7975473e6e78b57ed042e3f20a1ffca1bceda552d8d3"
+    },
+    {
+      "path": "voyager-showcase/deliverables/motion_strip_5fps.png",
+      "bytes": 1153109,
+      "sha256": "f24da80203e17437b748a9366d4b06f155035c65530badcdba2b503cf05fb221"
+    },
+    {
+      "path": "voyager-showcase/deliverables/plan_audit.json",
+      "bytes": 138,
+      "sha256": "e3df51324024013be1ac633af20aa2dbf9d89c59d4c04382422a186299939a9e"
+    },
+    {
+      "path": "voyager-showcase/deliverables/qa_report.json",
+      "bytes": 1724,
+      "sha256": "2519c31cc6964d3dd18da7d6a1a638322a069c912afc4aaec3bdb1266e19700b"
+    },
+    {
+      "path": "voyager-showcase/deliverables/storyboard_contact_sheet.png",
+      "bytes": 2074650,
+      "sha256": "15c604392643c78830c886b342066361c5259501fc4131c6c04843b075cd5237"
+    },
+    {
+      "path": "voyager-showcase/deliverables/subtitles.srt",
+      "bytes": 405,
+      "sha256": "2c4178942d0cb469f6d0a41a0e4490a332ed4b33cef08ae85fe5f23fa4e2c727"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/Beat01_Riverbank.tsx",
+      "bytes": 8236,
+      "sha256": "dce601e8ebd4f99aac9ca5d91901d93539e2282167355f52716ffa589f9a4460"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/Beat03_ItalyMap.tsx",
+      "bytes": 6897,
+      "sha256": "64510c164870d0d4718ee721575fd905d43d9b6e2e97633f024a01d04b4d78d4"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/Beat04_SenateSplit.tsx",
+      "bytes": 7356,
+      "sha256": "02c1b2c9e9546961b5975357450aa51d5fde4f477626154812c226f6fc6e5a8d"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/Beat05_ShallowCrossing.tsx",
+      "bytes": 7556,
+      "sha256": "b6f0c973b7c47657785c8a0cf61cd98d1febb34b01058c5109fe2ad6607ad3de"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/Beat06_DawnMarch.tsx",
+      "bytes": 5204,
+      "sha256": "62bfd63a5c77fdcaca514d996c9bc1cea79d95551b551ee1ef5cffa2c51c25a8"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/UniversalCharacterSheet.tsx",
+      "bytes": 8131,
+      "sha256": "9f8055c82ae3558f2a674abf3db194d0362a239cd0d551e498dfac9c206fdd50"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/UniversalVideo.tsx",
+      "bytes": 2482,
+      "sha256": "8b2251a2b597d31aa609e10e0dd34994e9fc80c4df2323165cd2cf9787598b0e"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/audio_plan.json",
+      "bytes": 3716,
+      "sha256": "441994097c7ecb46c85eea01a243790dc8f1c4796677e6e078149e5331e63e3f"
+    },
+    {
+      "path": "voyager-showcase/examples/caesar_demo/cast.tsx",
+      "bytes": 3956,
+      "sha256": "47d1f3e8baf5b4afb9e5b399f208ab12f8f4305fcda5959f292f4860d9bb8323"
+    },
+    {
+      "path": "voyager-showcase/examples/character_design_reference/CharacterSheet.tsx",
+      "bytes": 4849,
+      "sha256": "0a423e766e7f17e5647fa93a2d372396f08c94da147d2876fd792b082aca6494"
+    },
+    {
+      "path": "voyager-showcase/examples/character_design_reference/README.md",
+      "bytes": 1824,
+      "sha256": "b0fa987f35aee5b91239571a0fcdab55671cd9b2e1ba84b1b095046a25a6b3db"
+    },
+    {
+      "path": "voyager-showcase/examples/character_design_reference/StickCharacter.tsx",
+      "bytes": 21430,
+      "sha256": "e7a513e54d09d4683438b42ba33c56f64e8585883e275865af71e804d130be1a"
+    },
+    {
+      "path": "voyager-showcase/examples/character_design_reference/reference_sheet.png",
+      "bytes": 594584,
+      "sha256": "9883ac5d1df78cec80c1a32a2c9a0130c4c3502ed2fdca5a0d77d8003d732726"
+    },
+    {
+      "path": "voyager-showcase/examples/voyager_demo/MainVideo.tsx",
+      "bytes": 2459,
+      "sha256": "d8507d8671f50dbbcd48b86ad735f6481be83c0c38dcb239e1ecaf92594c713d"
+    },
+    {
+      "path": "voyager-showcase/examples/voyager_demo/audio_plan.json",
+      "bytes": 4817,
+      "sha256": "ba2ababf68703d2d5f5d117be586ef77656fb465f0d742123026161186b1d19b"
+    },
+    {
+      "path": "voyager-showcase/examples/voyager_demo/qa_report.json",
+      "bytes": 1290,
+      "sha256": "ca885b372cc47c96248e0b56055fa5f84fb587b4bce30608e967c2d834d76b8b"
+    },
+    {
+      "path": "voyager-showcase/examples/voyager_demo/scenes/Beat01_Voyager3D.tsx",
+      "bytes": 11591,
+      "sha256": "05af773a602024e0b757d58aab06d4ea56e7c112bf04813fb5962a6cceef9529"
+    },
+    {
+      "path": "voyager-showcase/examples/voyager_demo/scenes/Beat02_SignalPhysics.tsx",
+      "bytes": 8952,
+      "sha256": "6b23a2c750a5e0091731f868b363b7cb143719f75cdd967404e4f385001d2773"
+    },
+    {
+      "path": "voyager-showcase/examples/voyager_demo/scenes/Beat03_DSNWorldMap.tsx",
+      "bytes": 10904,
+      "sha256": "475159ac7da3358858d6610b9056625c9e302db2a83cd9cf6ee4bb5d995f608e"
+    },
+    {
+      "path": "voyager-showcase/examples/voyager_demo/scenes/Beat04_ControlRoom.tsx",
+      "bytes": 15340,
+      "sha256": "6eb26cddc90d8f772206df2b8d0f2826caf5fe3a4e61a25eaef4467ec71cbf4c"
+    },
+    {
+      "path": "voyager-showcase/examples/voyager_demo/scenes/Beat05_CosmicFinale3D.tsx",
+      "bytes": 7654,
+      "sha256": "e9b77f703ccdf2d858b56baf7f5c51b7e5d291df9593d801ad37c83e633d7764"
+    },
+    {
+      "path": "voyager-showcase/public/audio_mix.wav",
+      "bytes": 2934164,
+      "sha256": "6b452d000054330ea65347f090c20ef68513e82648d2839fe300301a5e833fa9"
+    },
+    {
+      "path": "voyager-showcase/public/caesar_audio_mix.wav",
+      "bytes": 3551564,
+      "sha256": "7e1709c6ee2c9b8d2ac5b622b9e56a91581ad63e02d0417601e32cfe3fe14598"
+    },
+    {
+      "path": "voyager-showcase/public/voyager_audio_mix.wav",
+      "bytes": 1340684,
+      "sha256": "819db9ac7fb6c3b59b9a1a10a56e8e0aa1900d91bbfeeaa3dcbe25e69f54f0ae"
+    },
+    {
+      "path": "voyager-showcase/public/fonts/LiberationMono-Bold.ttf",
+      "bytes": 308068,
+      "sha256": "ddce09ee3483b2d5faf61f0baba8592e76e0ac6dd4ab36683e5334c288bf5eef"
+    },
+    {
+      "path": "voyager-showcase/public/fonts/LiberationMono-Regular.ttf",
+      "bytes": 319624,
+      "sha256": "5883330d94debd992952cd8f0571b225f478c2d797d3f36c7521b0a5c9bde0f2"
+    },
+    {
+      "path": "voyager-showcase/public/fonts/LiberationSerif-Bold.ttf",
+      "bytes": 370196,
+      "sha256": "443a4dbd694b6e4689925947b456e0532e10b19c90fa32eb39ea6c2cd9db9ebd"
+    },
+    {
+      "path": "voyager-showcase/public/fonts/LiberationSerif-Regular.ttf",
+      "bytes": 393692,
+      "sha256": "9caef765d2e891c10dd73658894f01e660fe0c1c83e0bda7d6edf561d8f623d4"
+    },
+    {
+      "path": "voyager-showcase/scripts/audit_layout.cjs",
+      "bytes": 15954,
+      "sha256": "30ced3579c39b1bccd6ba94662fb76dbeb4fbdf637c727354927dd11ef1f1b22"
+    },
+    {
+      "path": "voyager-showcase/scripts/audit_plan.py",
+      "bytes": 34550,
+      "sha256": "b4bdef2b7a5f8b93019d8d8e7f783e68b073deb83182f36d44679eef52802ff4"
+    },
+    {
+      "path": "voyager-showcase/scripts/audit_render.py",
+      "bytes": 17547,
+      "sha256": "0f21ec57b5bb5a63e5039f7f5cdeafb1ed7f7543054a2770d884b0794f65b4ef"
+    },
+    {
+      "path": "voyager-showcase/scripts/build_caesar_demo.py",
+      "bytes": 3532,
+      "sha256": "e292ba9429007491cec33f91441ecc405fea79c34143600449f32f43e79716f8"
+    },
+    {
+      "path": "voyager-showcase/scripts/build_video.py",
+      "bytes": 16385,
+      "sha256": "89937e253f9658f93248ecac78d53c09e228397f227d1d5a49fe50af7f69b73c"
+    },
+    {
+      "path": "voyager-showcase/scripts/generate_audio_and_sfx.py",
+      "bytes": 24016,
+      "sha256": "d660c4a3991b4eaeab675787ba7b452bc05d5b60109f7303fa21fa479e6ef7a5"
+    },
+    {
+      "path": "voyager-showcase/scripts/new_project.py",
+      "bytes": 2091,
+      "sha256": "b559a0b09a337c2dc34ff84f5c1f44d4979b8ed8a121bf479086805f99e1b9cf"
+    },
+    {
+      "path": "voyager-showcase/src/MainVideo.tsx",
+      "bytes": 2459,
+      "sha256": "d8507d8671f50dbbcd48b86ad735f6481be83c0c38dcb239e1ecaf92594c713d"
+    },
+    {
+      "path": "voyager-showcase/src/Root.tsx",
+      "bytes": 520,
+      "sha256": "f208829b50d5db7d197bea3220d554f61c6c95217b8ac09add971b50a5dc05a3"
+    },
+    {
+      "path": "voyager-showcase/src/StarterVideo.tsx",
+      "bytes": 1203,
+      "sha256": "bcd221c5b4413b83cde9e512ed8b1541fa8c8a37b1ab673730227d00e66a431a"
+    },
+    {
+      "path": "voyager-showcase/src/audio_plan.json",
+      "bytes": 4901,
+      "sha256": "45b4ecd915fc7496077d18fc8882d92f71df24158db1b71aa28d8f1791849399"
+    },
+    {
+      "path": "voyager-showcase/src/fonts.ts",
+      "bytes": 1072043,
+      "sha256": "28729f601438a1bf3a36a529b636c133487f175eb5c355c96a6060ac85897b05"
+    },
+    {
+      "path": "voyager-showcase/src/index.ts",
+      "bytes": 109,
+      "sha256": "8ad7cfb50e32546485a1a2ef5e468e5b6bdee2bc5c9b92d08882f96e3750b4a3"
+    },
+    {
+      "path": "voyager-showcase/src/timings.json",
+      "bytes": 7955,
+      "sha256": "356364a5718619d9b3966c331878b4e38ae78115a008ea22cfb759361e591cbb"
+    },
+    {
+      "path": "voyager-showcase/src/types.ts",
+      "bytes": 3111,
+      "sha256": "3f9a87afa573242089775deec07ebbba2e0833ebca3f4edd2036106791b0cdfc"
+    },
+    {
+      "path": "voyager-showcase/src/camera/CameraRig.tsx",
+      "bytes": 2389,
+      "sha256": "bbe8a04c6ed84e5a778bd15368656b4d2c71edd87c9c2a20aef4f133dbc9bd6b"
+    },
+    {
+      "path": "voyager-showcase/src/primitives/VideoPrimitives.tsx",
+      "bytes": 12884,
+      "sha256": "407171af0bc3bf60a19889f93ccbd1de89e589aa2a7f23a6fa04c542da6921eb"
+    },
+    {
+      "path": "voyager-showcase/src/rig/UniversalCharacter.tsx",
+      "bytes": 20443,
+      "sha256": "004e0190b62bd23757c55f9cf5d7846426f2fa3c3be02a4050af70b32089ddfe"
+    },
+    {
+      "path": "voyager-showcase/src/scenes/Beat01_Voyager3D.tsx",
+      "bytes": 11591,
+      "sha256": "05af773a602024e0b757d58aab06d4ea56e7c112bf04813fb5962a6cceef9529"
+    },
+    {
+      "path": "voyager-showcase/src/scenes/Beat02_SignalPhysics.tsx",
+      "bytes": 8952,
+      "sha256": "6b23a2c750a5e0091731f868b363b7cb143719f75cdd967404e4f385001d2773"
+    },
+    {
+      "path": "voyager-showcase/src/scenes/Beat03_DSNWorldMap.tsx",
+      "bytes": 10904,
+      "sha256": "475159ac7da3358858d6610b9056625c9e302db2a83cd9cf6ee4bb5d995f608e"
+    },
+    {
+      "path": "voyager-showcase/src/scenes/Beat04_ControlRoom.tsx",
+      "bytes": 15340,
+      "sha256": "6eb26cddc90d8f772206df2b8d0f2826caf5fe3a4e61a25eaef4467ec71cbf4c"
+    },
+    {
+      "path": "voyager-showcase/src/scenes/Beat05_CosmicFinale3D.tsx",
+      "bytes": 7654,
+      "sha256": "e9b77f703ccdf2d858b56baf7f5c51b7e5d291df9593d801ad37c83e633d7764"
+    },
+    {
+      "path": "voyager-showcase/src/three/ThreeHelpers.tsx",
+      "bytes": 11081,
+      "sha256": "ba2cd89d0ab700f1e98a29f3637c1e7d8d724daf7a339b3e530394ea3d5c225b"
+    },
+    {
+      "path": "voyager-showcase/src/ui/Overlays.tsx",
+      "bytes": 5003,
+      "sha256": "87251c8e093ca729344875a58047471ae34b5c9ed5181e3b4a6db9cf54660ee6"
+    },
+    {
+      "path": "voyager-showcase/src/utils/color.ts",
+      "bytes": 934,
+      "sha256": "c989c2c6abf1c82f0ccf656019b2d7c36c8fdb36d216721cf9e23bd51e540e10"
+    },
+    {
+      "path": "voyager-showcase/src/utils/motion.ts",
+      "bytes": 1859,
+      "sha256": "0244f4f785d7ccaf1c24a58b7ce185a149c0dd23e2ca9eb14c9e076ef4b5eb0a"
+    },
+    {
+      "path": "voyager-showcase/src/utils/timings.ts",
+      "bytes": 1477,
+      "sha256": "a42ce6ffd7f597bffdee7a073b77bdb303f9e1ae3a2f48babf32cf95ffc9a85d"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/.gitignore",
+      "bytes": 64,
+      "sha256": "2cd9fd750c815454e54704443888e2c52925dd6201d45714d32ae1416a4b6a70"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/README.md",
+      "bytes": 1412,
+      "sha256": "44aa73d8690c5322b017bf98219c8217df5f5fd5549837d7a3c9792fe47b744d"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/package-lock.json",
+      "bytes": 150143,
+      "sha256": "589b27340d08de4a6516c1c86d027f7d590ce38b26f44cdf505237b65f1e2855"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/package.json",
+      "bytes": 1167,
+      "sha256": "23b2c8c46b0968957a24d081c3cd7624194a5b42aacd84019fb3fad85ac34190"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src_timings.json",
+      "bytes": 4576,
+      "sha256": "8025c571f24fbbc2988befe4be5db26321ccabf379d167cd21b30367c7e9c17a"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/tsconfig.json",
+      "bytes": 310,
+      "sha256": "670cd25437cc188722203f5afa1765a6068bdbc766962d162abf5f69316134c7"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/3d_contact_sheet.png",
+      "bytes": 1187293,
+      "sha256": "e6051c179d75299fbc5206c8b86101f970d8fbe3552b9ba5205bac340a5bd09b"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/3d_f0.png",
+      "bytes": 654602,
+      "sha256": "ab908976da17537f411cc9a9126ac0a352a596f6596314f1811894a8cff28cb5"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/3d_f115.png",
+      "bytes": 875405,
+      "sha256": "a53c107e0fb56fa1a5bbd46d206e6f84a28df65125b9df8e49ff82475cff8276"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/3d_f66.png",
+      "bytes": 756518,
+      "sha256": "11a7a19a05ac334a349d85b93bc8f16eb3a37fa8673b195a6b186e84cdbc7637"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/beat_table_and_script.md",
+      "bytes": 4800,
+      "sha256": "b5e57389209be3a8f95e94758041ec640106e8c0d3503c23fd4d1398321492f4"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/character_sheet.png",
+      "bytes": 594584,
+      "sha256": "9883ac5d1df78cec80c1a32a2c9a0130c4c3502ed2fdca5a0d77d8003d732726"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/motion_strip_5fps.png",
+      "bytes": 932347,
+      "sha256": "8880379381beb160b0621f1f48fb8f8a2ce64e9ee10577534b63fa7ae8ba116d"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/nvidia_10s_test.mp4",
+      "bytes": 2717774,
+      "sha256": "6868064b7a7a52c25323b76c1874b7a7df5c406c68ae7c2cd2141b4436476ca1"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/showpiece_3d_test.mp4",
+      "bytes": 2612307,
+      "sha256": "ac8288a8f22e15d510a27d7de9d9f359c82acba6e7b29747423f686802c6a335"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/deliverables/storyboard_contact_sheet.png",
+      "bytes": 1488137,
+      "sha256": "0b6d1bc8e4aea21aa1a2ed2634d75978af7cc906470e4e5770be45b7178a47ae"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/public/voiceover.wav",
+      "bytes": 1764078,
+      "sha256": "42d7d8c87281bc9cc86688b0b8c21ef6dfd806646ecf5504eef8fd471b7358d3"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/Root.tsx",
+      "bytes": 803,
+      "sha256": "477852859d9d9f7467072c98033c66af67ea77f3f8fce046692a5f420347a2b4"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/Video.tsx",
+      "bytes": 3507,
+      "sha256": "5ed951ddf4f7969d19d29c23a00485f3e2319837abd282ca597e104dd79cdfe6"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/beats.json",
+      "bytes": 4859,
+      "sha256": "6e8d68ef3ea10441037dfae75c1977ec6618633aadef0f5cc151180724491aa4"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/fonts.ts",
+      "bytes": 1071323,
+      "sha256": "2a796f01a888a47e3dd12a7c19849cc50a424fa8e42273817ddbe0df7ecac5e6"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/index.ts",
+      "bytes": 109,
+      "sha256": "8ad7cfb50e32546485a1a2ef5e468e5b6bdee2bc5c9b92d08882f96e3750b4a3"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/timings.json",
+      "bytes": 4617,
+      "sha256": "5fcd615ff95699e00cc9eb4613d92c06cbf555b69833310429378535fed4fed6"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/camera/CameraRig.tsx",
+      "bytes": 2389,
+      "sha256": "bbe8a04c6ed84e5a778bd15368656b4d2c71edd87c9c2a20aef4f133dbc9bd6b"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/props/Props.tsx",
+      "bytes": 9374,
+      "sha256": "f47e66a932a285a997610e6dd714ed3345b66037b348dbdf2b77f49aad78ef63"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/rig/StickCharacter.tsx",
+      "bytes": 21267,
+      "sha256": "a37b1d5f3f8c450fe38e2f8352d6dbab54d85b43526340decc1d23049c87528e"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/scenes/CharacterSheet.tsx",
+      "bytes": 8302,
+      "sha256": "f0e523ae28eb94d4ec5bdaa6a1d201f925848d6600c23cb2094eb0048d62b264"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/scenes/Showpiece3DShot.tsx",
+      "bytes": 16373,
+      "sha256": "28f3b97c40cb54130803dbd80d5b77d67aebdfc88c96aa288f92d73657cdd025"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/sets/LayeredSets.tsx",
+      "bytes": 26024,
+      "sha256": "58409116f74e5e5049f5bc57110fb5143fa0b98d1590898256c0175432acb724"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/three/textures.ts",
+      "bytes": 9617,
+      "sha256": "30f63dd363db93469d93fcc25ddde0c8b4724afb6f89bf2b0fb041d28ad4173c"
+    },
+    {
+      "path": "nvidia-character-3d-benchmark/src/ui/Overlays.tsx",
+      "bytes": 3952,
+      "sha256": "b17b8c9371d0be056c90d07f24e947de7d74c39f662b9b260beda65734dc48bf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3606,
+      "sha256": "24066bdf79ae42f9163e9111c8aac099b6c53aec3f54c65bbab9ead0bceacf65"
+    }
+  ]
+}

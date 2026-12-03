@@ -1,0 +1,31 @@
+{
+  "name": "nvidia-character-3d-benchmark",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "studio": "npx remotion studio src/index.ts",
+    "render:nvidia": "npx remotion render src/index.ts DocTestVideo deliverables/nvidia_10s_test.mp4 --codec=h264",
+    "render:3d": "npx remotion render src/index.ts Showpiece3DShot deliverables/showpiece_3d_test.mp4 --codec=h264 --gl=swangle --concurrency=1",
+    "render:character-sheet": "npx remotion still src/index.ts CharacterSheet deliverables/character_sheet.png",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "Reproducible illustrated-character and 3D showpiece benchmark, including Jensen/Chris character sheet and rendered references.",
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/bundler": "^4.0.547",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/renderer": "^4.0.547",
+    "@remotion/three": "^4.0.547",
+    "@types/three": "^0.187.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

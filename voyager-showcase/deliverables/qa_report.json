@@ -1,0 +1,79 @@
+{
+  "stream": {
+    "width": 1920,
+    "height": 1080,
+    "pixFmt": "yuv420p",
+    "codec": "h264",
+    "fps": "30/1",
+    "audioCodec": "aac",
+    "audioChannels": 2,
+    "durationSec": 16.633,
+    "avDeltaSec": 0.0003,
+    "bitrateKbps": 3047
+  },
+  "audio": {
+    "integratedLufs": -14.2,
+    "loudnessRangeLu": 2.7,
+    "truePeakDbfs": -1.6,
+    "lrBalanceDeltaDb": 0.01,
+    "longSilencesSec": [],
+    "voActiveDbfs": -14.92,
+    "bedSfxActiveDbfs": -36.85,
+    "speechToBedSnrDb": 21.93,
+    "clippedSamples": 0
+  },
+  "beats": [
+    {
+      "id": "beat1_voyager3d",
+      "meanLuma": 54.6,
+      "contrastSpan": 165.0,
+      "edgeDensityPct": 26.4,
+      "centerEdgeDensityPct": 38.9,
+      "fullMad": 18.3,
+      "earlyMad": 27.02,
+      "lateMad": 34.23
+    },
+    {
+      "id": "beat2_physics",
+      "meanLuma": 28.1,
+      "contrastSpan": 61.0,
+      "edgeDensityPct": 22.5,
+      "centerEdgeDensityPct": 24.9,
+      "fullMad": 3.27,
+      "earlyMad": 3.09,
+      "lateMad": 1.98
+    },
+    {
+      "id": "beat3_dsn_map",
+      "meanLuma": 32.3,
+      "contrastSpan": 55.0,
+      "edgeDensityPct": 29.1,
+      "centerEdgeDensityPct": 26.2,
+      "fullMad": 1.71,
+      "earlyMad": 1.7,
+      "lateMad": 0.48
+    },
+    {
+      "id": "beat4_control",
+      "meanLuma": 29.0,
+      "contrastSpan": 49.0,
+      "edgeDensityPct": 23.6,
+      "centerEdgeDensityPct": 32.6,
+      "fullMad": 8.63,
+      "earlyMad": 8.36,
+      "lateMad": 2.31
+    },
+    {
+      "id": "beat5_finale3d",
+      "meanLuma": 29.5,
+      "contrastSpan": 36.0,
+      "edgeDensityPct": 10.0,
+      "centerEdgeDensityPct": 12.4,
+      "fullMad": 7.87,
+      "earlyMad": 7.28,
+      "lateMad": 2.16
+    }
+  ],
+  "warnings": [],
+  "notes": []
+}

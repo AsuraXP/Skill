@@ -1,0 +1,32 @@
+{
+  "name": "voyager-hybrid-showcase",
+  "version": "2.2.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "build:video": "python3 scripts/build_video.py MainVideo src/audio_plan.json",
+    "audit:plan": "python3 scripts/audit_plan.py src/audio_plan.json --strict",
+    "audit:layout": "node scripts/audit_layout.cjs MainVideo src/audio_plan.json --strict",
+    "studio": "npx remotion studio src/index.ts",
+    "build:caesar": "python3 scripts/build_caesar_demo.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "Complete hybrid video showcase project for Voyager 1, including source, render scripts, audio, and QA outputs.",
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/bundler": "^4.0.547",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/renderer": "^4.0.547",
+    "@remotion/three": "^4.0.547",
+    "@types/three": "^0.187.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
