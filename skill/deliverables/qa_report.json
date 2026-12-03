@@ -9,74 +9,74 @@
     "audioChannels": 2,
     "durationSec": 60.0,
     "avDeltaSec": 0.0,
-    "bitrateKbps": 2056
+    "bitrateKbps": 2125
   },
   "audio": {
     "integratedLufs": -14.2,
-    "loudnessRangeLu": 4.4,
+    "loudnessRangeLu": 4.0,
     "truePeakDbfs": -1.4,
     "lrBalanceDeltaDb": 0.0,
     "longSilencesSec": [],
     "voActiveDbfs": -15.62,
-    "bedSfxActiveDbfs": -43.24,
-    "speechToBedSnrDb": 27.62,
+    "bedSfxActiveDbfs": -43.3,
+    "speechToBedSnrDb": 27.69,
     "clippedSamples": 0
   },
   "beats": [
     {
       "id": "the_hole",
-      "meanLuma": 54.9,
+      "meanLuma": 59.7,
       "contrastSpan": 93.0,
-      "edgeDensityPct": 19.6,
-      "centerEdgeDensityPct": 26.9,
-      "fullMad": 2.87,
-      "earlyMad": 2.05,
-      "lateMad": 2.13
+      "edgeDensityPct": 19.0,
+      "centerEdgeDensityPct": 26.4,
+      "fullMad": 2.95,
+      "earlyMad": 2.14,
+      "lateMad": 2.22
     },
     {
       "id": "the_vault",
-      "meanLuma": 69.3,
-      "contrastSpan": 85.0,
+      "meanLuma": 69.4,
+      "contrastSpan": 86.0,
       "edgeDensityPct": 20.4,
       "centerEdgeDensityPct": 29.4,
       "fullMad": 10.06,
-      "earlyMad": 7.88,
-      "lateMad": 3.52
+      "earlyMad": 7.9,
+      "lateMad": 3.51
     },
     {
       "id": "break_back_in",
-      "meanLuma": 56.4,
-      "contrastSpan": 97.0,
-      "edgeDensityPct": 20.1,
-      "centerEdgeDensityPct": 29.1,
-      "fullMad": 7.79,
-      "earlyMad": 7.39,
-      "lateMad": 1.1
+      "meanLuma": 61.5,
+      "contrastSpan": 102.0,
+      "edgeDensityPct": 20.8,
+      "centerEdgeDensityPct": 25.8,
+      "fullMad": 8.39,
+      "earlyMad": 8.08,
+      "lateMad": 1.0
     },
     {
       "id": "the_search",
-      "meanLuma": 70.3,
+      "meanLuma": 73.5,
       "contrastSpan": 125.0,
-      "edgeDensityPct": 24.5,
-      "centerEdgeDensityPct": 38.6,
-      "fullMad": 14.52,
-      "earlyMad": 14.46,
-      "lateMad": 1.64
+      "edgeDensityPct": 24.4,
+      "centerEdgeDensityPct": 38.4,
+      "fullMad": 14.4,
+      "earlyMad": 14.33,
+      "lateMad": 1.62
     },
     {
       "id": "the_lunchbox",
-      "meanLuma": 77.6,
-      "contrastSpan": 122.0,
-      "edgeDensityPct": 30.8,
-      "centerEdgeDensityPct": 45.1,
-      "fullMad": 69.67,
-      "earlyMad": 10.79,
-      "lateMad": 72.18
+      "meanLuma": 77.2,
+      "contrastSpan": 123.0,
+      "edgeDensityPct": 32.4,
+      "centerEdgeDensityPct": 48.3,
+      "fullMad": 61.67,
+      "earlyMad": 12.04,
+      "lateMad": 63.22
     }
   ],
   "errors": [],
-  "warnings": [
-    "Beat the_lunchbox fades blank/dark before cut (end span=11.0)"
-  ],
-  "notes": []
+  "warnings": [],
+  "notes": [
+    "Nearby beats the_hole and break_back_in have similar sampled frames (diff=11.9); continuity/reaction may be intentional\u2014review against the edit."
+  ]
 }
