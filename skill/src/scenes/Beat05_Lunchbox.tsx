@@ -34,8 +34,8 @@ export const Beat05_Lunchbox: React.FC<{ globalFrame: number }> = ({ globalFrame
     mode: 'creep',
   });
 
-  const g1x = interpolate(frame, [0, 405], [700, 1180], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
-  const g2x = interpolate(frame, [0, 405], [880, 1420], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const g1x = interpolate(frame, [0, 405], [660, 1160], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  const g2x = interpolate(frame, [0, 405], [1010, 1540], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   const step = Math.sin(frame * 0.34) * 6;
   const waltExpr: Expression = frame < 200 ? 'deadpan' : 'happy';
 
@@ -48,9 +48,9 @@ export const Beat05_Lunchbox: React.FC<{ globalFrame: number }> = ({ globalFrame
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
           <UniversalCharacter
             profile={WALT}
-            x={400}
-            y={1015}
-            height={580}
+            x={500}
+            y={1000}
+            height={640}
             view="threeQuarter"
             facing="right"
             expression={waltExpr}
@@ -102,7 +102,7 @@ export const Beat05_Lunchbox: React.FC<{ globalFrame: number }> = ({ globalFrame
       </ParallaxLayer>
 
       <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: 'absolute', inset: 0 }}>
-        <FadeToBlack frame={frame} from={durationFrames - 26} to={durationFrames - 1} />
+        <FadeToBlack frame={frame} from={durationFrames - 12} to={durationFrames - 1} />
       </svg>
     </div>
   );

@@ -37,13 +37,13 @@ export const Beat03_Return: React.FC<{ globalFrame: number }> = ({ globalFrame }
           {/* Ike on the lower bunk, watching */}
           <UniversalCharacter
             profile={IKE}
-            x={1330}
-            y={712}
-            height={560}
+            x={1720}
+            y={772}
+            height={660}
             view="threeQuarter"
             facing="left"
             expression={ikeExpression}
-            pose={frame < 240 ? 'sitting' : 'talking'}
+            pose={frame < 240 ? 'idle' : 'talking'}
             customTorso={<PrisonVest />}
             customHeadgear={<Beard />}
             frame={globalFrame}

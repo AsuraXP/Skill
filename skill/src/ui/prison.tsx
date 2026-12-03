@@ -138,12 +138,13 @@ export const Jumpsuit: React.FC<{ muddy?: number }> = ({ muddy = 0 }) => {
 export const Beard: React.FC = () => (
   <g>
     <path
-      d="M -50 22 C -46 62 -24 84 0 84 C 24 84 46 62 50 22 C 34 48 -34 48 -50 22 Z"
+      d="M -48 18 C -44 56 -24 76 0 76 C 24 76 44 56 48 18 C 40 30 20 38 0 38 C -20 38 -40 30 -48 18 Z"
       fill={P.hairI}
       stroke={INK}
-      strokeWidth={3.4}
+      strokeWidth={3.2}
     />
-    <path d="M -18 46 C -10 52 -4 52 2 46" fill="none" stroke="#6F6B63" strokeWidth={3} strokeLinecap="round" />
+    <path d="M -22 34 C -8 44 8 44 22 34" fill="none" stroke="#6F6B63" strokeWidth={2.6} strokeLinecap="round" />
+    <path d="M -22 56 C -8 62 8 62 22 56" fill="none" stroke="#6F6B63" strokeWidth={2.4} strokeLinecap="round" opacity={0.7} />
   </g>
 );
 
@@ -263,6 +264,16 @@ export const PropFlashlight: React.FC<{ frame: number; skin?: string }> = ({ fra
   );
 };
 
+export const SceneShovel: React.FC<{ x: number; y: number; angle: number; scale?: number }> = ({ x, y, angle, scale = 1 }) => (
+  <g transform={`translate(${x} ${y}) rotate(${angle}) scale(${scale})`}>
+    <rect x={-7} y={-186} width={14} height={196} rx={5} fill="#8A6242" stroke={INK} strokeWidth={4} />
+    <rect x={-15} y={-206} width={30} height={26} rx={7} fill="#A0764F" stroke={INK} strokeWidth={4} />
+    <path d="M -16 -8 L 16 -8 L 26 26 L 12 52 L -12 52 L -26 26 Z" fill={P.steelLight} stroke={INK} strokeWidth={4} />
+    <path d="M -26 26 L 26 26" stroke={P.steelDark} strokeWidth={3.4} />
+    <ellipse cx={0} cy={44} rx={13} ry={7} fill={P.dirt} opacity={0.8} />
+  </g>
+);
+
 /* ---------------------------------- sets --------------------------------- */
 
 const mortarGrid = (x0: number, y0: number, cols: number, rows: number, w: number, h: number, tone: string) => {
@@ -301,9 +312,9 @@ export const CellSet: React.FC<{ frame: number; floorY?: number; hole?: boolean;
       <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: 'absolute', inset: 0 }}>
         <defs>
           <linearGradient id="cell-wall" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor={dawn > 0 ? '#4A4A47' : '#3E3A33'} />
-            <stop offset="70%" stopColor={dawn > 0 ? '#3A3A38' : '#302C26'} />
-            <stop offset="100%" stopColor="#231F1B" />
+            <stop offset="0%" stopColor={dawn > 0 ? '#55544E' : '#4E463C'} />
+            <stop offset="70%" stopColor={dawn > 0 ? '#454440' : '#3C352D'} />
+            <stop offset="100%" stopColor="#2A241E" />
           </linearGradient>
           <linearGradient id="cell-floor" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor={P.floorLight} />
@@ -411,8 +422,8 @@ export const CellSet: React.FC<{ frame: number; floorY?: number; hole?: boolean;
         <g transform="translate(760 0)">
           <line x1={0} y1={0} x2={0} y2={96} stroke="#3A3630" strokeWidth={4} />
           <circle cx={0} cy={112} r={16} fill="#FFE9B8" opacity={flicker} />
-          <circle cx={0} cy={112} r={44} fill="url(#bulb-pool)" opacity={0.8 * bulbOn} />
-          <ellipse cx={0} cy={floorY} rx={330} ry={120} fill="url(#bulb-pool)" opacity={0.55 * bulbOn} />
+          <circle cx={0} cy={112} r={62} fill="url(#bulb-pool)" opacity={0.95 * bulbOn} />
+          <ellipse cx={0} cy={floorY} rx={400} ry={150} fill="url(#bulb-pool)" opacity={0.8 * bulbOn} />
         </g>
 
         {/* the hole and its dirt */}
