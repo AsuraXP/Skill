@@ -9,29 +9,29 @@
     "audioChannels": 2,
     "durationSec": 60.0,
     "avDeltaSec": 0.0,
-    "bitrateKbps": 2125
+    "bitrateKbps": 2130
   },
   "audio": {
     "integratedLufs": -14.2,
-    "loudnessRangeLu": 4.0,
+    "loudnessRangeLu": 3.9,
     "truePeakDbfs": -1.4,
     "lrBalanceDeltaDb": 0.0,
     "longSilencesSec": [],
-    "voActiveDbfs": -15.62,
-    "bedSfxActiveDbfs": -43.3,
-    "speechToBedSnrDb": 27.69,
+    "voActiveDbfs": -15.61,
+    "bedSfxActiveDbfs": -43.31,
+    "speechToBedSnrDb": 27.7,
     "clippedSamples": 0
   },
   "beats": [
     {
       "id": "the_hole",
-      "meanLuma": 59.7,
-      "contrastSpan": 93.0,
-      "edgeDensityPct": 19.0,
-      "centerEdgeDensityPct": 26.4,
-      "fullMad": 2.95,
-      "earlyMad": 2.14,
-      "lateMad": 2.22
+      "meanLuma": 60.1,
+      "contrastSpan": 93.1,
+      "edgeDensityPct": 19.4,
+      "centerEdgeDensityPct": 26.7,
+      "fullMad": 3.13,
+      "earlyMad": 2.27,
+      "lateMad": 2.41
     },
     {
       "id": "the_vault",
@@ -45,38 +45,36 @@
     },
     {
       "id": "break_back_in",
-      "meanLuma": 61.5,
-      "contrastSpan": 102.0,
-      "edgeDensityPct": 20.8,
-      "centerEdgeDensityPct": 25.8,
-      "fullMad": 8.39,
-      "earlyMad": 8.08,
-      "lateMad": 1.0
+      "meanLuma": 61.8,
+      "contrastSpan": 98.0,
+      "edgeDensityPct": 20.2,
+      "centerEdgeDensityPct": 26.3,
+      "fullMad": 8.18,
+      "earlyMad": 7.9,
+      "lateMad": 0.99
     },
     {
       "id": "the_search",
-      "meanLuma": 73.5,
-      "contrastSpan": 125.0,
+      "meanLuma": 73.4,
+      "contrastSpan": 117.0,
       "edgeDensityPct": 24.4,
-      "centerEdgeDensityPct": 38.4,
-      "fullMad": 14.4,
-      "earlyMad": 14.33,
-      "lateMad": 1.62
+      "centerEdgeDensityPct": 38.1,
+      "fullMad": 13.8,
+      "earlyMad": 13.76,
+      "lateMad": 1.56
     },
     {
       "id": "the_lunchbox",
-      "meanLuma": 77.2,
-      "contrastSpan": 123.0,
+      "meanLuma": 77.0,
+      "contrastSpan": 119.0,
       "edgeDensityPct": 32.4,
-      "centerEdgeDensityPct": 48.3,
-      "fullMad": 61.67,
-      "earlyMad": 12.04,
-      "lateMad": 63.22
+      "centerEdgeDensityPct": 48.5,
+      "fullMad": 61.51,
+      "earlyMad": 11.45,
+      "lateMad": 63.03
     }
   ],
   "errors": [],
   "warnings": [],
-  "notes": [
-    "Nearby beats the_hole and break_back_in have similar sampled frames (diff=11.9); continuity/reaction may be intentional\u2014review against the edit."
-  ]
+  "notes": []
 }
