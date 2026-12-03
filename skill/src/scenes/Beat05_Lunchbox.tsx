@@ -49,9 +49,9 @@ export const Beat05_Lunchbox: React.FC<{ globalFrame: number }> = ({ globalFrame
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
           <UniversalCharacter
             profile={WALT}
-            x={500}
+            x={560}
             y={1000}
-            height={640}
+            height={620}
             view="threeQuarter"
             facing="right"
             expression={waltExpr}
