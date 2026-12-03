@@ -108,10 +108,19 @@ const server = http.createServer((req, res) => {
     return sendFile(req, res, join(MEDIA, 'final_video.mp4'), { cache: 'public, max-age=3600' });
   }
   if (path === '/download/video') {
-    return sendFile(req, res, join(MEDIA, 'final_video.mp4'), { download: 'two-minutes-then-you-can-quit.mp4' });
+    return sendFile(req, res, join(MEDIA, 'final_video.mp4'), { download: 'the-worst-escape-in-prison-history.mp4' });
   }
   if (path === '/download/captions') {
-    return sendFile(req, res, join(MEDIA, 'subtitles.srt'), { download: 'two-minutes-then-you-can-quit.srt' });
+    return sendFile(req, res, join(MEDIA, 'subtitles.srt'), { download: 'the-worst-escape-in-prison-history.srt' });
+  }
+  if (path === '/archive/two-minutes.mp4') {
+    return sendFile(req, res, join(ROOT, 'preview', 'archive', 'two-minutes.mp4'), { cache: 'public, max-age=3600' });
+  }
+  if (path === '/archive/two-minutes.srt') {
+    return sendFile(req, res, join(ROOT, 'preview', 'archive', 'two-minutes.srt'), { download: 'two-minutes-then-you-can-quit.srt' });
+  }
+  if (path === '/archive/two-minutes-sheet.png') {
+    return sendFile(req, res, join(ROOT, 'preview', 'archive', 'two-minutes-character-sheet.png'));
   }
   if (path === '/character-sheet.png') {
     return sendFile(req, res, join(MEDIA, 'character_sheet.png'));

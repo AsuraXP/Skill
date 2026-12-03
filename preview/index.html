@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Two Minutes, Then You Can Quit — 60-second character film</title>
+<title>The Worst Escape in Prison History — 60-second landscape short</title>
 <style>
   :root {
     --bg: #0f1013;
@@ -11,8 +11,8 @@
     --paper: #f4ecde;
     --muted: #9a9184;
     --line: #2a2c32;
-    --accent: #ff6a3d;
-    --gold: #f2c14e;
+    --accent: #e4622a;
+    --gold: #e8c15a;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--bg); color: var(--paper); }
@@ -21,8 +21,8 @@
     -webkit-font-smoothing: antialiased;
     line-height: 1.5;
     background-image:
-      radial-gradient(900px 420px at 12% -10%, rgba(255, 106, 61, 0.10), transparent 70%),
-      radial-gradient(700px 380px at 92% 6%, rgba(242, 193, 78, 0.07), transparent 70%);
+      radial-gradient(900px 420px at 12% -10%, rgba(228, 98, 42, 0.12), transparent 70%),
+      radial-gradient(700px 380px at 92% 6%, rgba(232, 193, 90, 0.07), transparent 70%);
   }
   .wrap { max-width: 1100px; margin: 0 auto; padding: 36px 22px 64px; }
   .kicker {
@@ -34,16 +34,12 @@
   .kicker::before { content: ""; width: 11px; height: 11px; background: var(--accent); display: block; }
   h1 {
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(34px, 6vw, 64px);
+    font-size: clamp(32px, 5.6vw, 60px);
     line-height: 1.02; letter-spacing: -0.015em; margin: 0 0 10px;
   }
   h1 em { color: var(--accent); font-style: normal; }
-  .sub {
-    margin: 0 0 26px; color: var(--muted); max-width: 62ch; font-size: 16px;
-  }
-  .meta {
-    display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px;
-  }
+  .sub { margin: 0 0 26px; color: var(--muted); max-width: 64ch; font-size: 16px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
   .chip {
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
@@ -57,10 +53,7 @@
     box-shadow: 0 30px 80px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.02) inset;
   }
   video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
-  .actions {
-    display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
-    margin: 22px 0 8px;
-  }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 22px 0 8px; }
   .btn {
     display: inline-flex; align-items: center; gap: 10px;
     padding: 14px 22px; border-radius: 10px;
@@ -70,12 +63,13 @@
   }
   .btn:active { transform: translateY(1px); }
   .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 10px 26px rgba(255,106,61,0.28); }
-  .btn-primary:hover { background: #ff7d55; }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 10px 26px rgba(228,98,42,0.3); }
+  .btn-primary:hover { background: #f0743a; }
   .btn-ghost { background: transparent; color: var(--paper); border-color: var(--line); }
   .btn-ghost:hover { border-color: #454a54; background: rgba(255,255,255,0.03); }
   .hint { color: var(--muted); font-size: 13px; }
   .hint code { color: var(--paper); font-size: 12px; }
+  .hint a { color: var(--paper); }
   section { margin-top: 40px; }
   h2 {
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -98,18 +92,25 @@
   }
   .chapter span { font-size: 15px; }
   .chapter small { color: var(--muted); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; }
-  .qa {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px;
-  }
+  .qa { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
   .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
   .stat b { display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 20px; margin-bottom: 2px; }
   .stat span { color: var(--muted); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .prev {
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; align-items: center;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px;
+  }
+  .prev video { border-radius: 8px; border: 1px solid var(--line); }
+  .prev h3 { margin: 0 0 6px; font-size: 18px; font-family: Georgia, serif; }
+  .prev p { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+  .prev .btn { padding: 10px 16px; font-size: 14px; }
   footer {
     margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line);
     color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 18px;
   }
   footer code { color: #cfc6b6; }
-  @media (max-width: 560px) {
+  @media (max-width: 720px) {
+    .prev { grid-template-columns: 1fr; }
     .chapter { grid-template-columns: 64px 1fr; }
     .chapter small { display: none; }
   }
@@ -117,16 +118,16 @@
 </head>
 <body>
   <main class="wrap">
-    <div class="kicker">Short film · rendered on GitHub Actions</div>
-    <h1>Two Minutes, <em>Then You Can Quit</em></h1>
-    <p class="sub">Maya has had this one thing on her list for eleven days. Tonight she gives it two minutes and nothing more — and leaves herself a way out. A character-led short with no charts, graphs or diagrams: one illustrator, one timer, one room.</p>
+    <div class="kicker">Story short · landscape 16:9 · rendered on GitHub Actions</div>
+    <h1>The Worst Escape in <em>Prison History</em></h1>
+    <p class="sub">One man, three months and a tunnel out of his cell. He broke through into the last place he wanted to be — and it only gets worse from there. A narrated twist-story short, sixty seconds, no charts, no data, one story.</p>
 
     <div class="meta">
       <span class="chip"><b>60.0 s</b></span>
-      <span class="chip"><b>1920×1080</b> · 30 fps</span>
+      <span class="chip"><b>1920×1080</b> · 16:9 · 30 fps</span>
       <span class="chip">H.264 / AAC</span>
       <span class="chip">Voice · Edge TTS <b>Brian</b></span>
-      <span class="chip"><b>16.0 MB</b></span>
+      <span class="chip"><b>15.4 MB</b></span>
     </div>
 
     <div class="player">
@@ -137,29 +138,29 @@
     </div>
 
     <div class="actions">
-      <a class="btn btn-primary" href="/download/video" download="two-minutes-then-you-can-quit.mp4">
+      <a class="btn btn-primary" href="/download/video" download="the-worst-escape-in-prison-history.mp4">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M12 3v12" /><path d="m7 11 5 5 5-5" /><path d="M5 21h14" />
         </svg>
         Download video · MP4
       </a>
-      <a class="btn btn-ghost" href="/download/captions" download="two-minutes-then-you-can-quit.srt">
+      <a class="btn btn-ghost" href="/download/captions" download="the-worst-escape-in-prison-history.srt">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="3" y="5" width="18" height="14" rx="3" /><path d="M7 13h4M13 13h4" />
         </svg>
         Captions · SRT
       </a>
-      <span class="hint">Full 60-second film · <code>16.0 MB</code> · stereo audio · <a href="/character-sheet.png" style="color:inherit">character sheet</a> · <a href="/storyboard.png" style="color:inherit">storyboard</a></span>
+      <span class="hint">Full 60-second film · <code>15.4 MB</code> · stereo · <a href="/character-sheet.png">character sheet</a> · <a href="/storyboard.png">storyboard</a></span>
     </div>
 
     <section>
       <h2>Chapters</h2>
       <div class="chapters" id="chapters">
-        <button class="chapter" data-t="0"><time>0:00</time><span>The thing</span><small>Eleven days</small></button>
-        <button class="chapter" data-t="10"><time>0:10</time><span>Two minutes</span><small>The deal</small></button>
-        <button class="chapter" data-t="22.5"><time>0:22</time><span>The ugly first minute</span><small>Hands and paper</small></button>
-        <button class="chapter" data-t="36.5"><time>0:36</time><span>The hard part</span><small>Waiting, not doing</small></button>
-        <button class="chapter" data-t="47.5"><time>0:47</time><span>You probably won't</span><small>Two fingers</small></button>
+        <button class="chapter" data-t="0"><time>0:00</time><span>The tunnel</span><small>Three months</small></button>
+        <button class="chapter" data-t="10"><time>0:10</time><span>The vault</span><small>He breaks through</small></button>
+        <button class="chapter" data-t="22"><time>0:22</time><span>Break back in</span><small>The cellmate's line</small></button>
+        <button class="chapter" data-t="34.5"><time>0:34</time><span>The search</span><small>Mattress up</small></button>
+        <button class="chapter" data-t="46.5"><time>0:46</time><span>The lunch boxes</span><small>How the money leaves</small></button>
       </div>
     </section>
 
@@ -170,15 +171,26 @@
         <div class="stat"><b>0.0 s</b><span>A/V sync delta</span></div>
         <div class="stat"><b>−14.2 LUFS</b><span>Integrated loudness</span></div>
         <div class="stat"><b>−1.4 dBFS</b><span>True peak</span></div>
-        <div class="stat"><b>+31.6 dB</b><span>Speech over bed</span></div>
+        <div class="stat"><b>+27.7 dB</b><span>Speech over bed</span></div>
         <div class="stat"><b>0</b><span>Errors</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Previously</h2>
+      <div class="prev">
+        <video controls playsinline preload="none" src="/archive/two-minutes.mp4"></video>
+        <div>
+          <h3>Two Minutes, Then You Can Quit</h3>
+          <p>The previous short: an illustrator, a cube timer and one task she has avoided for eleven days. Character-led, no charts — still online here.</p>
+          <a class="btn btn-ghost" href="/archive/two-minutes.mp4" download="two-minutes-then-you-can-quit.mp4">Download that film · MP4</a>
+        </div>
       </div>
     </section>
 
     <footer>
       <span>Narration: Edge TTS <code>en-US-BrianMultilingualNeural</code></span>
-      <span>Artwork, beds and SFX: procedural, in-repo only</span>
-      <span>No charts, graphs or diagrams — a designed character throughout</span>
+      <span>Artwork, sets and SFX: procedural, in-repo only</span>
       <span>Built with the repository's Remotion skill</span>
     </footer>
   </main>
