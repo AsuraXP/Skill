@@ -1,124 +1,265 @@
 {
-  "title": "Two Minutes, Then You Can Quit",
+  "title": "The Worst Escape in Prison History",
   "language": "en-US",
   "fps": 30,
   "width": 1920,
   "height": 1080,
   "sources": [
-    "user brief: character-led short, no charts, graphs, maps or diagrams"
+    "user brief: landscape short in the style of a narrated twist-story short",
+    "reference format: 55-second vertical narrative short; landscape 16:9 adaptation"
   ],
   "ambientBed": "none",
-  "underscore": "wonder_pad",
+  "underscore": "tension_pulse",
   "beats": [
     {
-      "id": "deal_night",
+      "id": "the_hole",
       "fromFrame": 0,
       "durationFrames": 300,
-      "words": "Maya has a thing to do. She has had it for eleven days now. So she makes a deal with herself.",
+      "words": "This is the story of the worst escape in prison history. One man, three months, and a spoon. He was digging a tunnel out of his cell.",
       "voice": "brian",
       "speechOffsetSec": 0.15,
       "lengthScale": 1.0,
       "visualMode": "character",
-      "framing": "desk_medium_push",
+      "framing": "cell_wide_push",
       "ambientBed": "room_tone",
       "underscore": "tension_pulse",
       "is3D": false,
       "allowPause": true,
       "allowSettle": true,
       "allowFadeIn": true,
-      "characters": ["maya"],
-      "sfxCues": [
-        { "offsetSec": 0.2, "kind": "ui_pop", "gain": 0.4, "pan": -0.2 },
-        { "offsetSec": 3.6, "kind": "paper_flip", "gain": 0.45, "pan": 0.25 }
+      "characters": [
+        "walt"
       ],
-      "visualBrief": "Maya sits at her night desk lit by a warm pendant lamp, phone glow on her face, a fat pile of untouched paper beside a cold mug. Deadpan, then a flicker of panic, then resolve."
+      "sfxCues": [
+        {
+          "offsetSec": 0.4,
+          "kind": "thud",
+          "gain": 0.45,
+          "pan": -0.2
+        },
+        {
+          "offsetSec": 2.7,
+          "kind": "paper_flip",
+          "gain": 0.4,
+          "pan": 0.2
+        },
+        {
+          "offsetSec": 4.6,
+          "kind": "thud",
+          "gain": 0.32,
+          "pan": -0.3
+        },
+        {
+          "offsetSec": 6.9,
+          "kind": "riser",
+          "gain": 0.55,
+          "pan": 0.0
+        }
+      ],
+      "visualBrief": "Night cell: Walt over a half-dug hole, shovel in hand, dirt on his jumpsuit, moonlight through the bars. A guard's torchlight sweeps under the door and he freezes."
     },
     {
-      "id": "two_minutes",
+      "id": "the_vault",
       "fromFrame": 300,
-      "durationFrames": 375,
-      "words": "Two minutes. Not to finish it. Not to do it well. Just to start. And she's allowed to quit when the timer rings.",
+      "durationFrames": 360,
+      "words": "When he finally broke through, he wasn't in the yard. He came up through the floor of a bank vault. Stacks of cash. A locked steel door. And one very long way back.",
       "voice": "brian",
-      "speechOffsetSec": 0.15,
+      "speechOffsetSec": 0.12,
       "lengthScale": 1.0,
       "visualMode": "character",
-      "framing": "chest_timer_insert",
-      "ambientBed": "room_tone",
-      "underscore": "wonder_pad",
+      "framing": "vault_reveal_pullout",
+      "ambientBed": "electronic_hum",
+      "underscore": "investigative_pluck",
       "is3D": false,
       "allowPause": true,
-      "characters": ["maya"],
-      "sfxCues": [
-        { "offsetSec": 2.1, "kind": "click", "gain": 0.7, "pan": 0.1 },
-        { "offsetSec": 2.35, "kind": "click", "gain": 0.5, "pan": -0.1 }
+      "allowSettle": true,
+      "allowFadeIn": true,
+      "characters": [
+        "walt"
       ],
-      "visualBrief": "She lifts a small coral cube timer, twists the dial, and holds it between herself and the camera; a small shrug closes the deal."
+      "sfxCues": [
+        {
+          "offsetSec": 0.25,
+          "kind": "riser",
+          "gain": 0.6,
+          "pan": 0.0
+        },
+        {
+          "offsetSec": 1.35,
+          "kind": "sub_drop",
+          "gain": 0.6,
+          "pan": 0.0
+        },
+        {
+          "offsetSec": 5.4,
+          "kind": "metallic_ring",
+          "gain": 0.5,
+          "pan": 0.35
+        },
+        {
+          "offsetSec": 8.2,
+          "kind": "paper_flip",
+          "gain": 0.35,
+          "pan": 0.2
+        }
+      ],
+      "visualBrief": "He climbs up through broken concrete into the vault: red alarm lamp, steel door with a wheel, shelves stacked with banded cash. Camera pulls back from the hole as he realises where he is."
     },
     {
-      "id": "first_minute",
-      "fromFrame": 675,
-      "durationFrames": 420,
-      "words": "The first minute is ugly. The second one is worse. Then the timer rings... and she doesn't stop.",
+      "id": "break_back_in",
+      "fromFrame": 660,
+      "durationFrames": 375,
+      "words": "So he took what he could carry, crawled back through the dirt, and climbed out in his own cell. His cellmate looked at him for a long moment. Congratulations. You're the first man to ever break back in.",
       "voice": "brian",
       "speechOffsetSec": 0.15,
       "lengthScale": 1.0,
       "visualMode": "character",
-      "framing": "close_hands_face",
+      "framing": "cell_two_shot_hold",
+      "ambientBed": "room_tone",
+      "underscore": "tension_pulse",
+      "is3D": false,
+      "allowPause": true,
+      "allowSettle": true,
+      "allowFadeIn": true,
+      "characters": [
+        "walt",
+        "ike"
+      ],
+      "sfxCues": [
+        {
+          "offsetSec": 0.2,
+          "kind": "thud",
+          "gain": 0.5,
+          "pan": -0.2
+        },
+        {
+          "offsetSec": 1.3,
+          "kind": "paper_flip",
+          "gain": 0.42,
+          "pan": -0.1
+        },
+        {
+          "offsetSec": 5.9,
+          "kind": "click",
+          "gain": 0.5,
+          "pan": 0.3
+        },
+        {
+          "offsetSec": 8.4,
+          "kind": "sub_drop",
+          "gain": 0.45,
+          "pan": 0.0
+        }
+      ],
+      "visualBrief": "Back in his own cell, filthy and carrying cash. Walt climbs out of the hole in the floor; Ike sits on the lower bunk and just stares, deadpan, while the line lands."
+    },
+    {
+      "id": "the_search",
+      "fromFrame": 1035,
+      "durationFrames": 360,
+      "words": "He went back the next night. And the next. Cash under the mattress, night after night, until the guards stormed the block for a surprise search and tore his cell apart.",
+      "voice": "brian",
+      "speechOffsetSec": 0.15,
+      "lengthScale": 1.0,
+      "visualMode": "character",
+      "framing": "search_handheld_push",
       "ambientBed": "room_tone",
       "underscore": "driving_tech",
       "is3D": false,
       "allowPause": true,
-      "characters": ["maya"],
-      "sfxCues": [
-        { "offsetSec": 2.4, "kind": "typewriter", "gain": 0.45, "pan": -0.2 },
-        { "offsetSec": 6.2, "kind": "typewriter", "gain": 0.4, "pan": -0.15 },
-        { "offsetSec": 10.6, "kind": "chime", "gain": 0.5, "pan": 0.2 }
+      "allowSettle": true,
+      "allowFadeIn": true,
+      "characters": [
+        "walt",
+        "guard"
       ],
-      "visualBrief": "Close on her hands: notebook open, pen scratching one stubborn line. She panics, then settles, then the desk timer rings and she keeps writing."
+      "sfxCues": [
+        {
+          "offsetSec": 0.05,
+          "kind": "whoosh",
+          "gain": 0.55,
+          "pan": -0.2
+        },
+        {
+          "offsetSec": 0.6,
+          "kind": "thud",
+          "gain": 0.5,
+          "pan": -0.1
+        },
+        {
+          "offsetSec": 2.4,
+          "kind": "metallic_ring",
+          "gain": 0.45,
+          "pan": 0.2
+        },
+        {
+          "offsetSec": 4.7,
+          "kind": "paper_flip",
+          "gain": 0.5,
+          "pan": 0.25
+        },
+        {
+          "offsetSec": 6.2,
+          "kind": "thud",
+          "gain": 0.55,
+          "pan": 0.1
+        }
+      ],
+      "visualBrief": "Morning cell: two guards sweep in with flashlights and rip the mattress off the bunk. Empty springs. Walt stands deadpan in the middle of it."
     },
     {
-      "id": "hard_part",
-      "fromFrame": 1095,
-      "durationFrames": 330,
-      "words": "Because starting was the hard part. The task was never the monster. The waiting was.",
+      "id": "the_lunchbox",
+      "fromFrame": 1395,
+      "durationFrames": 405,
+      "words": "They flipped the mattress. Nothing. Clean, the guard said, and moved on. Because they gave him the shovel. Every morning, the cash walked out the front gate in their lunch boxes.",
       "voice": "brian",
       "speechOffsetSec": 0.15,
       "lengthScale": 1.0,
       "visualMode": "character",
-      "framing": "wide_desk_pullout",
-      "ambientBed": "room_tone",
-      "underscore": "wonder_pad",
-      "is3D": false,
-      "allowPause": true,
-      "characters": ["maya"],
-      "sfxCues": [
-        { "offsetSec": 0.5, "kind": "whoosh", "gain": 0.4, "pan": 0.3 },
-        { "offsetSec": 4.1, "kind": "sub_drop", "gain": 0.35, "pan": 0.0 }
-      ],
-      "visualBrief": "She shoves the phone across the desk and keeps writing, smiling. The camera pulls back to reveal the whole warm night room."
-    },
-    {
-      "id": "give_two",
-      "fromFrame": 1425,
-      "durationFrames": 375,
-      "words": "Give it two minutes. That's the whole deal. Then you can quit — and honestly, you probably won't.",
-      "voice": "brian",
-      "speechOffsetSec": 0.2,
-      "lengthScale": 1.0,
-      "visualMode": "character",
-      "framing": "front_two_fingers",
-      "ambientBed": "room_tone",
+      "framing": "gate_dawn_drift",
+      "ambientBed": "wind_open",
       "underscore": "wonder_pad",
       "is3D": false,
       "allowPause": true,
       "allowSettle": true,
-      "allowFadeOut": true,
-      "characters": ["maya"],
-      "sfxCues": [
-        { "offsetSec": 0.3, "kind": "ui_pop", "gain": 0.45, "pan": 0.0 },
-        { "offsetSec": 6.4, "kind": "lock_chord", "gain": 0.5, "pan": 0.0 }
+      "allowFadeIn": true,
+      "characters": [
+        "walt",
+        "guard"
       ],
-      "visualBrief": "Maya turns to camera, holds up two fingers with a small smile, and finishes with a shrug that says: you probably won't quit."
+      "sfxCues": [
+        {
+          "offsetSec": 0.3,
+          "kind": "paper_flip",
+          "gain": 0.4,
+          "pan": 0.1
+        },
+        {
+          "offsetSec": 1.5,
+          "kind": "metallic_ring",
+          "gain": 0.55,
+          "pan": 0.25
+        },
+        {
+          "offsetSec": 4.4,
+          "kind": "thud",
+          "gain": 0.35,
+          "pan": -0.2
+        },
+        {
+          "offsetSec": 7.2,
+          "kind": "sub_drop",
+          "gain": 0.5,
+          "pan": 0.0
+        },
+        {
+          "offsetSec": 9.4,
+          "kind": "lock_chord",
+          "gain": 0.5,
+          "pan": 0.0
+        }
+      ],
+      "visualBrief": "Dawn outside the gate: two guards walk out carrying metal lunch boxes, chatting. Walt watches them through the chain-link, hands on the fence. Fade out on the last word."
     }
   ]
 }

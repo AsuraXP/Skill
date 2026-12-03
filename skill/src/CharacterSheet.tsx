@@ -1,18 +1,8 @@
 import React from 'react';
 import { UniversalCharacter } from './rig/UniversalCharacter';
-import { Expression, Pose, ViewAngle } from './types';
-import {
-  M,
-  MAYA,
-  MayaCardigan,
-  MayaHeadphones,
-  PropMug,
-  PropNotebookPen,
-  PropPhone,
-  PropTimer,
-  PropTwoFingers,
-} from './ui/maya';
 import { EMBEDDED_FONT_CSS } from './fonts';
+import { ViewAngle } from './types';
+import { Beard, GUARD, GuardCap, IKE, INK, Jumpsuit, P, PrisonVest, PropCash, PropLunchbox, PropShovel, WALT } from './ui/prison';
 
 const VIEWS: { view: ViewAngle; label: string }[] = [
   { view: 'front', label: 'FRONT' },
@@ -21,165 +11,177 @@ const VIEWS: { view: ViewAngle; label: string }[] = [
   { view: 'back', label: 'BACK' },
 ];
 
-const EXPRESSIONS: Expression[] = ['neutral', 'happy', 'surprised', 'thinking', 'concerned', 'deadpan'];
-const POSES: Pose[] = ['idle', 'talking', 'pointing', 'shrugging'];
+const EXPRESSIONS = ['neutral', 'thinking', 'surprised', 'concerned', 'deadpan', 'happy'] as const;
+const POSES = ['idle', 'talking', 'pointing', 'holding', 'walking'] as const;
+
+const Panel: React.FC<{ x: number; y: number; w: number; h: number; title: string }> = ({ x, y, w, h, title }) => (
+  <g>
+    <rect x={x} y={y} width={w} height={h} rx={14} fill="#F4ECDE" stroke={INK} strokeWidth={4} />
+    <text x={x + 24} y={y + 42} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={22} fill={INK} letterSpacing={2}>
+      {title}
+    </text>
+  </g>
+);
 
 export const CharacterSheet: React.FC = () => (
-  <div style={{ width: 1920, height: 1080, overflow: 'hidden', background: '#EFE7D8', position: 'relative' }}>
+  <div style={{ width: 1920, height: 1080, backgroundColor: '#EFE6D4', position: 'relative', overflow: 'hidden' }}>
     <style>{EMBEDDED_FONT_CSS}</style>
     <svg width={1920} height={1080} viewBox="0 0 1920 1080">
       <defs>
-        <pattern id="sheet-grid" width="48" height="48" patternUnits="userSpaceOnUse">
-          <path d="M48 0H0V48" fill="none" stroke="#DCD2BF" strokeWidth={1.5} />
+        <pattern id="sheet-grid" width={40} height={40} patternUnits="userSpaceOnUse">
+          <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#D8CBB4" strokeWidth={1.2} />
         </pattern>
       </defs>
-      <rect width={1920} height={1080} fill="url(#sheet-grid)" />
+      <rect width={1920} height={1080} fill="#EFE6D4" />
+      <rect width={1920} height={1080} fill="url(#sheet-grid)" opacity={0.6} />
 
-      <rect x={40} y={30} width={1840} height={92} rx={8} fill={M.night} stroke="#111111" strokeWidth={4} />
-      <text x={72} y={70} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={30} fill={M.cream}>
-        MAYA — CHARACTER SHEET FOR &ldquo;TWO MINUTES, THEN YOU CAN QUIT&rdquo;
+      <rect x={30} y={24} width={1860} height={92} rx={12} fill="#231F1B" />
+      <text x={54} y={72} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={34} fill="#F4ECDE" letterSpacing={2}>
+        THE WORST ESCAPE IN PRISON HISTORY
       </text>
-      <text x={72} y={104} fontFamily="'TechMono', monospace" fontSize={20} fill="#8FA3B4" letterSpacing="0.16em">
-        ILLUSTRATOR · NIGHT OWL · ONE CHARACTER, NO CHARTS
+      <text x={56} y={100} fontFamily="'TechMono', monospace" fontSize={19} fill="#C9B99F" letterSpacing={3}>
+        CAST · WARDROBE · PROPS · EXPRESSION — LANDSCAPE 16:9, 60s
       </text>
-      <text x={1840} y={104} textAnchor="end" fontFamily="'TechMono', monospace" fontSize={20} fill={M.coral} letterSpacing="0.12em">
-        IDENTITY · WARDROBE · PROPS · EXPRESSION
+      <text x={1864} y={78} textAnchor="end" fontFamily="'TechMono', monospace" fontSize={19} fill="#E8C15A" letterSpacing={2}>
+        WALT · IKE · GUARDS
       </text>
 
-      {/* VIEWS */}
-      <rect x={40} y={140} width={1180} height={470} rx={8} fill="#F7F0E4" stroke="#111111" strokeWidth={4} />
-      <text x={72} y={182} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={24} fill="#2A2F36">
-        TURNAROUND — identity anchors
-      </text>
+      <Panel x={30} y={140} w={1120} h={430} title="WALT — TURNAROUND (orange coverall, dirt, shovel)" />
       {VIEWS.map((v, i) => (
         <g key={v.view}>
           <UniversalCharacter
-            profile={MAYA}
-            x={196 + i * 268}
-            y={548}
+            profile={WALT}
+            x={170 + i * 270}
+            y={530}
             height={330}
             view={v.view}
             facing="right"
             expression="neutral"
-            pose={i === 2 ? 'walking' : 'idle'}
-            customTorso={<MayaCardigan />}
-            customHeadgear={<MayaHeadphones />}
-            frame={20 + i * 6}
-            seedOffset={20 + i}
+            pose="idle"
+            customTorso={<Jumpsuit muddy={0.5} />}
+            frame={40}
+            seedOffset={i + 1}
           />
-          <text x={196 + i * 268} y={580} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={20} fill="#5B564D">
+          <text x={170 + i * 270} y={556} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={16} fill="#5B564D">
             {v.label}
           </text>
         </g>
       ))}
 
-      {/* SIGNATURE CUES */}
-      <rect x={1240} y={140} width={640} height={470} rx={8} fill="#F7F0E4" stroke="#111111" strokeWidth={4} />
-      <text x={1272} y={182} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={24} fill="#2A2F36">
-        SIGNATURE CUES
-      </text>
+      <Panel x={1170} y={140} w={720} h={430} title="SIGNATURE CUES" />
       {[
-        'Fern cardigan + cream tee',
-        'Coral over-ear headphones',
-        'Round glasses, low bun',
-        'Enamel star pin, ribbed hem',
-        'Warm skin, ink outline',
+        'Orange coverall, rolled sleeves',
+        'Cream ID patch on the chest',
+        'Dirt on knees, elbows and cuffs',
+        'Short crop, three-day stubble',
+        'Shovel: short D-handle, worn blade',
       ].map((line, i) => (
-        <text key={line} x={1272} y={224 + i * 40} fontFamily="'EditorialSerif', serif" fontSize={24} fill="#2A2F36">
+        <text key={line} x={1200} y={222 + i * 34} fontFamily="'TechMono', monospace" fontSize={21} fill="#3A342C">
           {line}
         </text>
       ))}
-      <text x={1272} y={452} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={20} fill="#2A2F36">
+      <text x={1200} y={412} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={18} fill="#5B564D" letterSpacing={2}>
         PALETTE
       </text>
       {[
-        { c: M.fern, label: '#2F6F5E' },
-        { c: M.cream, label: '#F4ECDE' },
-        { c: M.coral, label: '#FF6A3D' },
-        { c: M.gold, label: '#F2C14E' },
-        { c: M.night, label: '#16212C' },
-      ].map((sw, i) => (
-        <g key={sw.label}>
-          <rect x={1272 + i * 114} y={470} width={96} height={52} rx={5} fill={sw.c} stroke="#111111" strokeWidth={3} />
-          <text x={1320 + i * 114} y={548} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={16} fill="#5B564D">
-            {sw.label}
+        ['#E4622A', 'coverall'],
+        ['#B14A1C', 'seams'],
+        ['#5B4130', 'tunnel dirt'],
+        ['#5E666A', 'steel'],
+        ['#C9D6C4', 'cash'],
+        ['#E8C15A', 'bands'],
+      ].map(([c, label], i) => (
+        <g key={c}>
+          <rect x={1200 + i * 112} y={432} width={96} height={62} rx={8} fill={c} stroke={INK} strokeWidth={3} />
+          <text x={1200 + i * 112} y={512} fontFamily="'TechMono', monospace" fontSize={13} fill="#5B564D">
+            {c}
+          </text>
+          <text x={1200 + i * 112} y={530} fontFamily="'TechMono', monospace" fontSize={13} fill="#8B8478">
+            {label}
           </text>
         </g>
       ))}
 
-      {/* EXPRESSIONS */}
-      <rect x={40} y={640} width={1180} height={400} rx={8} fill="#F7F0E4" stroke="#111111" strokeWidth={4} />
-      <text x={72} y={682} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={24} fill="#2A2F36">
-        EXPRESSION RANGE — matched to the narration
-      </text>
-      {EXPRESSIONS.map((expression, i) => {
-        const x = 130 + i * 180;
-        return (
-          <g key={expression}>
-            <UniversalCharacter
-              profile={MAYA}
-              x={x}
-              y={950}
-              height={220}
-              view="threeQuarter"
-              facing="right"
-              expression={expression}
-              pose="idle"
-              customTorso={<MayaCardigan />}
-              customHeadgear={<MayaHeadphones />}
-              frame={40 + i * 7}
-              seedOffset={40 + i}
-            />
-            <text x={x} y={990} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={17} fill="#5B564D">
-              {expression.toUpperCase()}
-            </text>
-          </g>
-        );
-      })}
-
-      {/* PROPS + POSES */}
-      <rect x={1240} y={640} width={640} height={400} rx={8} fill="#F7F0E4" stroke="#111111" strokeWidth={4} />
-      <text x={1272} y={682} fontFamily="'TechMono', monospace" fontWeight={700} fontSize={24} fill="#2A2F36">
-        PROPS &amp; ACTING BEATS
-      </text>
-      <g transform="translate(1330 800) scale(0.9)">
-        <PropTimer progress={0.35} size={1.2} />
-      </g>
-      <g transform="translate(1470 790) rotate(12) scale(0.9)">
-        <PropPhone glow={0.8} />
-      </g>
-      <g transform="translate(1620 840) scale(0.62)">
-        <PropNotebookPen frame={70} write={0.7} />
-      </g>
-      <g transform="translate(1770 828)">
-        <PropMug frame={70} />
-      </g>
-      <g transform="translate(1268 962) scale(1.05)">
-        <PropTwoFingers />
-      </g>
-      <text x={1240} y={1030} fontFamily="'TechMono', monospace" fontSize={17} fill="#5B564D">
-        &ldquo;two minutes&rdquo;
-      </text>
-      {POSES.map((pose, i) => (
-        <g key={pose}>
+      <Panel x={30} y={594} w={1120} h={470} title="EXPRESSION RANGE — matched to the narration" />
+      {EXPRESSIONS.map((expr, i) => (
+        <g key={expr}>
           <UniversalCharacter
-            profile={MAYA}
-            x={1490 + i * 95}
-            y={1010}
-            height={150}
+            profile={WALT}
+            x={150 + i * 182}
+            y={990}
+            height={300}
             view="threeQuarter"
             facing="right"
-            expression="neutral"
-            pose={pose}
-            customTorso={<MayaCardigan />}
-            frame={60 + i * 5}
-            seedOffset={60 + i}
+            expression={expr}
+            pose="idle"
+            customTorso={<Jumpsuit muddy={0.5} />}
+            frame={40 + i * 7}
+            seedOffset={i + 1}
           />
-          <text x={1490 + i * 95} y={1032} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={14} fill="#5B564D">
-            {pose.toUpperCase()}
+          <text x={150 + i * 182} y={1024} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={15} fill="#5B564D">
+            {expr.toUpperCase()}
           </text>
         </g>
       ))}
+
+      <Panel x={1170} y={594} w={720} h={470} title="SUPPORTING CAST · PROPS" />
+      <UniversalCharacter
+        profile={IKE}
+        x={1250}
+        y={880}
+        height={250}
+        view="threeQuarter"
+        facing="right"
+        expression="deadpan"
+        pose="sitting"
+        customTorso={<PrisonVest />}
+        customHeadgear={<Beard />}
+        frame={50}
+        seedOffset={5}
+      />
+      <text x={1250} y={906} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={15} fill="#5B564D">
+        IKE — CELLMATE
+      </text>
+      <UniversalCharacter
+        profile={GUARD}
+        x={1420}
+        y={880}
+        height={250}
+        view="threeQuarter"
+        facing="right"
+        expression="deadpan"
+        pose="idle"
+        customHeadgear={<GuardCap />}
+        frame={50}
+        seedOffset={6}
+      />
+      <text x={1420} y={906} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={15} fill="#5B564D">
+        GUARD
+      </text>
+
+      <g transform="translate(1600 700)">
+        <g transform="scale(0.62) translate(-0 -40)">
+          <PropShovel frame={40} />
+        </g>
+        <text x={0} y={62} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={14} fill="#5B564D">
+          SHOVEL
+        </text>
+      </g>
+      <g transform="translate(1700 790) scale(0.8)">
+        <PropCash count={2} />
+      </g>
+      <g transform="translate(1250 1000) scale(0.72)">
+        <PropLunchbox />
+      </g>
+      <text x={1300} y={1042} fontFamily="'TechMono', monospace" fontSize={14} fill="#5B564D">
+        LUNCH BOX — THE WAY OUT
+      </text>
+      <g transform="translate(1720 980) scale(0.64)">
+        <PropCash count={1} />
+      </g>
+      <text x={1770} y={1030} textAnchor="middle" fontFamily="'TechMono', monospace" fontSize={14} fill="#5B564D">
+        CASH
+      </text>
     </svg>
   </div>
 );
