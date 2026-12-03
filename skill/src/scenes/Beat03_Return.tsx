@@ -37,7 +37,7 @@ export const Beat03_Return: React.FC<{ globalFrame: number }> = ({ globalFrame }
           {/* Ike on the lower bunk, watching */}
           <UniversalCharacter
             profile={IKE}
-            x={1720}
+            x={1650}
             y={772}
             height={660}
             view="threeQuarter"

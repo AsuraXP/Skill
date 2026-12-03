@@ -3,7 +3,7 @@ import { interpolate, useCurrentFrame } from 'remotion';
 import { evalCamera, ParallaxLayer } from '../camera/CameraRig';
 import { UniversalCharacter } from '../rig/UniversalCharacter';
 import { Expression, Pose } from '../types';
-import { CellSet, GUARD, GuardCap, INK, Jumpsuit, P, PropFlashlight, SearchBeam, WALT } from '../ui/prison';
+import { CellSet, GUARD, GUARD2, GuardCap, INK, Jumpsuit, P, PropFlashlight, SearchBeam, WALT } from '../ui/prison';
 import { getBeatTiming } from '../utils/timings';
 import timingsJson from '../timings.json';
 
@@ -107,7 +107,7 @@ export const Beat04_Search: React.FC<{ globalFrame: number }> = ({ globalFrame }
           />
 
           <UniversalCharacter
-            profile={GUARD}
+            profile={GUARD2}
             x={walk2}
             y={1030}
             height={780}

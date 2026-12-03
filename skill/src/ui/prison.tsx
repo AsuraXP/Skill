@@ -94,6 +94,21 @@ export const GUARD: CharacterProfile = {
   outfitAccent: '#C7B382',
 };
 
+export const GUARD2: CharacterProfile = {
+  id: 'guard2',
+  name: 'Guard',
+  role: 'Corrections officer',
+  skinTone: '#B9825A',
+  hairStyle: 'bald',
+  hairColor: '#2E241C',
+  hat: 'none',
+  glasses: 'none',
+  outfit: 'uniform',
+  outfitPrimary: '#2A3A50',
+  outfitSecondary: '#3A4E68',
+  outfitAccent: '#C7B382',
+};
+
 /* -------------------------------- wardrobe ------------------------------- */
 
 export const Jumpsuit: React.FC<{ muddy?: number }> = ({ muddy = 0 }) => {
@@ -139,7 +154,7 @@ export const Beard: React.FC = () => (
   <g>
     <path
       d="M -48 18 C -44 56 -24 76 0 76 C 24 76 44 56 48 18 C 40 30 20 38 0 38 C -20 38 -40 30 -48 18 Z"
-      fill={P.hairI}
+      fill="#6E6A62"
       stroke={INK}
       strokeWidth={3.2}
     />
@@ -264,13 +279,13 @@ export const PropFlashlight: React.FC<{ frame: number; skin?: string }> = ({ fra
   );
 };
 
-export const SceneShovel: React.FC<{ x: number; y: number; angle: number; scale?: number }> = ({ x, y, angle, scale = 1 }) => (
-  <g transform={`translate(${x} ${y}) rotate(${angle}) scale(${scale})`}>
-    <rect x={-7} y={-186} width={14} height={196} rx={5} fill="#8A6242" stroke={INK} strokeWidth={4} />
-    <rect x={-15} y={-206} width={30} height={26} rx={7} fill="#A0764F" stroke={INK} strokeWidth={4} />
-    <path d="M -16 -8 L 16 -8 L 26 26 L 12 52 L -12 52 L -26 26 Z" fill={P.steelLight} stroke={INK} strokeWidth={4} />
-    <path d="M -26 26 L 26 26" stroke={P.steelDark} strokeWidth={3.4} />
-    <ellipse cx={0} cy={44} rx={13} ry={7} fill={P.dirt} opacity={0.8} />
+export const SceneShovel: React.FC<{ x: number; y: number; angle: number }> = ({ x, y, angle }) => (
+  <g transform={`translate(${x} ${y}) rotate(${angle})`}>
+    <rect x={-8} y={-112} width={16} height={452} rx={6} fill="#8A6242" stroke={INK} strokeWidth={4} />
+    <rect x={-18} y={-140} width={36} height={34} rx={9} fill="#A0764F" stroke={INK} strokeWidth={4} />
+    <path d="M -20 340 L 20 340 L 30 374 L 14 398 L -14 398 L -30 374 Z" fill={P.steelLight} stroke={INK} strokeWidth={4} />
+    <path d="M -30 374 L 30 374" stroke={P.steelDark} strokeWidth={3.4} />
+    <ellipse cx={0} cy={392} rx={14} ry={8} fill={P.dirt} opacity={0.8} />
   </g>
 );
 
@@ -423,6 +438,7 @@ export const CellSet: React.FC<{ frame: number; floorY?: number; hole?: boolean;
           <line x1={0} y1={0} x2={0} y2={96} stroke="#3A3630" strokeWidth={4} />
           <circle cx={0} cy={112} r={16} fill="#FFE9B8" opacity={flicker} />
           <circle cx={0} cy={112} r={62} fill="url(#bulb-pool)" opacity={0.95 * bulbOn} />
+          <circle cx={0} cy={118} r={230} fill="url(#bulb-pool)" opacity={0.35 * bulbOn} />
           <ellipse cx={0} cy={floorY} rx={400} ry={150} fill="url(#bulb-pool)" opacity={0.8 * bulbOn} />
         </g>
 

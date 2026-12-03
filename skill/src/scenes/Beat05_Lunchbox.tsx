@@ -7,6 +7,7 @@ import {
   FadeToBlack,
   FenceOverlay,
   GUARD,
+  GUARD2,
   GateSet,
   GuardCap,
   Jumpsuit,
@@ -69,7 +70,7 @@ export const Beat05_Lunchbox: React.FC<{ globalFrame: number }> = ({ globalFrame
       <ParallaxLayer cam={cam} depthFactor={1.0}>
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
           <UniversalCharacter
-            profile={GUARD}
+            profile={GUARD2}
             x={g2x}
             y={960 + step}
             height={760}

@@ -3,7 +3,7 @@ import { useCurrentFrame } from 'remotion';
 import { evalCamera, ParallaxLayer } from '../camera/CameraRig';
 import { UniversalCharacter } from '../rig/UniversalCharacter';
 import { Expression, Pose } from '../types';
-import { CellSet, INK, Jumpsuit, P, SceneShovel, WALT } from '../ui/prison';
+import { CellSet, Hand, INK, Jumpsuit, P, SceneShovel, WALT } from '../ui/prison';
 import { getBeatTiming } from '../utils/timings';
 import timingsJson from '../timings.json';
 
@@ -73,7 +73,10 @@ export const Beat01_Hole: React.FC<{ globalFrame: number }> = ({ globalFrame }) 
           />
 
           {/* the shovel he leans on, in his hand, blade in the dirt */}
-          <SceneShovel x={760} y={700} angle={-13 + dig * Math.sin(frame * 1.2) * 2.4} scale={1.05} />
+          <SceneShovel x={760} y={660} angle={-7 + dig * Math.sin(frame * 1.2) * 1.8} />
+          <g transform="translate(773 660)">
+            <Hand ry={24} />
+          </g>
 
           {/* the hole he has been working on, in front of him */}
           <g transform="translate(470 940)">
